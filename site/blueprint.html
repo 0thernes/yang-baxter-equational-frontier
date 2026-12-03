@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- Copyright (c) 2026 Alexander Stephen Donahue -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BRAID-LATTICE — Formal Proof Dependency Blueprint</title>
+  <style>
+    :root { --navy: #0b3954; --teal: #0f766e; --surface: #f8fafc; --border: #cbd5e1; --text: #0f172a; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: var(--text); line-height: 1.55; }
+    header { background: var(--navy); color: #fff; padding: 1.5rem 2rem; }
+    header h1 { margin: 0 0 0.35rem 0; font-size: 1.5rem; }
+    nav { margin-top: 0.8rem; display: flex; gap: 0.75rem; flex-wrap: wrap; }
+    nav a { color: #fff; background: rgba(255,255,255,0.14); padding: 0.35rem 0.8rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+    nav a:hover, nav a:focus { background: rgba(255,255,255,0.28); outline: 2px solid #fff; }
+    main { max-width: 1100px; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+    svg { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); }
+    table { width: 100%; border-collapse: collapse; margin-top: 1.25rem; font-size: 0.9rem; }
+    th, td { border-bottom: 1px solid var(--border); padding: 0.5rem; text-align: left; }
+    th { background: var(--surface); }
+    code { background: #e2e8f0; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.86em; }
+    .ok { color: var(--teal); font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>BRAID-LATTICE — Formal Theorem Dependency Blueprint (T01–T23 &amp; 36 Atlas Shards)</h1>
+    <nav aria-label="Primary">
+      <a href="index.html">Atlas Explorer</a>
+      <a href="blueprint.html" aria-current="page">Theorem Dependency Blueprint</a>
+      <a href="https://github.com/0thernes/yang-baxter-equational-frontier">GitHub Repository</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Kernel-Verified Dependency DAG (Zero Mathlib · Zero <code>sorry</code> · 6 Independent Kernels)</h2>
+    <svg viewBox="0 0 980 420" role="img" aria-label="Dependency DAG of BRAID-LATTICE Lean 4 modules and theorems">
+      <defs>
+        <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+        </marker>
+      </defs>
+      <!-- Edges -->
+      <line x1="150" y1="65" x2="240" y2="65" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+      <line x1="150" y1="75" x2="240" y2="170" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+      <line x1="410" y1="65" x2="500" y2="65" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+      <line x1="410" y1="75" x2="500" y2="170" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+      <line x1="410" y1="185" x2="500" y2="185" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+      <line x1="410" y1="205" x2="500" y2="295" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+      <line x1="680" y1="65" x2="770" y2="135" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+      <line x1="680" y1="185" x2="770" y2="185" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+      <line x1="680" y1="295" x2="770" y2="235" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+      <line x1="410" y1="90" x2="500" y2="365" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+      <line x1="680" y1="365" x2="770" y2="365" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+      <line x1="860" y1="330" x2="860" y2="255" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+
+      <!-- Nodes -->
+      <rect x="20" y="35" width="130" height="65" rx="8" fill="#0b3954"/><text x="85" y="63" fill="#fff" text-anchor="middle" font-size="13" font-weight="700">Basic.lean</text><text x="85" y="83" fill="#cbd5e1" text-anchor="middle" font-size="11">SYBA, FinSYBA, CRing</text>
+      <rect x="240" y="35" width="170" height="65" rx="8" fill="#0b3954"/><text x="325" y="63" fill="#fff" text-anchor="middle" font-size="13" font-weight="700">Laws.lean</text><text x="325" y="83" fill="#cbd5e1" text-anchor="middle" font-size="11">L000–L143, LawImplies</text>
+      <rect x="240" y="150" width="170" height="70" rx="8" fill="#0f766e"/><text x="325" y="178" fill="#fff" text-anchor="middle" font-size="13" font-weight="700">UnimodularSL4.lean</text><text x="325" y="198" fill="#e2e8f0" text-anchor="middle" font-size="11">T11–T18 · Char-2 Rigidity</text>
+      <rect x="500" y="35" width="180" height="65" rx="8" fill="#0f766e"/><text x="590" y="63" fill="#fff" text-anchor="middle" font-size="13" font-weight="700">UnitarityEntangling</text><text x="590" y="83" fill="#e2e8f0" text-anchor="middle" font-size="11">T01–T10 · I_EP &amp; Collapse</text>
+      <rect x="500" y="150" width="180" height="70" rx="8" fill="#0f766e"/><text x="590" y="178" fill="#fff" text-anchor="middle" font-size="13" font-weight="700">CocycleQGT.lean</text><text x="590" y="198" fill="#e2e8f0" text-anchor="middle" font-size="11">T19–T20 · Flat QGT 1/32</text>
+      <rect x="500" y="265" width="180" height="60" rx="8" fill="#0f766e"/><text x="590" y="292" fill="#fff" text-anchor="middle" font-size="13" font-weight="700">VendraminLaver</text><text x="590" y="310" fill="#e2e8f0" text-anchor="middle" font-size="11">T21–T23 · d=8,9 &amp; A0–A4</text>
+      <rect x="500" y="340" width="180" height="55" rx="8" fill="#1e40af"/><text x="590" y="365" fill="#fff" text-anchor="middle" font-size="13" font-weight="700">Covers + Witnesses</text><text x="590" y="383" fill="#dbeafe" text-anchor="middle" font-size="11">222 covers · 77 witnesses</text>
+      <rect x="770" y="340" width="185" height="55" rx="8" fill="#1e40af"/><text x="862" y="365" fill="#fff" text-anchor="middle" font-size="13" font-weight="700">Shard00–Shard35</text><text x="862" y="383" fill="#dbeafe" text-anchor="middle" font-size="11">20,258 Atlas Theorems</text>
+      <rect x="770" y="130" width="185" height="120" rx="8" fill="#0b3954" stroke="#d97706" stroke-width="2.5"/><text x="862" y="168" fill="#fff" text-anchor="middle" font-size="14" font-weight="700">Solution.lean</text><text x="862" y="190" fill="#fde68a" text-anchor="middle" font-size="11.5">32 Palomar Targets</text><text x="862" y="210" fill="#e2e8f0" text-anchor="middle" font-size="11">26,059 swept theorems</text><text x="862" y="230" fill="#6ee7b7" text-anchor="middle" font-size="11" font-weight="700">6/6 Kernels PASS</text>
+    </svg>
+
+    <h2>Canonical Theorem Anchor Table</h2>
+    <table>
+      <thead><tr><th>ID</th><th>Lean Module &amp; Theorem</th><th>Axioms</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>T01–T02</td><td><code>UnitarityEntangling.dualUnitary_iff_realign_bijective</code>, <code>twoUnitary_iff_partialTranspose_bijective</code></td><td>Standard (≤3)</td><td class="ok">Kernel-checked</td></tr>
+        <tr><td>T03a–b</td><td><code>UnitarityEntangling.entanglingRectCount_eq_sq_iff</code>, <code>lyubashenko_entanglingRectCount</code></td><td>Standard (≤3)</td><td class="ok">Kernel-checked</td></tr>
+        <tr><td>T04–T05</td><td><code>squareFree_leftLatin_quandle_collapse</code>, <code>squareFree_twoUnitary_trivial_collapse</code></td><td><strong>0 axioms</strong></td><td class="ok">Kernel-checked</td></tr>
+        <tr><td>T06–T10</td><td>Irretractability, SelfDualOps assoc., SteinerL cubic braid, LD↔CrossActInvL, Mirror duality</td><td><strong>0 axioms</strong></td><td class="ok">Kernel-checked</td></tr>
+        <tr><td>T11</td><td><code>UnimodularSL4.scalar_linear_twoUnitary_obstruction</code></td><td><strong>0 axioms</strong></td><td class="ok">Kernel-checked</td></tr>
+        <tr><td>T12</td><td><code>UnimodularSL4.involutive_linear_twoUnitary_char2</code> (Characteristic-2 Rigidity)</td><td><code>propext</code></td><td class="ok">Kernel-checked</td></tr>
+        <tr><td>T13–T17</td><td><code>mOrd6_twoUnitary</code>, <code>mOrd6_pow_even</code>, <code>mOrd6Mod_order_iff</code>, <code>mOrd6_int_infinite_order</code>, <code>mFib_twoUnitary</code></td><td><code>propext, Quot.sound</code></td><td class="ok">Kernel-checked</td></tr>
+        <tr><td>T18</td><td><code>UnimodularSL4.prodSYBA_twoUnitary</code></td><td><strong>0 axioms</strong></td><td class="ok">Kernel-checked</td></tr>
+        <tr><td>T19–T20</td><td><code>CocycleQGT.cocycle_torus_nontrivial_iff</code>, <code>qgt_flat_metric_exact</code></td><td>T20: <strong>0 axioms</strong></td><td class="ok">Kernel-checked</td></tr>
+        <tr><td>T21–T23</td><td><code>VendraminLaver</code>: Vendramin d=8 (I_EP=400), Laver A0–A4, order-9 sextic/quartic gates</td><td>Standard (≤3)</td><td class="ok">Kernel-checked</td></tr>
+        <tr><td>Atlas</td><td><code>Shards.Shard00–Shard35</code>: 1,845 universal implications (<strong>0 axioms</strong>) + 18,413 witness separations</td><td>Standard (≤3)</td><td class="ok">Kernel-checked</td></tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

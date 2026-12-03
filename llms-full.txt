@@ -1,0 +1,22 @@
+# BRAID-LATTICE (`yang-baxter-equational-frontier`) — Full LLM Context Index
+
+Author: Alexander Stephen Donahue (ORCID 0009-0006-8168-9648), Independent Researcher, Spokane, WA, USA.
+Status: Preprint — Not peer reviewed. AI-assisted under human direction.
+Version: 1.0.0 (2026-12-03). Code License: Apache-2.0. Docs/Manuscript License: CC-BY-4.0.
+
+## Summary of Kernel-Verified Results (Lean 4.35.0, Zero Mathlib, 6 Independent Kernels)
+1. T01-T02 (`lean/YBLattice/UnitarityEntangling.lean`): On any finite SYBA of order d, dual-unitarity of permutation gate P_r is equivalent to non-degeneracy + unitarity (`DualUnitary`), and 2-unitarity (perfect AME(4,d) tensor) is equivalent to bi-Latin unitarity (`TwoUnitary`).
+2. T03a-b (`lean/YBLattice/UnitarityEntangling.lean`): Quartic partial-transpose trace I_EP = Tr((P_r^{Gamma dagger} P_r^Gamma)^2) >= d^2, with equality iff `MaxEntangleRect` (universally equivalent to `RightCancelL /\ LeftCancelR`), and I_EP = d^4 for Lyubashenko solutions.
+3. T04-T05 (`lean/YBLattice/UnitarityEntangling.lean`, 0 axioms): Over arbitrary carrier types (finite or infinite), `LeftIdemLeftLatin` collapses to `LatinQuandle`, and `SqFreeTwoUnitary` collapses to |X| <= 1.
+4. T06-T10 (`lean/YBLattice/UnitarityEntangling.lean`, 0 axioms): Irretractability of 2-unitary SYBAs, `SelfDualOps` associativity, `SteinerL` cubic braid, `LeftSelfDist <-> CrossActInvL` under cancellation, and mirror duality invariance.
+5. T11 (`lean/YBLattice/UnimodularSL4.lean`, 0 axioms): No scalar 2x2 linear 2-unitary SYBA over any nontrivial commutative ring R.
+6. T12 (`lean/YBLattice/UnimodularSL4.lean`, [propext]): Characteristic-2 Rigidity in GL_4(R) — every involutive block-linear 2-unitary SYBA in GL_4(R) forces 1 + 1 = 0 in R.
+7. T13-T18 (`lean/YBLattice/UnimodularSL4.lean`): Explicit unimodular matrices M_ord6, M_fib in SL_4(Z) define 2-unitary SYBAs over every CRing R; M_ord6^{2k} = I_4 + 2k J with J^2 = 0; modular reductions M_ord6 mod m give AME(4, m^2) gates for every m >= 2 with exact braid order lcm(2, m), involutive iff m = 2, infinite braid order over Z, and product closure.
+8. T19-T20 (`lean/YBLattice/CocycleQGT.lean`): Rank-2 birack 2-cocycle torus Phi(t1, t2) = t1*phi5 + t2*phi2 on M_ord6 mod 2 over any CRing R, cohomologically trivial iff t1 = t2 = 0, with exact flat Fubini-Study QGT g_11 = g_22 = 3/16, g_12 = -1/16, det(g) = 1/32, Omega_12 = 0.
+9. T21-T23 (`lean/YBLattice/VendraminLaver.lean`): Vendramin order-8 square-free irretractable witness (I_EP = 400), Laver tables A_0..A_4 (periods 1,1,2,4,4), order-9 sextic (M_ord6 mod 3) and quartic 2-unitary spectra (I_EP = 81).
+10. Atlas (`lean/YBLattice/Shards/Shard00..35.lean`): 144x144 SYBA equational implication atlas closing 20,258 / 20,592 (98.38%) ordered pairs: 1,845 zero-axiom universal implications + 18,413 finite witness separations across 77 minimal witnesses of orders {2,3,4,5,6,8,9}, 0 overlap, 334 open frontier pairs (34 primitive gaps).
+
+## Independent Verification Footprint
+- Total swept theorems: 26,059 (4,403 zero-axiom; all <= [propext, Classical.choice, Quot.sound]; 0 sorryAx; 0 native_decide).
+- Six independent Lean 4.35.0 kernels passed: `lean`, `leanchecker`, `leanchecker-paranoid`, `con-leche` (84,801 decls), `con-ron` (84,801 decls), `nanoda_bin 0.4.19` (86,238 decls) + live negative tamper rejection.
+- Polyglot differential oracles: x86-64 NASM ASM + ISO C11 (2,000/2,000 fuzz), Modern C++20 (GL_4(F_q) census q=2,3,5,7), Safe Rust `yb-forge` (`#![forbid(unsafe_code)]`, endless depth-k generator, 30-seed benchmark), Zig 0.17.0 `ReleaseSafe`, Eshkol v1.3.6 AD, Moonlab v1.2.1 WASM 6-qubit circuit, Python + CaDiCaL 2.1.2 SAT.

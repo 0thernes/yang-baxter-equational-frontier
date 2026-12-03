@@ -1,0 +1,35 @@
+# SPDX-License-Identifier: Apache-2.0
+# Static WCAG 2.2 AA Atlas Explorer & Lean Blueprint deployment to GitHub Pages (Build Standard A27)
+name: Deploy Interactive Atlas & Blueprint to Pages
+
+on:
+  push:
+    branches: ["main"]
+    paths: ["site/**", "scripts/generate_site.py", "data/atlas_manifest.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: "site"
+      - id: deployment
+        uses: actions/deploy-pages@v4

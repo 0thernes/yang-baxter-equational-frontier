@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: CC-BY-4.0
+name: Question / Independent Replication Log
+description: Ask a question or submit an independent clean-room replication log (Build Standard B44)
+labels: ["issue"]
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Question or Replication Report
+      description: Include OS, architecture, toolchain versions, and command outputs if submitting a replication log.
+    validations:
+      required: true

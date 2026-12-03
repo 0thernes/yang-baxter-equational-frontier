@@ -1,0 +1,152 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "checks": [
+    {
+      "label": "challenge_vs_solution_signatures",
+      "challenge_lines": 154,
+      "challenge_bytes": 7632,
+      "target_count": 32,
+      "mismatches": [],
+      "pass": true
+    },
+    {
+      "label": "kernel1_lean_build",
+      "cmd": [
+        "C:\\Users\\Alexa\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lake.EXE",
+        "build",
+        "--wfail"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 0.185,
+      "pass": true,
+      "tail": [
+        "info: VerifyAxioms.lean:46:0: 'YBLatticeChallenge.challenge_A02_weakRectRigid_implies_irretractable' does not depend on any axioms",
+        "info: VerifyAxioms.lean:47:0: 'YBLatticeChallenge.challenge_A03_twoUnitary_not_implies_involutive' depends on axioms: [propext,",
+        " Classical.choice,",
+        " Quot.sound]",
+        "info: VerifyAxioms.lean:48:0: 'YBLatticeChallenge.challenge_A04_involSqFreeND_not_implies_twoUnitary' depends on axioms: [propext,",
+        " Classical.choice,",
+        " Quot.sound]",
+        "info: VerifyAxioms.lean:49:0: 'YBLatticeChallenge.challenge_A05_selfDualOps_not_implies_diagCommuteR' depends on axioms: [propext,",
+        " Classical.choice,",
+        " Quot.sound]",
+        "info: VerifyAxioms.lean:52:0: AXIOM_SWEEP_PASS: checkedTotal=26059 atlasImp=1845 atlasSep=18413 challenge=32 zeroAxiomTheorems=4403 axioms=[Quot.sound, Classical.choice, propext]",
+        "Build completed successfully (59 jobs)."
+      ]
+    },
+    {
+      "label": "kernel1_verify_axioms",
+      "cmd": [
+        "C:\\Users\\Alexa\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lake.EXE",
+        "env",
+        "lean",
+        "VerifyAxioms.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 3.063,
+      "pass": true,
+      "tail": [
+        "'YBLatticeChallenge.challenge_A01_involSqFreeND_implies_swapAbsorbLR' does not depend on any axioms",
+        "'YBLatticeChallenge.challenge_A02_weakRectRigid_implies_irretractable' does not depend on any axioms",
+        "'YBLatticeChallenge.challenge_A03_twoUnitary_not_implies_involutive' depends on axioms: [propext,",
+        " Classical.choice,",
+        " Quot.sound]",
+        "'YBLatticeChallenge.challenge_A04_involSqFreeND_not_implies_twoUnitary' depends on axioms: [propext,",
+        " Classical.choice,",
+        " Quot.sound]",
+        "'YBLatticeChallenge.challenge_A05_selfDualOps_not_implies_diagCommuteR' depends on axioms: [propext,",
+        " Classical.choice,",
+        " Quot.sound]",
+        "AXIOM_SWEEP_PASS: checkedTotal=26059 atlasImp=1845 atlasSep=18413 challenge=32 zeroAxiomTheorems=4403 axioms=[Quot.sound, Classical.choice, propext]"
+      ]
+    },
+    {
+      "label": "kernel2_leanchecker",
+      "cmd": [
+        "C:\\Users\\Alexa\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lake.EXE",
+        "env",
+        "leanchecker",
+        "--fresh",
+        "Solution"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 51.6,
+      "pass": true,
+      "tail": []
+    },
+    {
+      "label": "kernel3_leanchecker_paranoid",
+      "cmd": [
+        "C:\\Users\\Alexa\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lake.EXE",
+        "env",
+        "leanchecker-paranoid",
+        "--fresh",
+        "Solution"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 61.992,
+      "pass": true,
+      "tail": []
+    },
+    {
+      "label": "leanexport_solution",
+      "exit_code": 0,
+      "export_bytes": 367148016,
+      "elapsed_s": 13.2,
+      "pass": true
+    },
+    {
+      "label": "kernel4_con_leche",
+      "cmd": [
+        "C:\\Users\\Alexa\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\con-leche.exe",
+        "--verified",
+        "--jobs=8",
+        "Z:\\[Vibe Coded (AI)]\\ANTIGRAVITY\\yang-baxter-equational-frontier\\lean\\.lake\\build\\solution_export.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 12.407,
+      "pass": true,
+      "tail": [
+        "con-leche: accepted 84801 declarations (--verified)"
+      ]
+    },
+    {
+      "label": "kernel5_con_ron",
+      "cmd": [
+        "C:\\Users\\Alexa\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\con-ron.exe",
+        "--verified",
+        "--jobs=8",
+        "Z:\\[Vibe Coded (AI)]\\ANTIGRAVITY\\yang-baxter-equational-frontier\\lean\\.lake\\build\\solution_export.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 8.302,
+      "pass": true,
+      "tail": [
+        "con-ron: accepted 84801 declarations (--verified)"
+      ]
+    },
+    {
+      "label": "kernel6_nanoda_bin",
+      "cmd": [
+        "C:\\Users\\Alexa\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\nanoda_bin.exe",
+        "Z:\\[Vibe Coded (AI)]\\ANTIGRAVITY\\yang-baxter-equational-frontier\\lean\\.lake\\build\\nanoda_config.json"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 46.369,
+      "pass": true,
+      "tail": [
+        "Checked 86238 declarations with no typechecker errors, 1 pretty printer errors: [",
+        "    \"Unable to print axioms\",",
+        "]"
+      ]
+    },
+    {
+      "label": "live_negative_tamper_test",
+      "expected_nonzero_exit": true,
+      "exit_code": 1,
+      "elapsed_s": 1.034,
+      "pass": true
+    }
+  ],
+  "all_pass": true
+}

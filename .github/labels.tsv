@@ -1,0 +1,11 @@
+name	color	description
+bug	d73a4a	Reproducible defect in code, proof script, or build output
+error	b60205	Mathematical, logical, or specification error
+issue	fbca04	Tracked functional or operational issue
+problem	d93f0b	Structural or algorithmic problem requiring resolution
+concern	c5def5	Maintainability, performance, or verification concern
+dilemma	bfd4f2	Architectural or mathematical trade-off requiring decision
+conflict	e99695	Contradiction between documents, schemas, or oracles
+gap	0e8a16	Missing test, proof edge, documentation, or coverage
+hole	5319e7	Soundness, security, or boundary hole
+blindspot	1d76db	Unexamined assumption, hidden precondition, or edge case

@@ -1,0 +1,90 @@
+# SPDX-License-Identifier: Apache-2.0
+# Informational CI workflow (Build Standard A10, A25, B16, B17, B18, B35)
+name: Informational CI
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lean-and-tests:
+    name: Lean 4.35.0 & Polyglot Verification (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install elan & Lean 4.35.0
+        shell: bash
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Build Lean 4.35.0 & Axiom Sweep
+        shell: bash
+        run: |
+          cd lean
+          lake build --wfail
+          lake env lean VerifyAxioms.lean
+
+      - name: Verify README verbatim axioms & SHA-256 manifests
+        shell: bash
+        run: |
+          python scripts/check_readme_axioms.py
+          python scripts/generate_manifest_and_stamps.py --verify-only
+
+      - name: Build Rust yb-forge (clippy + check + release)
+        shell: bash
+        run: |
+          cd rust/yb-forge
+          cargo check --all-targets
+          cargo clippy --all-targets -- -D warnings
+          cargo build --release
+
+      - name: Build C11/C++20 with ASan/UBSan (Linux)
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          mkdir -p native/build
+          clang++ -std=c++20 -O1 -g -Wall -Wextra -Werror -fsanitize=address,undefined native/cpp/yb_census.cpp -o native/build/yb_census_asan
+          ./native/build/yb_census_asan
+
+      - name: Run Python core verification & static lint (report-only)
+        shell: bash
+        run: |
+          python -m py_compile reference/syba_reference.py python/yblattice/laws.py tests/test_all.py
+          python examples/verify_mord6_example.py
+          python examples/query_atlas_example.py
+          pip install --quiet ruff mypy || true
+          ruff check reference python tests scripts examples || true
+          mypy reference/syba_reference.py || true
+
+  security-scan:
+    name: Secret & Dependency Scan (Report-Only)
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Run gitleaks (report-only)
+        uses: gitleaks/gitleaks-action@v2
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

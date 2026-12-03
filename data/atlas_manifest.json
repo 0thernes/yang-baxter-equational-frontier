@@ -1,0 +1,7348 @@
+{
+  "schema_version": "1.0.0",
+  "law_count": 144,
+  "total_ordered_pairs": 20592,
+  "proved_implications": 1845,
+  "proved_separations": 18413,
+  "resolved_pairs": 20258,
+  "open_frontier_pairs": 334,
+  "closure_percent": 98.378,
+  "minimal_witness_count": 77,
+  "witness_orders": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+  ],
+  "atomic_covers_in_lean": 222,
+  "witness_positive_lemmas": 1107,
+  "witness_negative_lemmas": 1730,
+  "shard_count": 36,
+  "laws": [
+    {
+      "idx": 0,
+      "code": "L000",
+      "name": "TrivialSYBA",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; x = y"
+    },
+    {
+      "idx": 1,
+      "code": "L001",
+      "name": "IdMap",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; x \\triangleright y = x \\land x \\triangleleft y = y"
+    },
+    {
+      "idx": 2,
+      "code": "L002",
+      "name": "SwapMap",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; x \\triangleright y = y \\land x \\triangleleft y = x"
+    },
+    {
+      "idx": 3,
+      "code": "L003",
+      "name": "Involutive",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; r^2(x,y) = (x,y)"
+    },
+    {
+      "idx": 4,
+      "code": "L004",
+      "name": "CubicBraid",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; r^3(x,y) = (x,y)"
+    },
+    {
+      "idx": 5,
+      "code": "L005",
+      "name": "QuarticBraid",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; r^4(x,y) = (x,y)"
+    },
+    {
+      "idx": 6,
+      "code": "L006",
+      "name": "SexticBraid",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; r^6(x,y) = (x,y)"
+    },
+    {
+      "idx": 7,
+      "code": "L007",
+      "name": "IdempotentR",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; r^2(x,y) = r(x,y)"
+    },
+    {
+      "idx": 8,
+      "code": "L008",
+      "name": "DualSymmetric",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; x \\triangleright y = y \\triangleleft x"
+    },
+    {
+      "idx": 9,
+      "code": "L009",
+      "name": "CommutativeL",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; x \\triangleright y = y \\triangleright x"
+    },
+    {
+      "idx": 10,
+      "code": "L010",
+      "name": "CommutativeR",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; x \\triangleleft y = y \\triangleleft x"
+    },
+    {
+      "idx": 11,
+      "code": "L011",
+      "name": "BothCommutative",
+      "family": "F0_BraidOrder",
+      "latex": "\\mathrm{CommutativeL} \\land \\mathrm{CommutativeR}"
+    },
+    {
+      "idx": 12,
+      "code": "L012",
+      "name": "LeftCancelL",
+      "family": "F1_Unitarity",
+      "latex": "\\forall x,y,z,\\; x\\triangleright y = x\\triangleright z \\Rightarrow y=z"
+    },
+    {
+      "idx": 13,
+      "code": "L013",
+      "name": "RightCancelL",
+      "family": "F1_Unitarity",
+      "latex": "\\forall x,y,z,\\; x\\triangleright z = y\\triangleright z \\Rightarrow x=y"
+    },
+    {
+      "idx": 14,
+      "code": "L014",
+      "name": "LeftCancelR",
+      "family": "F1_Unitarity",
+      "latex": "\\forall x,y,z,\\; x\\triangleleft y = x\\triangleleft z \\Rightarrow y=z"
+    },
+    {
+      "idx": 15,
+      "code": "L015",
+      "name": "RightCancelR",
+      "family": "F1_Unitarity",
+      "latex": "\\forall x,y,z,\\; x\\triangleleft z = y\\triangleleft z \\Rightarrow x=y"
+    },
+    {
+      "idx": 16,
+      "code": "L016",
+      "name": "NonDegenerate",
+      "family": "F1_Unitarity",
+      "latex": "\\mathrm{LeftCancelL} \\land \\mathrm{RightCancelR}"
+    },
+    {
+      "idx": 17,
+      "code": "L017",
+      "name": "LeftLatin",
+      "family": "F1_Unitarity",
+      "latex": "\\mathrm{LeftCancelL} \\land \\mathrm{RightCancelL}"
+    },
+    {
+      "idx": 18,
+      "code": "L018",
+      "name": "RightLatin",
+      "family": "F1_Unitarity",
+      "latex": "\\mathrm{LeftCancelR} \\land \\mathrm{RightCancelR}"
+    },
+    {
+      "idx": 19,
+      "code": "L019",
+      "name": "BiLatin",
+      "family": "F1_Unitarity",
+      "latex": "\\mathrm{LeftLatin} \\land \\mathrm{RightLatin}"
+    },
+    {
+      "idx": 20,
+      "code": "L020",
+      "name": "InjectiveR",
+      "family": "F1_Unitarity",
+      "latex": "\\forall x_1,y_1,x_2,y_2,\\; r(x_1,y_1)=r(x_2,y_2) \\Rightarrow x_1=x_2 \\land y_1=y_2"
+    },
+    {
+      "idx": 21,
+      "code": "L021",
+      "name": "DualUnitary",
+      "family": "F1_Unitarity",
+      "latex": "\\mathrm{InjectiveR} \\land \\mathrm{NonDegenerate}"
+    },
+    {
+      "idx": 22,
+      "code": "L022",
+      "name": "TwoUnitary",
+      "family": "F1_Unitarity",
+      "latex": "\\mathrm{InjectiveR} \\land \\mathrm{BiLatin}"
+    },
+    {
+      "idx": 23,
+      "code": "L023",
+      "name": "InvolTwoUnitary",
+      "family": "F1_Unitarity",
+      "latex": "\\mathrm{Involutive} \\land \\mathrm{TwoUnitary}"
+    },
+    {
+      "idx": 24,
+      "code": "L024",
+      "name": "LeftIdem",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,\\; x\\triangleright x = x"
+    },
+    {
+      "idx": 25,
+      "code": "L025",
+      "name": "RightIdem",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,\\; x\\triangleleft x = x"
+    },
+    {
+      "idx": 26,
+      "code": "L026",
+      "name": "SquareFree",
+      "family": "F2_Diagonal",
+      "latex": "\\mathrm{LeftIdem} \\land \\mathrm{RightIdem}"
+    },
+    {
+      "idx": 27,
+      "code": "L027",
+      "name": "DiagEqual",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,\\; x\\triangleright x = x\\triangleleft x"
+    },
+    {
+      "idx": 28,
+      "code": "L028",
+      "name": "DiagLInvol",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,\\; (x\\triangleright x)\\triangleright(x\\triangleright x) = x"
+    },
+    {
+      "idx": 29,
+      "code": "L029",
+      "name": "DiagRInvol",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,\\; (x\\triangleleft x)\\triangleleft(x\\triangleleft x) = x"
+    },
+    {
+      "idx": 30,
+      "code": "L030",
+      "name": "DiagLIdem",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,\\; (x\\triangleright x)\\triangleright(x\\triangleright x) = x\\triangleright x"
+    },
+    {
+      "idx": 31,
+      "code": "L031",
+      "name": "DiagRIdem",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,\\; (x\\triangleleft x)\\triangleleft(x\\triangleleft x) = x\\triangleleft x"
+    },
+    {
+      "idx": 32,
+      "code": "L032",
+      "name": "DiagLInj",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,y,\\; x\\triangleright x = y\\triangleright y \\Rightarrow x=y"
+    },
+    {
+      "idx": 33,
+      "code": "L033",
+      "name": "DiagRInj",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,y,\\; x\\triangleleft x = y\\triangleleft y \\Rightarrow x=y"
+    },
+    {
+      "idx": 34,
+      "code": "L034",
+      "name": "DiagLConst",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,y,\\; x\\triangleright x = y\\triangleright y"
+    },
+    {
+      "idx": 35,
+      "code": "L035",
+      "name": "DiagRConst",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,y,\\; x\\triangleleft x = y\\triangleleft y"
+    },
+    {
+      "idx": 36,
+      "code": "L036",
+      "name": "LeftSelfDist",
+      "family": "F3_SelfDist",
+      "latex": "\\forall x,y,z,\\; x\\triangleright(y\\triangleright z) = (x\\triangleright y)\\triangleright(x\\triangleright z)"
+    },
+    {
+      "idx": 37,
+      "code": "L037",
+      "name": "RightSelfDistL",
+      "family": "F3_SelfDist",
+      "latex": "\\forall x,y,z,\\; (x\\triangleright y)\\triangleright z = (x\\triangleright z)\\triangleright(y\\triangleright z)"
+    },
+    {
+      "idx": 38,
+      "code": "L038",
+      "name": "LeftSelfDistR",
+      "family": "F3_SelfDist",
+      "latex": "\\forall x,y,z,\\; x\\triangleleft(y\\triangleleft z) = (x\\triangleleft y)\\triangleleft(x\\triangleleft z)"
+    },
+    {
+      "idx": 39,
+      "code": "L039",
+      "name": "RightSelfDistR",
+      "family": "F3_SelfDist",
+      "latex": "\\forall x,y,z,\\; (x\\triangleleft y)\\triangleleft z = (x\\triangleleft z)\\triangleleft(y\\triangleleft z)"
+    },
+    {
+      "idx": 40,
+      "code": "L040",
+      "name": "RightProjR",
+      "family": "F3_SelfDist",
+      "latex": "\\forall x,y,\\; x\\triangleleft y = x"
+    },
+    {
+      "idx": 41,
+      "code": "L041",
+      "name": "LeftProjL",
+      "family": "F3_SelfDist",
+      "latex": "\\forall x,y,\\; x\\triangleright y = y"
+    },
+    {
+      "idx": 42,
+      "code": "L042",
+      "name": "RackLaw",
+      "family": "F3_SelfDist",
+      "latex": "\\mathrm{RightProjR} \\land \\mathrm{LeftCancelL}"
+    },
+    {
+      "idx": 43,
+      "code": "L043",
+      "name": "QuandleLaw",
+      "family": "F3_SelfDist",
+      "latex": "\\mathrm{RackLaw} \\land \\mathrm{LeftIdem}"
+    },
+    {
+      "idx": 44,
+      "code": "L044",
+      "name": "KeiLaw",
+      "family": "F3_SelfDist",
+      "latex": "\\mathrm{RightProjR} \\land \\mathrm{LeftIdem} \\land \\mathrm{LeftActionInv}"
+    },
+    {
+      "idx": 45,
+      "code": "L045",
+      "name": "LatinQuandle",
+      "family": "F3_SelfDist",
+      "latex": "\\mathrm{QuandleLaw} \\land \\mathrm{RightCancelL}"
+    },
+    {
+      "idx": 46,
+      "code": "L046",
+      "name": "RightRackLaw",
+      "family": "F3_SelfDist",
+      "latex": "\\mathrm{LeftProjL} \\land \\mathrm{RightCancelR}"
+    },
+    {
+      "idx": 47,
+      "code": "L047",
+      "name": "RightQuandleLaw",
+      "family": "F3_SelfDist",
+      "latex": "\\mathrm{RightRackLaw} \\land \\mathrm{RightIdem}"
+    },
+    {
+      "idx": 48,
+      "code": "L048",
+      "name": "LeftLyubashenko",
+      "family": "F4_Lyubashenko",
+      "latex": "\\forall x,y,z,\\; x\\triangleright z = y\\triangleright z"
+    },
+    {
+      "idx": 49,
+      "code": "L049",
+      "name": "RightLyubashenko",
+      "family": "F4_Lyubashenko",
+      "latex": "\\forall x,y,z,\\; x\\triangleleft y = x\\triangleleft z"
+    },
+    {
+      "idx": 50,
+      "code": "L050",
+      "name": "Lyubashenko",
+      "family": "F4_Lyubashenko",
+      "latex": "\\mathrm{LeftLyubashenko} \\land \\mathrm{RightLyubashenko}"
+    },
+    {
+      "idx": 51,
+      "code": "L051",
+      "name": "InvolLyubashenko",
+      "family": "F4_Lyubashenko",
+      "latex": "\\mathrm{Lyubashenko} \\land \\mathrm{Involutive}"
+    },
+    {
+      "idx": 52,
+      "code": "L052",
+      "name": "LeftCommutingAct",
+      "family": "F4_Lyubashenko",
+      "latex": "\\forall x,y,z,\\; x\\triangleright(y\\triangleright z) = y\\triangleright(x\\triangleright z)"
+    },
+    {
+      "idx": 53,
+      "code": "L053",
+      "name": "RightCommutingAct",
+      "family": "F4_Lyubashenko",
+      "latex": "\\forall x,y,z,\\; (z\\triangleleft y)\\triangleleft x = (z\\triangleleft x)\\triangleleft y"
+    },
+    {
+      "idx": 54,
+      "code": "L054",
+      "name": "BiCommutingAct",
+      "family": "F4_Lyubashenko",
+      "latex": "\\mathrm{LeftCommutingAct} \\land \\mathrm{RightCommutingAct}"
+    },
+    {
+      "idx": 55,
+      "code": "L055",
+      "name": "LeftActionInv",
+      "family": "F4_Lyubashenko",
+      "latex": "\\forall x,y,\\; x\\triangleright(x\\triangleright y) = y"
+    },
+    {
+      "idx": 56,
+      "code": "L056",
+      "name": "RightActionInv",
+      "family": "F4_Lyubashenko",
+      "latex": "\\forall x,y,\\; (x\\triangleleft y)\\triangleleft y = x"
+    },
+    {
+      "idx": 57,
+      "code": "L057",
+      "name": "BiActionInv",
+      "family": "F4_Lyubashenko",
+      "latex": "\\mathrm{LeftActionInv} \\land \\mathrm{RightActionInv}"
+    },
+    {
+      "idx": 58,
+      "code": "L058",
+      "name": "LeftActionOrd3",
+      "family": "F4_Lyubashenko",
+      "latex": "\\forall x,y,\\; x\\triangleright(x\\triangleright(x\\triangleright y)) = y"
+    },
+    {
+      "idx": 59,
+      "code": "L059",
+      "name": "RightActionOrd3",
+      "family": "F4_Lyubashenko",
+      "latex": "\\forall x,y,\\; ((x\\triangleleft y)\\triangleleft y)\\triangleleft y = x"
+    },
+    {
+      "idx": 60,
+      "code": "L060",
+      "name": "GI_L1_Left",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,z,\\; (x\\triangleright y)\\triangleright z = y\\triangleright z"
+    },
+    {
+      "idx": 61,
+      "code": "L061",
+      "name": "GI_L1_Right",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,z,\\; z\\triangleleft(x\\triangleleft y) = z\\triangleleft x"
+    },
+    {
+      "idx": 62,
+      "code": "L062",
+      "name": "GI_StrongL1",
+      "family": "F5_Retract",
+      "latex": "\\mathrm{GI\\_L1\\_Left} \\land \\mathrm{GI\\_L1\\_Right}"
+    },
+    {
+      "idx": 63,
+      "code": "L063",
+      "name": "CyclicLeft",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,z,\\; (x\\triangleright y)\\triangleright(x\\triangleright z) = (y\\triangleright x)\\triangleright(y\\triangleright z)"
+    },
+    {
+      "idx": 64,
+      "code": "L064",
+      "name": "CyclicRight",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,z,\\; (z\\triangleleft x)\\triangleleft(y\\triangleleft x) = (z\\triangleleft y)\\triangleleft(x\\triangleleft y)"
+    },
+    {
+      "idx": 65,
+      "code": "L065",
+      "name": "BiCyclic",
+      "family": "F5_Retract",
+      "latex": "\\mathrm{CyclicLeft} \\land \\mathrm{CyclicRight}"
+    },
+    {
+      "idx": 66,
+      "code": "L066",
+      "name": "LeftFaithful",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,\\; (\\forall z,\\; x\\triangleright z = y\\triangleright z) \\Rightarrow x=y"
+    },
+    {
+      "idx": 67,
+      "code": "L067",
+      "name": "RightFaithful",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,\\; (\\forall z,\\; z\\triangleleft x = z\\triangleleft y) \\Rightarrow x=y"
+    },
+    {
+      "idx": 68,
+      "code": "L068",
+      "name": "Irretractable",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,\\; (\\forall z, x\\triangleright z=y\\triangleright z) \\land (\\forall z, z\\triangleleft x=z\\triangleleft y) \\Rightarrow x=y"
+    },
+    {
+      "idx": 69,
+      "code": "L069",
+      "name": "LeftOrbitInv",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,z,\\; (x\\triangleright y)\\triangleright z = x\\triangleright z"
+    },
+    {
+      "idx": 70,
+      "code": "L070",
+      "name": "RightOrbitInv",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,z,\\; z\\triangleleft(x\\triangleleft y) = z\\triangleleft y"
+    },
+    {
+      "idx": 71,
+      "code": "L071",
+      "name": "CrossActInvL",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,z,\\; (x\\triangleleft y)\\triangleright z = x\\triangleright z"
+    },
+    {
+      "idx": 72,
+      "code": "L072",
+      "name": "AssocL",
+      "family": "F6_Medial",
+      "latex": "\\forall x,y,z,\\; (x\\triangleright y)\\triangleright z = x\\triangleright(y\\triangleright z)"
+    },
+    {
+      "idx": 73,
+      "code": "L073",
+      "name": "AssocR",
+      "family": "F6_Medial",
+      "latex": "\\forall x,y,z,\\; (x\\triangleleft y)\\triangleleft z = x\\triangleleft(y\\triangleleft z)"
+    },
+    {
+      "idx": 74,
+      "code": "L074",
+      "name": "BothAssoc",
+      "family": "F6_Medial",
+      "latex": "\\mathrm{AssocL} \\land \\mathrm{AssocR}"
+    },
+    {
+      "idx": 75,
+      "code": "L075",
+      "name": "MedialL",
+      "family": "F6_Medial",
+      "latex": "\\forall w,x,y,z,\\; (w\\triangleright x)\\triangleright(y\\triangleright z) = (w\\triangleright y)\\triangleright(x\\triangleright z)"
+    },
+    {
+      "idx": 76,
+      "code": "L076",
+      "name": "MedialR",
+      "family": "F6_Medial",
+      "latex": "\\forall w,x,y,z,\\; (w\\triangleleft x)\\triangleleft(y\\triangleleft z) = (w\\triangleleft y)\\triangleleft(x\\triangleleft z)"
+    },
+    {
+      "idx": 77,
+      "code": "L077",
+      "name": "BothMedial",
+      "family": "F6_Medial",
+      "latex": "\\mathrm{MedialL} \\land \\mathrm{MedialR}"
+    },
+    {
+      "idx": 78,
+      "code": "L078",
+      "name": "CrossMedial",
+      "family": "F6_Medial",
+      "latex": "\\forall w,x,y,z,\\; (w\\triangleright x)\\triangleleft(y\\triangleright z) = (w\\triangleleft y)\\triangleright(x\\triangleleft z)"
+    },
+    {
+      "idx": 79,
+      "code": "L079",
+      "name": "LeftAltL",
+      "family": "F6_Medial",
+      "latex": "\\forall x,y,\\; x\\triangleright(x\\triangleright y) = (x\\triangleright x)\\triangleright y"
+    },
+    {
+      "idx": 80,
+      "code": "L080",
+      "name": "RightAltL",
+      "family": "F6_Medial",
+      "latex": "\\forall x,y,\\; (x\\triangleright y)\\triangleright y = x\\triangleright(y\\triangleright y)"
+    },
+    {
+      "idx": 81,
+      "code": "L081",
+      "name": "FlexibleL",
+      "family": "F6_Medial",
+      "latex": "\\forall x,y,\\; x\\triangleright(y\\triangleright x) = (x\\triangleright y)\\triangleright x"
+    },
+    {
+      "idx": 82,
+      "code": "L082",
+      "name": "FlexibleR",
+      "family": "F6_Medial",
+      "latex": "\\forall x,y,\\; x\\triangleleft(y\\triangleleft x) = (x\\triangleleft y)\\triangleleft x"
+    },
+    {
+      "idx": 83,
+      "code": "L083",
+      "name": "SelfDualOps",
+      "family": "F6_Medial",
+      "latex": "\\forall x,y,\\; x\\triangleright y = x\\triangleleft y"
+    },
+    {
+      "idx": 84,
+      "code": "L084",
+      "name": "LeftAbsorbLR",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,\\; x\\triangleright(x\\triangleleft y) = x"
+    },
+    {
+      "idx": 85,
+      "code": "L085",
+      "name": "RightAbsorbRL",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,\\; (x\\triangleright y)\\triangleleft y = y"
+    },
+    {
+      "idx": 86,
+      "code": "L086",
+      "name": "SwapAbsorbLR",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,\\; (x\\triangleright y)\\triangleleft x = y"
+    },
+    {
+      "idx": 87,
+      "code": "L087",
+      "name": "SwapAbsorbRL",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,\\; y\\triangleright(x\\triangleleft y) = x"
+    },
+    {
+      "idx": 88,
+      "code": "L088",
+      "name": "CrossDistLR",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,z,\\; x\\triangleright(y\\triangleleft z) = (x\\triangleright y)\\triangleleft(x\\triangleright z)"
+    },
+    {
+      "idx": 89,
+      "code": "L089",
+      "name": "CrossDistRL",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,z,\\; (x\\triangleright y)\\triangleleft z = (x\\triangleleft z)\\triangleright(y\\triangleleft z)"
+    },
+    {
+      "idx": 90,
+      "code": "L090",
+      "name": "BiHomomorphic",
+      "family": "F7_Cross",
+      "latex": "\\mathrm{CrossDistLR} \\land \\mathrm{CrossDistRL}"
+    },
+    {
+      "idx": 91,
+      "code": "L091",
+      "name": "CrossAssoc",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,z,\\; (x\\triangleright y)\\triangleleft z = x\\triangleright(y\\triangleleft z)"
+    },
+    {
+      "idx": 92,
+      "code": "L092",
+      "name": "CrossCommute",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,z,\\; (x\\triangleright y)\\triangleleft z = (x\\triangleleft z)\\triangleright y"
+    },
+    {
+      "idx": 93,
+      "code": "L093",
+      "name": "FlipInvL",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,\\; (x\\triangleleft y)\\triangleright(x\\triangleright y) = y"
+    },
+    {
+      "idx": 94,
+      "code": "L094",
+      "name": "FlipInvR",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,\\; (x\\triangleleft y)\\triangleleft(x\\triangleright y) = x"
+    },
+    {
+      "idx": 95,
+      "code": "L095",
+      "name": "FlippedInvol",
+      "family": "F7_Cross",
+      "latex": "\\mathrm{FlipInvL} \\land \\mathrm{FlipInvR}"
+    },
+    {
+      "idx": 96,
+      "code": "L096",
+      "name": "ConstL",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,z,w,\\; x\\triangleright y = z\\triangleright w"
+    },
+    {
+      "idx": 97,
+      "code": "L097",
+      "name": "ConstR",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,z,w,\\; x\\triangleleft y = z\\triangleleft w"
+    },
+    {
+      "idx": 98,
+      "code": "L098",
+      "name": "LeftProj_L",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; x\\triangleright y = x"
+    },
+    {
+      "idx": 99,
+      "code": "L099",
+      "name": "RightProj_R",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; x\\triangleleft y = y"
+    },
+    {
+      "idx": 100,
+      "code": "L100",
+      "name": "LeftIdemAct",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; x\\triangleright(x\\triangleright y) = x\\triangleright y"
+    },
+    {
+      "idx": 101,
+      "code": "L101",
+      "name": "RightIdemAct",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; (x\\triangleleft y)\\triangleleft y = x\\triangleleft y"
+    },
+    {
+      "idx": 102,
+      "code": "L102",
+      "name": "LeftDiagActId",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; (x\\triangleright x)\\triangleright y = y"
+    },
+    {
+      "idx": 103,
+      "code": "L103",
+      "name": "RightDiagActId",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; x\\triangleleft(y\\triangleleft y) = x"
+    },
+    {
+      "idx": 104,
+      "code": "L104",
+      "name": "LeftDiagFixed",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; x\\triangleright(y\\triangleright y) = y\\triangleright y"
+    },
+    {
+      "idx": 105,
+      "code": "L105",
+      "name": "RightDiagFixed",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; (x\\triangleleft x)\\triangleleft y = x\\triangleleft x"
+    },
+    {
+      "idx": 106,
+      "code": "L106",
+      "name": "DiagCommuteL",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; (x\\triangleright y)\\triangleright(x\\triangleright y) = x\\triangleright(y\\triangleright y)"
+    },
+    {
+      "idx": 107,
+      "code": "L107",
+      "name": "DiagCommuteR",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; (x\\triangleleft y)\\triangleleft(x\\triangleleft y) = (x\\triangleleft x)\\triangleleft y"
+    },
+    {
+      "idx": 108,
+      "code": "L108",
+      "name": "MaxEntangleRect",
+      "family": "F9_Entangle",
+      "latex": "\\forall a_1,a_2,b_1,b_2,\\; \\mathrm{Rect}(a_1,a_2,b_1,b_2) \\Rightarrow a_1=a_2 \\land b_1=b_2"
+    },
+    {
+      "idx": 109,
+      "code": "L109",
+      "name": "WeakRectRigid",
+      "family": "F9_Entangle",
+      "latex": "\\forall a_1,a_2,b_1,b_2,\\; \\mathrm{Rect}(a_1,a_2,b_1,b_2) \\Rightarrow a_1=a_2 \\lor b_1=b_2"
+    },
+    {
+      "idx": 110,
+      "code": "L110",
+      "name": "BraidSqLeft",
+      "family": "F9_Entangle",
+      "latex": "\\forall x,y,\\; (x\\triangleright y)\\triangleright(x\\triangleleft y) = x"
+    },
+    {
+      "idx": 111,
+      "code": "L111",
+      "name": "BraidSqRight",
+      "family": "F9_Entangle",
+      "latex": "\\forall x,y,\\; (x\\triangleright y)\\triangleleft(x\\triangleleft y) = y"
+    },
+    {
+      "idx": 112,
+      "code": "L112",
+      "name": "CubicLeft",
+      "family": "F9_Entangle",
+      "latex": "\\forall x,y,\\; \\mathrm{fst}(r^3(x,y)) = x"
+    },
+    {
+      "idx": 113,
+      "code": "L113",
+      "name": "CubicRight",
+      "family": "F9_Entangle",
+      "latex": "\\forall x,y,\\; \\mathrm{snd}(r^3(x,y)) = y"
+    },
+    {
+      "idx": 114,
+      "code": "L114",
+      "name": "InvolNonDegen",
+      "family": "F9_Entangle",
+      "latex": "\\mathrm{Involutive} \\land \\mathrm{NonDegenerate}"
+    },
+    {
+      "idx": 115,
+      "code": "L115",
+      "name": "InvolSqFreeND",
+      "family": "F9_Entangle",
+      "latex": "\\mathrm{Involutive} \\land \\mathrm{SquareFree} \\land \\mathrm{NonDegenerate}"
+    },
+    {
+      "idx": 116,
+      "code": "L116",
+      "name": "InvolSqFreeIrret",
+      "family": "F9_Entangle",
+      "latex": "\\mathrm{InvolSqFreeND} \\land \\mathrm{Irretractable}"
+    },
+    {
+      "idx": 117,
+      "code": "L117",
+      "name": "QuarticDualUnitary",
+      "family": "F9_Entangle",
+      "latex": "\\mathrm{DualUnitary} \\land \\mathrm{QuarticBraid}"
+    },
+    {
+      "idx": 118,
+      "code": "L118",
+      "name": "SexticTwoUnitary",
+      "family": "F9_Entangle",
+      "latex": "\\mathrm{TwoUnitary} \\land \\mathrm{SexticBraid}"
+    },
+    {
+      "idx": 119,
+      "code": "L119",
+      "name": "QuarticTwoUnitary",
+      "family": "F9_Entangle",
+      "latex": "\\mathrm{TwoUnitary} \\land \\mathrm{QuarticBraid}"
+    },
+    {
+      "idx": 120,
+      "code": "L120",
+      "name": "LeftIdemLeftLatin",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{LeftIdem} \\land \\mathrm{LeftLatin}"
+    },
+    {
+      "idx": 121,
+      "code": "L121",
+      "name": "RightIdemRightLatin",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{RightIdem} \\land \\mathrm{RightLatin}"
+    },
+    {
+      "idx": 122,
+      "code": "L122",
+      "name": "SqFreeTwoUnitary",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{SquareFree} \\land \\mathrm{TwoUnitary}"
+    },
+    {
+      "idx": 123,
+      "code": "L123",
+      "name": "DualSymInvol",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{DualSymmetric} \\land \\mathrm{Involutive}"
+    },
+    {
+      "idx": 124,
+      "code": "L124",
+      "name": "DualSymNonDegen",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{DualSymmetric} \\land \\mathrm{NonDegenerate}"
+    },
+    {
+      "idx": 125,
+      "code": "L125",
+      "name": "DualSymTwoUnitary",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{DualSymmetric} \\land \\mathrm{TwoUnitary}"
+    },
+    {
+      "idx": 126,
+      "code": "L126",
+      "name": "CommLNonDegen",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{CommutativeL} \\land \\mathrm{NonDegenerate}"
+    },
+    {
+      "idx": 127,
+      "code": "L127",
+      "name": "AssocLNonDegen",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{AssocL} \\land \\mathrm{NonDegenerate}"
+    },
+    {
+      "idx": 128,
+      "code": "L128",
+      "name": "MedialNonDegen",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{BothMedial} \\land \\mathrm{NonDegenerate}"
+    },
+    {
+      "idx": 129,
+      "code": "L129",
+      "name": "CyclicInvolND",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{CyclicLeft} \\land \\mathrm{InvolNonDegen}"
+    },
+    {
+      "idx": 130,
+      "code": "L130",
+      "name": "BiCyclicInvol2U",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{BiCyclic} \\land \\mathrm{InvolTwoUnitary}"
+    },
+    {
+      "idx": 131,
+      "code": "L131",
+      "name": "RackPeriod2",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{RightProjR} \\land \\mathrm{LeftActionInv}"
+    },
+    {
+      "idx": 132,
+      "code": "L132",
+      "name": "RackPeriod4",
+      "family": "F11_LaverSteiner",
+      "latex": "\\mathrm{RightProjR} \\land (\\forall x,y,\\; \\lambda_x^4(y)=y)"
+    },
+    {
+      "idx": 133,
+      "code": "L133",
+      "name": "LD_Idem",
+      "family": "F11_LaverSteiner",
+      "latex": "\\mathrm{LeftSelfDist} \\land \\mathrm{LeftIdem}"
+    },
+    {
+      "idx": 134,
+      "code": "L134",
+      "name": "LD_Cancel",
+      "family": "F11_LaverSteiner",
+      "latex": "\\mathrm{LeftSelfDist} \\land \\mathrm{LeftCancelL}"
+    },
+    {
+      "idx": 135,
+      "code": "L135",
+      "name": "BiSelfDist",
+      "family": "F11_LaverSteiner",
+      "latex": "\\mathrm{LeftSelfDist} \\land \\mathrm{RightSelfDistR}"
+    },
+    {
+      "idx": 136,
+      "code": "L136",
+      "name": "AllFourSelfDist",
+      "family": "F11_LaverSteiner",
+      "latex": "\\mathrm{LSD}_L \\land \\mathrm{RSD}_L \\land \\mathrm{LSD}_R \\land \\mathrm{RSD}_R"
+    },
+    {
+      "idx": 137,
+      "code": "L137",
+      "name": "LeftTriIdem",
+      "family": "F11_LaverSteiner",
+      "latex": "\\forall x,y,\\; (x\\triangleright y)\\triangleright y = x\\triangleright y"
+    },
+    {
+      "idx": 138,
+      "code": "L138",
+      "name": "RightTriIdem",
+      "family": "F11_LaverSteiner",
+      "latex": "\\forall x,y,\\; x\\triangleleft(x\\triangleleft y) = x\\triangleleft y"
+    },
+    {
+      "idx": 139,
+      "code": "L139",
+      "name": "SwapPairEq",
+      "family": "F11_LaverSteiner",
+      "latex": "\\forall x,y,\\; (x\\triangleright y)\\triangleright(y\\triangleleft x) = x"
+    },
+    {
+      "idx": 140,
+      "code": "L140",
+      "name": "SemiSymL",
+      "family": "F11_LaverSteiner",
+      "latex": "\\forall x,y,\\; x\\triangleright(y\\triangleright x) = y"
+    },
+    {
+      "idx": 141,
+      "code": "L141",
+      "name": "SemiSymR",
+      "family": "F11_LaverSteiner",
+      "latex": "\\forall x,y,\\; (x\\triangleleft y)\\triangleleft x = y"
+    },
+    {
+      "idx": 142,
+      "code": "L142",
+      "name": "SteinerL",
+      "family": "F11_LaverSteiner",
+      "latex": "\\mathrm{CommutativeL} \\land \\mathrm{LeftIdem} \\land \\mathrm{LeftActionInv}"
+    },
+    {
+      "idx": 143,
+      "code": "L143",
+      "name": "AnySYBA",
+      "family": "F11_LaverSteiner",
+      "latex": "\\top"
+    }
+  ],
+  "witnesses": [
+    {
+      "slot": 0,
+      "id": "W00",
+      "name": "all_n2_12_10",
+      "order": 2,
+      "L": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "R": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 1,
+      "id": "W01",
+      "name": "all_n2_5_12",
+      "order": 2,
+      "L": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 2,
+      "id": "W02",
+      "name": "all_n2_0_6",
+      "order": 2,
+      "L": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "R": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "slot": 3,
+      "id": "W03",
+      "name": "all_n2_6_0",
+      "order": 2,
+      "L": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "slot": 4,
+      "id": "W04",
+      "name": "all_n2_5_3",
+      "order": 2,
+      "L": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "R": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "slot": 5,
+      "id": "W05",
+      "name": "all_n2_10_4",
+      "order": 2,
+      "L": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "slot": 6,
+      "id": "W06",
+      "name": "all_n2_10_12",
+      "order": 2,
+      "L": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 7,
+      "id": "W07",
+      "name": "all_n2_2_12",
+      "order": 2,
+      "L": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 8,
+      "id": "W08",
+      "name": "all_n2_10_10",
+      "order": 2,
+      "L": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "R": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 9,
+      "id": "W09",
+      "name": "aff_rack_n3_a2_c0",
+      "order": 3,
+      "L": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "slot": 10,
+      "id": "W10",
+      "name": "sat_n4_L023_not_L030",
+      "order": 4,
+      "L": [
+        [
+          3,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          2,
+          0,
+          3,
+          1
+        ]
+      ],
+      "R": [
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 11,
+      "id": "W11",
+      "name": "all_n2_0_0",
+      "order": 2,
+      "L": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "slot": 12,
+      "id": "W12",
+      "name": "all_n2_12_3",
+      "order": 2,
+      "L": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "R": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "slot": 13,
+      "id": "W13",
+      "name": "all_n2_10_3",
+      "order": 2,
+      "L": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "R": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "slot": 14,
+      "id": "W14",
+      "name": "all_n2_8_14",
+      "order": 2,
+      "L": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "R": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 15,
+      "id": "W15",
+      "name": "aff_rack_n3_a2_c0_mir",
+      "order": 3,
+      "L": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "R": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "slot": 16,
+      "id": "W16",
+      "name": "all_n2_5_10",
+      "order": 2,
+      "L": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "R": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 17,
+      "id": "W17",
+      "name": "sat_n3_L059_not_L071",
+      "order": 3,
+      "L": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "R": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "slot": 18,
+      "id": "W18",
+      "name": "all_n2_12_0",
+      "order": 2,
+      "L": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "slot": 19,
+      "id": "W19",
+      "name": "lyub_n3_15_19",
+      "order": 3,
+      "L": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "R": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 20,
+      "id": "W20",
+      "name": "sat_n3_L139_not_L077",
+      "order": 3,
+      "L": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "R": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "slot": 21,
+      "id": "W21",
+      "name": "lin_n3_0212",
+      "order": 3,
+      "L": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "R": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "slot": 22,
+      "id": "W22",
+      "name": "all_n2_0_10",
+      "order": 2,
+      "L": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "R": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 23,
+      "id": "W23",
+      "name": "lin_n4_2332",
+      "order": 4,
+      "L": [
+        [
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          3
+        ]
+      ],
+      "R": [
+        [
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3,
+          1
+        ],
+        [
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "slot": 24,
+      "id": "W24",
+      "name": "lin_n3_2120",
+      "order": 3,
+      "L": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 25,
+      "id": "W25",
+      "name": "sat_n3_L011_not_L007",
+      "order": 3,
+      "L": [
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "R": [
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "slot": 26,
+      "id": "W26",
+      "name": "sat_n4_L086_not_L129",
+      "order": 4,
+      "L": [
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          2
+        ]
+      ],
+      "R": [
+        [
+          3,
+          1,
+          3,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          1,
+          3,
+          1,
+          3
+        ],
+        [
+          2,
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "slot": 27,
+      "id": "W27",
+      "name": "sat_n4_L123_not_L106",
+      "order": 4,
+      "L": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          3,
+          2
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "slot": 28,
+      "id": "W28",
+      "name": "sat_n4_L083_not_L106",
+      "order": 4,
+      "L": [
+        [
+          3,
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          2,
+          3
+        ]
+      ],
+      "R": [
+        [
+          3,
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "slot": 29,
+      "id": "W29",
+      "name": "lyub_n3_15_15",
+      "order": 3,
+      "L": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "R": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "slot": 30,
+      "id": "W30",
+      "name": "sat_n4_L140_not_L009",
+      "order": 4,
+      "L": [
+        [
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "slot": 31,
+      "id": "W31",
+      "name": "sat_n3_L058_not_L089",
+      "order": 3,
+      "L": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "R": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "slot": 32,
+      "id": "W32",
+      "name": "sat_n4_L129_not_L086",
+      "order": 4,
+      "L": [
+        [
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ]
+      ],
+      "R": [
+        [
+          2,
+          1,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 33,
+      "id": "W33",
+      "name": "sat_n3_L035_not_L075",
+      "order": 3,
+      "L": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "R": [
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "slot": 34,
+      "id": "W34",
+      "name": "sat_n3_L092_not_L078",
+      "order": 3,
+      "L": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "R": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "slot": 35,
+      "id": "W35",
+      "name": "sat_n4_L042_not_L128",
+      "order": 4,
+      "L": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          3
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "slot": 36,
+      "id": "W36",
+      "name": "vendramin_d8_sqfree_irret",
+      "order": 8,
+      "L": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          6
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          2,
+          3,
+          7,
+          6
+        ],
+        [
+          6,
+          7,
+          2,
+          3,
+          5,
+          4,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          5,
+          4,
+          6,
+          7
+        ],
+        [
+          6,
+          7,
+          3,
+          2,
+          4,
+          5,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          0,
+          4,
+          5,
+          2,
+          3,
+          6,
+          7
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          6,
+          0,
+          6,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          7,
+          1,
+          7,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          4,
+          2,
+          2,
+          3,
+          3,
+          2,
+          4
+        ],
+        [
+          3,
+          5,
+          3,
+          3,
+          2,
+          2,
+          3,
+          5
+        ],
+        [
+          4,
+          2,
+          5,
+          5,
+          4,
+          4,
+          4,
+          2
+        ],
+        [
+          5,
+          3,
+          4,
+          4,
+          5,
+          5,
+          5,
+          3
+        ],
+        [
+          7,
+          7,
+          0,
+          6,
+          0,
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          1,
+          7,
+          1,
+          7,
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "slot": 37,
+      "id": "W37",
+      "name": "aff_rack_n3_a1_c1_mir",
+      "order": 3,
+      "L": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "R": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "slot": 38,
+      "id": "W38",
+      "name": "sat_n3_L034_not_L076",
+      "order": 3,
+      "L": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "R": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "slot": 39,
+      "id": "W39",
+      "name": "sat_n4_L139_not_L089",
+      "order": 4,
+      "L": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          3,
+          3,
+          3
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "slot": 40,
+      "id": "W40",
+      "name": "lyub_n3_1_0",
+      "order": 3,
+      "L": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "slot": 41,
+      "id": "W41",
+      "name": "gl2_f3_3",
+      "order": 9,
+      "L": [
+        [
+          0,
+          2,
+          1,
+          5,
+          4,
+          3,
+          7,
+          6,
+          8
+        ],
+        [
+          5,
+          4,
+          3,
+          7,
+          6,
+          8,
+          0,
+          2,
+          1
+        ],
+        [
+          7,
+          6,
+          8,
+          0,
+          2,
+          1,
+          5,
+          4,
+          3
+        ],
+        [
+          1,
+          0,
+          2,
+          3,
+          5,
+          4,
+          8,
+          7,
+          6
+        ],
+        [
+          3,
+          5,
+          4,
+          8,
+          7,
+          6,
+          1,
+          0,
+          2
+        ],
+        [
+          8,
+          7,
+          6,
+          1,
+          0,
+          2,
+          3,
+          5,
+          4
+        ],
+        [
+          2,
+          1,
+          0,
+          4,
+          3,
+          5,
+          6,
+          8,
+          7
+        ],
+        [
+          4,
+          3,
+          5,
+          6,
+          8,
+          7,
+          2,
+          1,
+          0
+        ],
+        [
+          6,
+          8,
+          7,
+          2,
+          1,
+          0,
+          4,
+          3,
+          5
+        ]
+      ],
+      "R": [
+        [
+          0,
+          5,
+          7,
+          1,
+          3,
+          8,
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          4,
+          6,
+          0,
+          5,
+          7,
+          1,
+          3,
+          8
+        ],
+        [
+          1,
+          3,
+          8,
+          2,
+          4,
+          6,
+          0,
+          5,
+          7
+        ],
+        [
+          5,
+          7,
+          0,
+          3,
+          8,
+          1,
+          4,
+          6,
+          2
+        ],
+        [
+          4,
+          6,
+          2,
+          5,
+          7,
+          0,
+          3,
+          8,
+          1
+        ],
+        [
+          3,
+          8,
+          1,
+          4,
+          6,
+          2,
+          5,
+          7,
+          0
+        ],
+        [
+          7,
+          0,
+          5,
+          8,
+          1,
+          3,
+          6,
+          2,
+          4
+        ],
+        [
+          6,
+          2,
+          4,
+          7,
+          0,
+          5,
+          8,
+          1,
+          3
+        ],
+        [
+          8,
+          1,
+          3,
+          6,
+          2,
+          4,
+          7,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "slot": 42,
+      "id": "W42",
+      "name": "sat_d4_SelfDualOps_not_DiagCommuteR",
+      "order": 4,
+      "L": [
+        [
+          2,
+          3,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "R": [
+        [
+          2,
+          3,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "slot": 43,
+      "id": "W43",
+      "name": "sat_n4_L141_not_L010",
+      "order": 4,
+      "L": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "R": [
+        [
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          3,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "slot": 44,
+      "id": "W44",
+      "name": "aff_rack_n5_a3_c0",
+      "order": 5,
+      "L": [
+        [
+          0,
+          3,
+          1,
+          4,
+          2
+        ],
+        [
+          3,
+          1,
+          4,
+          2,
+          0
+        ],
+        [
+          1,
+          4,
+          2,
+          0,
+          3
+        ],
+        [
+          4,
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          2,
+          0,
+          3,
+          1,
+          4
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "slot": 45,
+      "id": "W45",
+      "name": "sat_n4_L059_not_L076",
+      "order": 4,
+      "L": [
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ]
+      ],
+      "R": [
+        [
+          0,
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          3,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          0,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 46,
+      "id": "W46",
+      "name": "sat_n3_L099_not_L135",
+      "order": 3,
+      "L": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "R": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "slot": 47,
+      "id": "W47",
+      "name": "sat_n4_L115_not_L057",
+      "order": 4,
+      "L": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "slot": 48,
+      "id": "W48",
+      "name": "all_n2_0_12",
+      "order": 2,
+      "L": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 49,
+      "id": "W49",
+      "name": "all_n2_0_14",
+      "order": 2,
+      "L": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "R": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 50,
+      "id": "W50",
+      "name": "all_n2_12_8",
+      "order": 2,
+      "L": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 51,
+      "id": "W51",
+      "name": "sat_n4_L062_not_L090",
+      "order": 4,
+      "L": [
+        [
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          0,
+          3
+        ]
+      ],
+      "R": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 52,
+      "id": "W52",
+      "name": "sat_n4_L084_not_L076",
+      "order": 4,
+      "L": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "R": [
+        [
+          0,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 53,
+      "id": "W53",
+      "name": "sat_n3_L008_not_L106",
+      "order": 3,
+      "L": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "R": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "slot": 54,
+      "id": "W54",
+      "name": "sat_n4_L097_not_L077",
+      "order": 4,
+      "L": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          3,
+          1
+        ]
+      ],
+      "R": [
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "slot": 55,
+      "id": "W55",
+      "name": "conj_quandle_S3_mir",
+      "order": 6,
+      "L": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          5,
+          5,
+          2,
+          2
+        ],
+        [
+          2,
+          5,
+          2,
+          1,
+          5,
+          1
+        ],
+        [
+          3,
+          4,
+          4,
+          3,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          3,
+          4,
+          4,
+          3
+        ],
+        [
+          5,
+          2,
+          1,
+          2,
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "slot": 56,
+      "id": "W56",
+      "name": "sat_n4_L126_not_L027",
+      "order": 4,
+      "L": [
+        [
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          3,
+          2,
+          0
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 57,
+      "id": "W57",
+      "name": "aff_rack_n5_a2_c0_mir",
+      "order": 5,
+      "L": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "R": [
+        [
+          0,
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          4,
+          3
+        ],
+        [
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          4,
+          3,
+          2
+        ],
+        [
+          3,
+          2,
+          1,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "slot": 58,
+      "id": "W58",
+      "name": "aff_rack_n3_a1_c1",
+      "order": 3,
+      "L": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "slot": 59,
+      "id": "W59",
+      "name": "lin_n3_0021",
+      "order": 3,
+      "L": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "R": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "slot": 60,
+      "id": "W60",
+      "name": "probe_n5_SwapAbsorbLR_not_QuarticBraid",
+      "order": 5,
+      "L": [
+        [
+          1,
+          0,
+          4,
+          3,
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          4,
+          3
+        ],
+        [
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        [
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        [
+          1,
+          0,
+          3,
+          2,
+          4
+        ]
+      ],
+      "R": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          4,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          3,
+          4,
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "slot": 61,
+      "id": "W61",
+      "name": "sat_n4_L058_not_L075",
+      "order": 4,
+      "L": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          0,
+          1,
+          3
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "slot": 62,
+      "id": "W62",
+      "name": "sat_n4_L102_not_L052",
+      "order": 4,
+      "L": [
+        [
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "slot": 63,
+      "id": "W63",
+      "name": "sat_n4_L134_not_L078",
+      "order": 4,
+      "L": [
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ]
+      ],
+      "R": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "slot": 64,
+      "id": "W64",
+      "name": "two_unitary_d9_ord4",
+      "order": 9,
+      "L": [
+        [
+          0,
+          4,
+          8,
+          1,
+          5,
+          6,
+          2,
+          3,
+          7
+        ],
+        [
+          7,
+          2,
+          3,
+          8,
+          0,
+          4,
+          6,
+          1,
+          5
+        ],
+        [
+          5,
+          6,
+          1,
+          3,
+          7,
+          2,
+          4,
+          8,
+          0
+        ],
+        [
+          1,
+          5,
+          6,
+          2,
+          3,
+          7,
+          0,
+          4,
+          8
+        ],
+        [
+          8,
+          0,
+          4,
+          6,
+          1,
+          5,
+          7,
+          2,
+          3
+        ],
+        [
+          3,
+          7,
+          2,
+          4,
+          8,
+          0,
+          5,
+          6,
+          1
+        ],
+        [
+          2,
+          3,
+          7,
+          0,
+          4,
+          8,
+          1,
+          5,
+          6
+        ],
+        [
+          6,
+          1,
+          5,
+          7,
+          2,
+          3,
+          8,
+          0,
+          4
+        ],
+        [
+          4,
+          8,
+          0,
+          5,
+          6,
+          1,
+          3,
+          7,
+          2
+        ]
+      ],
+      "R": [
+        [
+          0,
+          4,
+          8,
+          2,
+          3,
+          7,
+          1,
+          5,
+          6
+        ],
+        [
+          5,
+          6,
+          1,
+          4,
+          8,
+          0,
+          3,
+          7,
+          2
+        ],
+        [
+          7,
+          2,
+          3,
+          6,
+          1,
+          5,
+          8,
+          0,
+          4
+        ],
+        [
+          1,
+          5,
+          6,
+          0,
+          4,
+          8,
+          2,
+          3,
+          7
+        ],
+        [
+          3,
+          7,
+          2,
+          5,
+          6,
+          1,
+          4,
+          8,
+          0
+        ],
+        [
+          8,
+          0,
+          4,
+          7,
+          2,
+          3,
+          6,
+          1,
+          5
+        ],
+        [
+          2,
+          3,
+          7,
+          1,
+          5,
+          6,
+          0,
+          4,
+          8
+        ],
+        [
+          4,
+          8,
+          0,
+          3,
+          7,
+          2,
+          5,
+          6,
+          1
+        ],
+        [
+          6,
+          1,
+          5,
+          8,
+          0,
+          4,
+          7,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "slot": 65,
+      "id": "W65",
+      "name": "aff_rack_n4_a1_c1",
+      "order": 4,
+      "L": [
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "slot": 66,
+      "id": "W66",
+      "name": "aff_rack_n4_a3_c0",
+      "order": 4,
+      "L": [
+        [
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          3
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "slot": 67,
+      "id": "W67",
+      "name": "lyub_n4_c4_c4",
+      "order": 4,
+      "L": [
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ]
+      ],
+      "R": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "slot": 68,
+      "id": "W68",
+      "name": "prod_all_n2_10_10_x_all_n2_12_0",
+      "order": 4,
+      "L": [
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          3,
+          3
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "slot": 69,
+      "id": "W69",
+      "name": "sat_d4_GI_StrongL1_not_CrossMedial",
+      "order": 4,
+      "L": [
+        [
+          0,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          1,
+          3
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "slot": 70,
+      "id": "W70",
+      "name": "sat_n4_L009_not_L075",
+      "order": 4,
+      "L": [
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          3
+        ]
+      ],
+      "R": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "slot": 71,
+      "id": "W71",
+      "name": "sat_n4_L010_not_L076",
+      "order": 4,
+      "L": [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "R": [
+        [
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          3,
+          2
+        ],
+        [
+          3,
+          2,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "slot": 72,
+      "id": "W72",
+      "name": "sat_n4_L103_not_L053",
+      "order": 4,
+      "L": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "R": [
+        [
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          0,
+          2
+        ],
+        [
+          3,
+          3,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "slot": 73,
+      "id": "W73",
+      "name": "sat_n4_L103_not_L088",
+      "order": 4,
+      "L": [
+        [
+          3,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "R": [
+        [
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          3,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "slot": 74,
+      "id": "W74",
+      "name": "probe_n5_CommLNonDegen_not_RightActionOrd3",
+      "order": 5,
+      "L": [
+        [
+          2,
+          3,
+          1,
+          0,
+          4
+        ],
+        [
+          3,
+          0,
+          2,
+          4,
+          1
+        ],
+        [
+          1,
+          2,
+          4,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          1,
+          0,
+          2,
+          3
+        ]
+      ],
+      "R": [
+        [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "slot": 75,
+      "id": "W75",
+      "name": "prod_all_n2_0_10_x_aff_rack_n3_a2_c0",
+      "order": 6,
+      "L": [
+        [
+          0,
+          2,
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          1,
+          0,
+          2
+        ]
+      ],
+      "R": [
+        [
+          0,
+          0,
+          0,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          4,
+          4,
+          4
+        ],
+        [
+          2,
+          2,
+          2,
+          5,
+          5,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          4,
+          4,
+          4
+        ],
+        [
+          2,
+          2,
+          2,
+          5,
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "slot": 76,
+      "id": "W76",
+      "name": "prod_all_n2_12_0_x_aff_rack_n3_a2_c0_mir",
+      "order": 6,
+      "L": [
+        [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          3,
+          4,
+          5
+        ]
+      ],
+      "R": [
+        [
+          0,
+          2,
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          1,
+          0,
+          2
+        ]
+      ]
+    }
+  ],
+  "matrix_rows": [
+    "DTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "FDFTTTTTTFFFFTTFFFFFTFFFTTTTTTTTTTFFTTTTFFFFFFFFFFFFFFFFFFFFFFFFFFTTTTTFTTTTTTTTTTTFTTFFTTTFTTTTFFTTTTFFFFTTTTTTTTFFFFFFFFFTFFFFFFFFFTFTTTTTFFFT",
+    "FFDTFTTFTFFFTFFTTFFFTTFFTTTTTTTTTTFFTTTTTTTTTFTTTTTTTTTTTTTTTTTTTTFFFTTTTTTTTTTTTTTFTTTTTTTTTTTTFFFFTTTTTTTTFFTTFFTTFTFFFFFTTFFTTTFTTTTTTTTFFFFT",
+    "FFFDFTTFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFDFTFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFOFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFOFFTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFDFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFDFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFDFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFTTDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFOOOFFFFFFFFFFFFFFFFFOOOOOOFOOTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFTFFTDFFFOOFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFTTFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFTTFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFTTTTTTTDOOOFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFTFFTTFFFTDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFTTTTTTTTTTDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFTFTTFFFFFTTTTTTTTTTTDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTTTFFTFFTTTFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFDFFFTFTFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFDFFFTFTFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFTTDTTTTTTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFTFFFFFFFFFTFFFTFTFTFFTFTTDFFFFFFFFTFFFTFFTFFTFTFFTFFFFFTTFTFFTFTFFFTFFFFFTTTTTFTFFFFFFTFTFTTTFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFTFFFFT",
+    "FFFFFFFFFFFFTFFFFFFFFFFFTFFFTFTFTFFFTTFTFDFFFFFFTFFFTFFTFFTFTFFTFFFFFTFTTFFTFFTTTTFFFFFFTTTTFTFFFFFFTFTFTFTTFFFFFFFFFFFFFFFFFFFFFFFFFTTTFTFFFFFT",
+    "FFFFFFFFFFFFTFFTTFFFTTFFFTFFFTFTOTFFTFTTTFDFFFFFFTFFFTFFTFFTFTFFTFFFFFTTFTFFTFTFFFTFFFFFTTTTTFTFFFFFFTFTFTTTFFFFFFFFFFFFFFFFFFFFFFFFFFTTFFTFFFFT",
+    "FFFFFFFFFFFFTFFTTFFFTTFFTTTTTTTTTTFFTFTTTFTDFFFFFTFFFTFFTFFTFTFFTFFFFFTTFTFFTFTFFTTFTFFFTTTTTFTFFFFFFTFTFTTTFFFFFFFFFFFFFFFFFFFFFFFFFTTTFFTFFFFT",
+    "FFFFFFFFFFFFTFFTTFFFTTFFTTTTTTTTTTFFTFTTTFTTDFFFFTFFFTFTTTFTFTFFTFFFFFTTFTFFTFTFFTTFTFFFTTTTTTTTFFFFFTFTFTTTFFFFFFFFFFFFFFFFFFFFFFFTTTTTFFTFFFFT",
+    "FFFFFFFFFFFFTTFTTTFFTTFFTTTTTTTTTTFFTOTTTFTTFDFFFTFFFTFFTFFTFTFFTFTFTFTTFTFOTOTFFTTFTFFFTTTTTFTFFFFFFTFTFTTTFTFFFFFFFFFFTFFFFFFFOFFFFTTTOFTFFFFT",
+    "FFFFFFFFFFFFTFFTTFFFTTFFTFFFTFTFTOFFTTFTFTFFFFDFTFFFTFFTFFTFTFFTFFFFFTFTTFFTFFTTTTFFFFFFTTTTFTFFFFFFTFTFTFTTFFFFFFFFFFFFFFFFFFFTFFFFFTTTFTFFFFFT",
+    "FFFFFFFFFFFFTFFTTFFFTTFFTTTTTTTTTTFFTTFTFTFFFFTDTFFFTFFTFFTFTFFTFFFFFTFTTFFTFFTTTTTFFTFFTTTTFTFFFFFFTFTFTFTTFFFFFFFFFFFFFFFFFFFTFFFFFTTTFTFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFDFFFTFFFFFFFTFFTFFFFFTFTFFFTFFTFFFFFFFFFTFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFDFFFTFFFFFFFTFFTFFFFFTFFFFFTFTFFFFFFFFFFTFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFTFFFFFFFFTTDFTTTFFFFFTTTTTTFFFTTTFFFTTTTFFFFFFFFFTTTTFFFFFFFFFFFFFFTTFFFFFFFFFFFFFFFFFFFFFFFFFFFTFTTFFFFT",
+    "FFFTFTTFFFFFTFFTTFFFTTFFFFFFFFFFOOFFTFFTFFFFFFFFTTTDTTTFFFFFTTTTTTFFFTTTFFFTTTTFFFFFTTTTTTTTFFFFFFFFFFFFFFTTFFTTFFTFFTFFFFFFFFFFTTFFFFTTFTTFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFTFFTTFFFOOFFFFFFFFFFOOFFFFFFFFFFFFFFFFFFFFFTTDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFOFFOFFFFFFFFFFFFOOOFFFFFTTDOOOFFFFFFFFFOOOFFFFFFFFFFFFFFFFFFFFFFFFFFFFOOFFFFFFFFFFFFFFFFFFFFFFFFFFFOFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFTTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTDFFFFTTTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTTFFFFTTTTDFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFTFFOOFFFOOFFFFFFFFFFOOFFFFFFFFFFFFFFFFFFFFFFFFFFFFFOOOFFFFFFFFFFFFFFFFFFFFDOFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFOFFTOFFFOOFFFFFFFFFFOOFFFFFFFFFFFFFFFFFFFFFFFFFFFFFOOOFFFFFFFFFFFFFFFFFFFFODFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFTFFFFFFFFFFFFFFFFFFFFTFFFTFTTFFFFFFFFFFTFFFTFFFFFFFTFFTFFFFFTFTTFFTFFTTTTFFFFFFTFFFFFFFDFFFTFFFTFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFT",
+    "FFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFTFFFTFFTTFFFFFFFFFTFFFTFFFFFFFTFFTFFFFFTFFTFFTFTFFFTFFFFFFTFFFFFFFDFFFTFFFTFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFT",
+    "FFFFFFFTFFFFFTFFFFFFFFFFTFFFTFTFTFFFTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFTTFFTFFTFFTTTTFFTFFFFTFFTFFFFFDFTFFFFFTFFTTFTFFFFFFFFFFFFFFFFFFFFTFFFTTTFFFT",
+    "FFFFFFFTFFFFFFTFFFFFFFFFFTFFFTFTFTFFFFTTFFFFFFFFFFFFFFFFFFFFFFFFFFFTTFTFFTFFTFTFFFTFFTFFTFFFFFFFFFFDFTFFFFFTFTFTFTFFFFFFFFFFFFFFFFFFFFFFFTTFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFTTFFFFFOFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFOFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFOFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFTFTTFFFFFTFFTTFFFTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTFFDFFTFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFTFTTFFFFFTFFTTFFFTTFFTTTTTTTTTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFOOOFFFFFFFFFFFFFFFFFFFFTTFFFFFFFFFFFFFFFFFFTTFFTTFFTDFTFFFFFFFFFFFOFFFFFFFFFFFFFT",
+    "FFFTFTTFOFFFTFFTTFFFTTFFTTTTTTTTTTFFFFFFFFFFFFFFFFFFFFFOOOFFFFFOOOOOTFFFFFFFFFFFFFFFFFTTFFFFFOOOFFFFFFFFFFTTFFTTFFTTDTFFFFFOOFFFFOFFFFFFFFFFFFFT",
+    "FFFFFTFFFFFFTFFTTFFFTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFTFFFFFTTTTTTTTTTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTFFFFFFFFDFFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFTFFFFFFTTTTTTTTTTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTFFFFFFFTFDFFFFFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFFFFTTFTTTFFTTFFTTTTTTTTTTFFTOTTTFTTFTFFFTFFFTFFTFFTFTFFTFTFTFTTFTFOTOTFFTTFTFFFTTTTTFTFFFFFFTFTFTTTFTFFFFFFFFFFDFFFFFFFOFFFFTTTOFTFFFFT",
+    "FFFFFFFFFFFFTFTTTFTFTTFFTTTTTTTTTTFFTTOTFTFFFFTTTFFFTFFTFFTFTFFTFFFTTTFTTFFTOOTTTTTFFTFFTTTTFTFFFFFFTFTFTFTTFTFFFFFFFFFFFDFFFFFTOFFFFTTTOTFFFFFT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTDTTTTTTTTTTTTTTTTTTTTT",
+    "FFFTFTTFTFFFFFFFFFFFTFFFFFFTTTFFTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTTFFFFFFFFFFFFFFTTFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFTFFFTFFTTFFFOOFFFFFTFFFFOOFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFFFFFT",
+    "FFFFOFOFTFFFTTTTTTTTTTTFFFFTFFFFOOFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTFFOOFFFFOFFFFFTDFFFFFFFFFFFFFFFFFT",
+    "FFFFFFFFFTFFTTFTTTFFOOFFFFFFFFFFFOFFFFFOFFFFFFFFFOFFFOFFFFFFFOFFOFTFTFOFFFFOOOOFFTFFOFFFFOFFFFFFFFFFFFFFFFFOFTFFFFFFFFFFFFFFFFDFOFFFFFFFFFOFFFFT",
+    "FFFFFFFFFFFFTFFTTFFFOOFFOFFFOFOFOOFFOOFOFOFFFFOFOFFFOFFOFFOFOFFOFFFFFOFOTFFOFFOTTTFFFFFFOOOOFOFFFFFFOFOFOFOOFFFFFFFFFFFFFFFFFFFDFFFFFOOOFOFFFFFT",
+    "FFFFFFFFFFFFTFFTTFFFOOFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTTOFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFFFFFFT",
+    "FFFTFTTFFFFFTFFTTFFFTTFFFFFFFFFFOOFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTOOFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTFFTFFTFFFFFFFFFFFDFFFFFFFFFFFFFT",
+    "OOOTOTTOOOOOTTTTTTTTTTTTOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOTTTTTTOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOTTTTOOTOOTTTOOOOOOOOOTDOOOOOOOOOOOOT",
+    "FFFFFFFFFFFFTFFTTFFFTTFFFTFFTTFTTTFFTFTTTFTFFFFFFTFFFTFTTTFTFTFFTFFFFFTTFTFFTFTFFFTFFFFFTTTTTTTTFFFFFTFTFTTTFFFFFFFFFFFFFFFFFFFFFFFDTFTTFFTFFFFT",
+    "FFFFFFFFFFFFTFFTTFFFTTFFFTFFFTFTOTFFTFTTTFTFFFFFFTFFFTFFTFFTFTFFTFFFFFTTFTFFTFTFFFTFFFFFTTTTTFTFFFFFFTFTFTTTFFFFFFFFFFFFFFFFFFFFFFFFDFTTFFTFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFTFFFTFTFTFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFFT",
+    "FFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFOFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTTTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFOOOFFFOOFFFFFFFFFFFFFFFFFFFFFFFTTFFFFFFFFFFFFFFFFFFFFFFFFFFFTDFFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFFT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFOFFFOFOFOFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFOFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFOFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFDFFFT",
+    "FFFFFFFFFFFFOTFFFOFFFFFFFFFOFFFFFFFFFFFOFFFFFFFFFOFFFOFFFFFFFOFFOFTFTFOFFFFOOOOFFTFFOFFFFOFFFFFFFFFFFFFFFFFOFTFFFFFFFFFFFFFFFFFFFFFFFFFFFFOFDFFT",
+    "FFFFFFFFFFFFFFTOFFOFFFFFFFFOFFFFFFFFOFFFFFFFFFFFOFFFOFFFFFFFOFFOFFFTTOFOFFFOOOOFFFTFFOFFOFFFFFFFFFFFFFFFFFOFFTFFFFFFFFFFFFFFFFFFFFFFFFFFFOFFFDFT",
+    "FFFFTFTFFTFFTTFTTTFFTTFFTTTTTTTTTTFFTOTTTFTTTTFFFTFFFTFTTTFTFTFFTFTFTFTTFTFOTOTFFTTFTFFFTTTTTTTTFFFFFTFTFTTTFTFFTTFFFFFFTFFFFFTFOFFTTTTTOFTTTFDT",
+    "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFD"
+  ],
+  "open_pairs": [
+    [
+      4,
+      68,
+      "CubicBraid",
+      "Irretractable"
+    ],
+    [
+      4,
+      109,
+      "CubicBraid",
+      "WeakRectRigid"
+    ],
+    [
+      11,
+      52,
+      "BothCommutative",
+      "LeftCommutingAct"
+    ],
+    [
+      11,
+      53,
+      "BothCommutative",
+      "RightCommutingAct"
+    ],
+    [
+      11,
+      54,
+      "BothCommutative",
+      "BiCommutingAct"
+    ],
+    [
+      11,
+      72,
+      "BothCommutative",
+      "AssocL"
+    ],
+    [
+      11,
+      73,
+      "BothCommutative",
+      "AssocR"
+    ],
+    [
+      11,
+      74,
+      "BothCommutative",
+      "BothAssoc"
+    ],
+    [
+      11,
+      75,
+      "BothCommutative",
+      "MedialL"
+    ],
+    [
+      11,
+      76,
+      "BothCommutative",
+      "MedialR"
+    ],
+    [
+      11,
+      77,
+      "BothCommutative",
+      "BothMedial"
+    ],
+    [
+      11,
+      79,
+      "BothCommutative",
+      "LeftAltL"
+    ],
+    [
+      11,
+      80,
+      "BothCommutative",
+      "RightAltL"
+    ],
+    [
+      16,
+      20,
+      "NonDegenerate",
+      "InjectiveR"
+    ],
+    [
+      16,
+      21,
+      "NonDegenerate",
+      "DualUnitary"
+    ],
+    [
+      19,
+      20,
+      "BiLatin",
+      "InjectiveR"
+    ],
+    [
+      19,
+      21,
+      "BiLatin",
+      "DualUnitary"
+    ],
+    [
+      19,
+      22,
+      "BiLatin",
+      "TwoUnitary"
+    ],
+    [
+      42,
+      32,
+      "RackLaw",
+      "DiagLInj"
+    ],
+    [
+      45,
+      37,
+      "LatinQuandle",
+      "RightSelfDistL"
+    ],
+    [
+      45,
+      75,
+      "LatinQuandle",
+      "MedialL"
+    ],
+    [
+      45,
+      77,
+      "LatinQuandle",
+      "BothMedial"
+    ],
+    [
+      45,
+      128,
+      "LatinQuandle",
+      "MedialNonDegen"
+    ],
+    [
+      45,
+      136,
+      "LatinQuandle",
+      "AllFourSelfDist"
+    ],
+    [
+      46,
+      33,
+      "RightRackLaw",
+      "DiagRInj"
+    ],
+    [
+      51,
+      32,
+      "InvolLyubashenko",
+      "DiagLInj"
+    ],
+    [
+      51,
+      33,
+      "InvolLyubashenko",
+      "DiagRInj"
+    ],
+    [
+      57,
+      20,
+      "BiActionInv",
+      "InjectiveR"
+    ],
+    [
+      57,
+      21,
+      "BiActionInv",
+      "DualUnitary"
+    ],
+    [
+      57,
+      32,
+      "BiActionInv",
+      "DiagLInj"
+    ],
+    [
+      57,
+      33,
+      "BiActionInv",
+      "DiagRInj"
+    ],
+    [
+      62,
+      36,
+      "GI_StrongL1",
+      "LeftSelfDist"
+    ],
+    [
+      62,
+      39,
+      "GI_StrongL1",
+      "RightSelfDistR"
+    ],
+    [
+      62,
+      52,
+      "GI_StrongL1",
+      "LeftCommutingAct"
+    ],
+    [
+      62,
+      53,
+      "GI_StrongL1",
+      "RightCommutingAct"
+    ],
+    [
+      62,
+      54,
+      "GI_StrongL1",
+      "BiCommutingAct"
+    ],
+    [
+      62,
+      63,
+      "GI_StrongL1",
+      "CyclicLeft"
+    ],
+    [
+      62,
+      64,
+      "GI_StrongL1",
+      "CyclicRight"
+    ],
+    [
+      62,
+      65,
+      "GI_StrongL1",
+      "BiCyclic"
+    ],
+    [
+      62,
+      75,
+      "GI_StrongL1",
+      "MedialL"
+    ],
+    [
+      62,
+      76,
+      "GI_StrongL1",
+      "MedialR"
+    ],
+    [
+      62,
+      77,
+      "GI_StrongL1",
+      "BothMedial"
+    ],
+    [
+      62,
+      106,
+      "GI_StrongL1",
+      "DiagCommuteL"
+    ],
+    [
+      62,
+      107,
+      "GI_StrongL1",
+      "DiagCommuteR"
+    ],
+    [
+      62,
+      135,
+      "GI_StrongL1",
+      "BiSelfDist"
+    ],
+    [
+      86,
+      15,
+      "SwapAbsorbLR",
+      "RightCancelR"
+    ],
+    [
+      86,
+      16,
+      "SwapAbsorbLR",
+      "NonDegenerate"
+    ],
+    [
+      86,
+      20,
+      "SwapAbsorbLR",
+      "InjectiveR"
+    ],
+    [
+      86,
+      21,
+      "SwapAbsorbLR",
+      "DualUnitary"
+    ],
+    [
+      86,
+      32,
+      "SwapAbsorbLR",
+      "DiagLInj"
+    ],
+    [
+      86,
+      33,
+      "SwapAbsorbLR",
+      "DiagRInj"
+    ],
+    [
+      86,
+      63,
+      "SwapAbsorbLR",
+      "CyclicLeft"
+    ],
+    [
+      86,
+      64,
+      "SwapAbsorbLR",
+      "CyclicRight"
+    ],
+    [
+      86,
+      65,
+      "SwapAbsorbLR",
+      "BiCyclic"
+    ],
+    [
+      86,
+      87,
+      "SwapAbsorbLR",
+      "SwapAbsorbRL"
+    ],
+    [
+      87,
+      12,
+      "SwapAbsorbRL",
+      "LeftCancelL"
+    ],
+    [
+      87,
+      16,
+      "SwapAbsorbRL",
+      "NonDegenerate"
+    ],
+    [
+      87,
+      20,
+      "SwapAbsorbRL",
+      "InjectiveR"
+    ],
+    [
+      87,
+      21,
+      "SwapAbsorbRL",
+      "DualUnitary"
+    ],
+    [
+      87,
+      32,
+      "SwapAbsorbRL",
+      "DiagLInj"
+    ],
+    [
+      87,
+      33,
+      "SwapAbsorbRL",
+      "DiagRInj"
+    ],
+    [
+      87,
+      63,
+      "SwapAbsorbRL",
+      "CyclicLeft"
+    ],
+    [
+      87,
+      64,
+      "SwapAbsorbRL",
+      "CyclicRight"
+    ],
+    [
+      87,
+      65,
+      "SwapAbsorbRL",
+      "BiCyclic"
+    ],
+    [
+      87,
+      86,
+      "SwapAbsorbRL",
+      "SwapAbsorbLR"
+    ],
+    [
+      108,
+      20,
+      "MaxEntangleRect",
+      "InjectiveR"
+    ],
+    [
+      112,
+      68,
+      "CubicLeft",
+      "Irretractable"
+    ],
+    [
+      113,
+      68,
+      "CubicRight",
+      "Irretractable"
+    ],
+    [
+      115,
+      63,
+      "InvolSqFreeND",
+      "CyclicLeft"
+    ],
+    [
+      115,
+      64,
+      "InvolSqFreeND",
+      "CyclicRight"
+    ],
+    [
+      115,
+      65,
+      "InvolSqFreeND",
+      "BiCyclic"
+    ],
+    [
+      115,
+      129,
+      "InvolSqFreeND",
+      "CyclicInvolND"
+    ],
+    [
+      116,
+      8,
+      "InvolSqFreeIrret",
+      "DualSymmetric"
+    ],
+    [
+      116,
+      55,
+      "InvolSqFreeIrret",
+      "LeftActionInv"
+    ],
+    [
+      116,
+      56,
+      "InvolSqFreeIrret",
+      "RightActionInv"
+    ],
+    [
+      116,
+      57,
+      "InvolSqFreeIrret",
+      "BiActionInv"
+    ],
+    [
+      116,
+      63,
+      "InvolSqFreeIrret",
+      "CyclicLeft"
+    ],
+    [
+      116,
+      64,
+      "InvolSqFreeIrret",
+      "CyclicRight"
+    ],
+    [
+      116,
+      65,
+      "InvolSqFreeIrret",
+      "BiCyclic"
+    ],
+    [
+      116,
+      66,
+      "InvolSqFreeIrret",
+      "LeftFaithful"
+    ],
+    [
+      116,
+      67,
+      "InvolSqFreeIrret",
+      "RightFaithful"
+    ],
+    [
+      116,
+      93,
+      "InvolSqFreeIrret",
+      "FlipInvL"
+    ],
+    [
+      116,
+      94,
+      "InvolSqFreeIrret",
+      "FlipInvR"
+    ],
+    [
+      116,
+      95,
+      "InvolSqFreeIrret",
+      "FlippedInvol"
+    ],
+    [
+      116,
+      123,
+      "InvolSqFreeIrret",
+      "DualSymInvol"
+    ],
+    [
+      116,
+      124,
+      "InvolSqFreeIrret",
+      "DualSymNonDegen"
+    ],
+    [
+      116,
+      129,
+      "InvolSqFreeIrret",
+      "CyclicInvolND"
+    ],
+    [
+      120,
+      37,
+      "LeftIdemLeftLatin",
+      "RightSelfDistL"
+    ],
+    [
+      120,
+      75,
+      "LeftIdemLeftLatin",
+      "MedialL"
+    ],
+    [
+      120,
+      77,
+      "LeftIdemLeftLatin",
+      "BothMedial"
+    ],
+    [
+      120,
+      128,
+      "LeftIdemLeftLatin",
+      "MedialNonDegen"
+    ],
+    [
+      120,
+      136,
+      "LeftIdemLeftLatin",
+      "AllFourSelfDist"
+    ],
+    [
+      121,
+      38,
+      "RightIdemRightLatin",
+      "LeftSelfDistR"
+    ],
+    [
+      121,
+      76,
+      "RightIdemRightLatin",
+      "MedialR"
+    ],
+    [
+      121,
+      77,
+      "RightIdemRightLatin",
+      "BothMedial"
+    ],
+    [
+      121,
+      128,
+      "RightIdemRightLatin",
+      "MedialNonDegen"
+    ],
+    [
+      121,
+      136,
+      "RightIdemRightLatin",
+      "AllFourSelfDist"
+    ],
+    [
+      124,
+      20,
+      "DualSymNonDegen",
+      "InjectiveR"
+    ],
+    [
+      124,
+      21,
+      "DualSymNonDegen",
+      "DualUnitary"
+    ],
+    [
+      124,
+      32,
+      "DualSymNonDegen",
+      "DiagLInj"
+    ],
+    [
+      124,
+      33,
+      "DualSymNonDegen",
+      "DiagRInj"
+    ],
+    [
+      125,
+      4,
+      "DualSymTwoUnitary",
+      "CubicBraid"
+    ],
+    [
+      125,
+      6,
+      "DualSymTwoUnitary",
+      "SexticBraid"
+    ],
+    [
+      125,
+      32,
+      "DualSymTwoUnitary",
+      "DiagLInj"
+    ],
+    [
+      125,
+      33,
+      "DualSymTwoUnitary",
+      "DiagRInj"
+    ],
+    [
+      125,
+      112,
+      "DualSymTwoUnitary",
+      "CubicLeft"
+    ],
+    [
+      125,
+      113,
+      "DualSymTwoUnitary",
+      "CubicRight"
+    ],
+    [
+      125,
+      118,
+      "DualSymTwoUnitary",
+      "SexticTwoUnitary"
+    ],
+    [
+      126,
+      20,
+      "CommLNonDegen",
+      "InjectiveR"
+    ],
+    [
+      126,
+      21,
+      "CommLNonDegen",
+      "DualUnitary"
+    ],
+    [
+      126,
+      33,
+      "CommLNonDegen",
+      "DiagRInj"
+    ],
+    [
+      126,
+      39,
+      "CommLNonDegen",
+      "RightSelfDistR"
+    ],
+    [
+      126,
+      49,
+      "CommLNonDegen",
+      "RightLyubashenko"
+    ],
+    [
+      126,
+      53,
+      "CommLNonDegen",
+      "RightCommutingAct"
+    ],
+    [
+      126,
+      61,
+      "CommLNonDegen",
+      "GI_L1_Right"
+    ],
+    [
+      126,
+      64,
+      "CommLNonDegen",
+      "CyclicRight"
+    ],
+    [
+      126,
+      70,
+      "CommLNonDegen",
+      "RightOrbitInv"
+    ],
+    [
+      126,
+      75,
+      "CommLNonDegen",
+      "MedialL"
+    ],
+    [
+      126,
+      76,
+      "CommLNonDegen",
+      "MedialR"
+    ],
+    [
+      126,
+      77,
+      "CommLNonDegen",
+      "BothMedial"
+    ],
+    [
+      126,
+      78,
+      "CommLNonDegen",
+      "CrossMedial"
+    ],
+    [
+      126,
+      84,
+      "CommLNonDegen",
+      "LeftAbsorbLR"
+    ],
+    [
+      126,
+      89,
+      "CommLNonDegen",
+      "CrossDistRL"
+    ],
+    [
+      126,
+      107,
+      "CommLNonDegen",
+      "DiagCommuteR"
+    ],
+    [
+      126,
+      128,
+      "CommLNonDegen",
+      "MedialNonDegen"
+    ],
+    [
+      126,
+      138,
+      "CommLNonDegen",
+      "RightTriIdem"
+    ],
+    [
+      127,
+      20,
+      "AssocLNonDegen",
+      "InjectiveR"
+    ],
+    [
+      127,
+      21,
+      "AssocLNonDegen",
+      "DualUnitary"
+    ],
+    [
+      127,
+      24,
+      "AssocLNonDegen",
+      "LeftIdem"
+    ],
+    [
+      127,
+      28,
+      "AssocLNonDegen",
+      "DiagLInvol"
+    ],
+    [
+      127,
+      30,
+      "AssocLNonDegen",
+      "DiagLIdem"
+    ],
+    [
+      127,
+      32,
+      "AssocLNonDegen",
+      "DiagLInj"
+    ],
+    [
+      127,
+      33,
+      "AssocLNonDegen",
+      "DiagRInj"
+    ],
+    [
+      127,
+      36,
+      "AssocLNonDegen",
+      "LeftSelfDist"
+    ],
+    [
+      127,
+      37,
+      "AssocLNonDegen",
+      "RightSelfDistL"
+    ],
+    [
+      127,
+      39,
+      "AssocLNonDegen",
+      "RightSelfDistR"
+    ],
+    [
+      127,
+      41,
+      "AssocLNonDegen",
+      "LeftProjL"
+    ],
+    [
+      127,
+      46,
+      "AssocLNonDegen",
+      "RightRackLaw"
+    ],
+    [
+      127,
+      48,
+      "AssocLNonDegen",
+      "LeftLyubashenko"
+    ],
+    [
+      127,
+      52,
+      "AssocLNonDegen",
+      "LeftCommutingAct"
+    ],
+    [
+      127,
+      55,
+      "AssocLNonDegen",
+      "LeftActionInv"
+    ],
+    [
+      127,
+      58,
+      "AssocLNonDegen",
+      "LeftActionOrd3"
+    ],
+    [
+      127,
+      60,
+      "AssocLNonDegen",
+      "GI_L1_Left"
+    ],
+    [
+      127,
+      63,
+      "AssocLNonDegen",
+      "CyclicLeft"
+    ],
+    [
+      127,
+      69,
+      "AssocLNonDegen",
+      "LeftOrbitInv"
+    ],
+    [
+      127,
+      71,
+      "AssocLNonDegen",
+      "CrossActInvL"
+    ],
+    [
+      127,
+      75,
+      "AssocLNonDegen",
+      "MedialL"
+    ],
+    [
+      127,
+      78,
+      "AssocLNonDegen",
+      "CrossMedial"
+    ],
+    [
+      127,
+      88,
+      "AssocLNonDegen",
+      "CrossDistLR"
+    ],
+    [
+      127,
+      89,
+      "AssocLNonDegen",
+      "CrossDistRL"
+    ],
+    [
+      127,
+      90,
+      "AssocLNonDegen",
+      "BiHomomorphic"
+    ],
+    [
+      127,
+      91,
+      "AssocLNonDegen",
+      "CrossAssoc"
+    ],
+    [
+      127,
+      93,
+      "AssocLNonDegen",
+      "FlipInvL"
+    ],
+    [
+      127,
+      100,
+      "AssocLNonDegen",
+      "LeftIdemAct"
+    ],
+    [
+      127,
+      102,
+      "AssocLNonDegen",
+      "LeftDiagActId"
+    ],
+    [
+      127,
+      104,
+      "AssocLNonDegen",
+      "LeftDiagFixed"
+    ],
+    [
+      127,
+      106,
+      "AssocLNonDegen",
+      "DiagCommuteL"
+    ],
+    [
+      127,
+      107,
+      "AssocLNonDegen",
+      "DiagCommuteR"
+    ],
+    [
+      127,
+      133,
+      "AssocLNonDegen",
+      "LD_Idem"
+    ],
+    [
+      127,
+      134,
+      "AssocLNonDegen",
+      "LD_Cancel"
+    ],
+    [
+      127,
+      135,
+      "AssocLNonDegen",
+      "BiSelfDist"
+    ],
+    [
+      127,
+      137,
+      "AssocLNonDegen",
+      "LeftTriIdem"
+    ],
+    [
+      128,
+      20,
+      "MedialNonDegen",
+      "InjectiveR"
+    ],
+    [
+      128,
+      21,
+      "MedialNonDegen",
+      "DualUnitary"
+    ],
+    [
+      128,
+      78,
+      "MedialNonDegen",
+      "CrossMedial"
+    ],
+    [
+      129,
+      32,
+      "CyclicInvolND",
+      "DiagLInj"
+    ],
+    [
+      129,
+      33,
+      "CyclicInvolND",
+      "DiagRInj"
+    ],
+    [
+      129,
+      64,
+      "CyclicInvolND",
+      "CyclicRight"
+    ],
+    [
+      129,
+      65,
+      "CyclicInvolND",
+      "BiCyclic"
+    ],
+    [
+      130,
+      0,
+      "BiCyclicInvol2U",
+      "TrivialSYBA"
+    ],
+    [
+      130,
+      1,
+      "BiCyclicInvol2U",
+      "IdMap"
+    ],
+    [
+      130,
+      2,
+      "BiCyclicInvol2U",
+      "SwapMap"
+    ],
+    [
+      130,
+      4,
+      "BiCyclicInvol2U",
+      "CubicBraid"
+    ],
+    [
+      130,
+      7,
+      "BiCyclicInvol2U",
+      "IdempotentR"
+    ],
+    [
+      130,
+      8,
+      "BiCyclicInvol2U",
+      "DualSymmetric"
+    ],
+    [
+      130,
+      9,
+      "BiCyclicInvol2U",
+      "CommutativeL"
+    ],
+    [
+      130,
+      10,
+      "BiCyclicInvol2U",
+      "CommutativeR"
+    ],
+    [
+      130,
+      11,
+      "BiCyclicInvol2U",
+      "BothCommutative"
+    ],
+    [
+      130,
+      24,
+      "BiCyclicInvol2U",
+      "LeftIdem"
+    ],
+    [
+      130,
+      25,
+      "BiCyclicInvol2U",
+      "RightIdem"
+    ],
+    [
+      130,
+      26,
+      "BiCyclicInvol2U",
+      "SquareFree"
+    ],
+    [
+      130,
+      27,
+      "BiCyclicInvol2U",
+      "DiagEqual"
+    ],
+    [
+      130,
+      28,
+      "BiCyclicInvol2U",
+      "DiagLInvol"
+    ],
+    [
+      130,
+      29,
+      "BiCyclicInvol2U",
+      "DiagRInvol"
+    ],
+    [
+      130,
+      30,
+      "BiCyclicInvol2U",
+      "DiagLIdem"
+    ],
+    [
+      130,
+      31,
+      "BiCyclicInvol2U",
+      "DiagRIdem"
+    ],
+    [
+      130,
+      32,
+      "BiCyclicInvol2U",
+      "DiagLInj"
+    ],
+    [
+      130,
+      33,
+      "BiCyclicInvol2U",
+      "DiagRInj"
+    ],
+    [
+      130,
+      34,
+      "BiCyclicInvol2U",
+      "DiagLConst"
+    ],
+    [
+      130,
+      35,
+      "BiCyclicInvol2U",
+      "DiagRConst"
+    ],
+    [
+      130,
+      36,
+      "BiCyclicInvol2U",
+      "LeftSelfDist"
+    ],
+    [
+      130,
+      37,
+      "BiCyclicInvol2U",
+      "RightSelfDistL"
+    ],
+    [
+      130,
+      38,
+      "BiCyclicInvol2U",
+      "LeftSelfDistR"
+    ],
+    [
+      130,
+      39,
+      "BiCyclicInvol2U",
+      "RightSelfDistR"
+    ],
+    [
+      130,
+      40,
+      "BiCyclicInvol2U",
+      "RightProjR"
+    ],
+    [
+      130,
+      41,
+      "BiCyclicInvol2U",
+      "LeftProjL"
+    ],
+    [
+      130,
+      42,
+      "BiCyclicInvol2U",
+      "RackLaw"
+    ],
+    [
+      130,
+      43,
+      "BiCyclicInvol2U",
+      "QuandleLaw"
+    ],
+    [
+      130,
+      44,
+      "BiCyclicInvol2U",
+      "KeiLaw"
+    ],
+    [
+      130,
+      45,
+      "BiCyclicInvol2U",
+      "LatinQuandle"
+    ],
+    [
+      130,
+      46,
+      "BiCyclicInvol2U",
+      "RightRackLaw"
+    ],
+    [
+      130,
+      47,
+      "BiCyclicInvol2U",
+      "RightQuandleLaw"
+    ],
+    [
+      130,
+      48,
+      "BiCyclicInvol2U",
+      "LeftLyubashenko"
+    ],
+    [
+      130,
+      49,
+      "BiCyclicInvol2U",
+      "RightLyubashenko"
+    ],
+    [
+      130,
+      50,
+      "BiCyclicInvol2U",
+      "Lyubashenko"
+    ],
+    [
+      130,
+      51,
+      "BiCyclicInvol2U",
+      "InvolLyubashenko"
+    ],
+    [
+      130,
+      52,
+      "BiCyclicInvol2U",
+      "LeftCommutingAct"
+    ],
+    [
+      130,
+      53,
+      "BiCyclicInvol2U",
+      "RightCommutingAct"
+    ],
+    [
+      130,
+      54,
+      "BiCyclicInvol2U",
+      "BiCommutingAct"
+    ],
+    [
+      130,
+      55,
+      "BiCyclicInvol2U",
+      "LeftActionInv"
+    ],
+    [
+      130,
+      56,
+      "BiCyclicInvol2U",
+      "RightActionInv"
+    ],
+    [
+      130,
+      57,
+      "BiCyclicInvol2U",
+      "BiActionInv"
+    ],
+    [
+      130,
+      58,
+      "BiCyclicInvol2U",
+      "LeftActionOrd3"
+    ],
+    [
+      130,
+      59,
+      "BiCyclicInvol2U",
+      "RightActionOrd3"
+    ],
+    [
+      130,
+      60,
+      "BiCyclicInvol2U",
+      "GI_L1_Left"
+    ],
+    [
+      130,
+      61,
+      "BiCyclicInvol2U",
+      "GI_L1_Right"
+    ],
+    [
+      130,
+      62,
+      "BiCyclicInvol2U",
+      "GI_StrongL1"
+    ],
+    [
+      130,
+      69,
+      "BiCyclicInvol2U",
+      "LeftOrbitInv"
+    ],
+    [
+      130,
+      70,
+      "BiCyclicInvol2U",
+      "RightOrbitInv"
+    ],
+    [
+      130,
+      71,
+      "BiCyclicInvol2U",
+      "CrossActInvL"
+    ],
+    [
+      130,
+      72,
+      "BiCyclicInvol2U",
+      "AssocL"
+    ],
+    [
+      130,
+      73,
+      "BiCyclicInvol2U",
+      "AssocR"
+    ],
+    [
+      130,
+      74,
+      "BiCyclicInvol2U",
+      "BothAssoc"
+    ],
+    [
+      130,
+      75,
+      "BiCyclicInvol2U",
+      "MedialL"
+    ],
+    [
+      130,
+      76,
+      "BiCyclicInvol2U",
+      "MedialR"
+    ],
+    [
+      130,
+      77,
+      "BiCyclicInvol2U",
+      "BothMedial"
+    ],
+    [
+      130,
+      78,
+      "BiCyclicInvol2U",
+      "CrossMedial"
+    ],
+    [
+      130,
+      79,
+      "BiCyclicInvol2U",
+      "LeftAltL"
+    ],
+    [
+      130,
+      80,
+      "BiCyclicInvol2U",
+      "RightAltL"
+    ],
+    [
+      130,
+      81,
+      "BiCyclicInvol2U",
+      "FlexibleL"
+    ],
+    [
+      130,
+      82,
+      "BiCyclicInvol2U",
+      "FlexibleR"
+    ],
+    [
+      130,
+      83,
+      "BiCyclicInvol2U",
+      "SelfDualOps"
+    ],
+    [
+      130,
+      84,
+      "BiCyclicInvol2U",
+      "LeftAbsorbLR"
+    ],
+    [
+      130,
+      85,
+      "BiCyclicInvol2U",
+      "RightAbsorbRL"
+    ],
+    [
+      130,
+      86,
+      "BiCyclicInvol2U",
+      "SwapAbsorbLR"
+    ],
+    [
+      130,
+      87,
+      "BiCyclicInvol2U",
+      "SwapAbsorbRL"
+    ],
+    [
+      130,
+      88,
+      "BiCyclicInvol2U",
+      "CrossDistLR"
+    ],
+    [
+      130,
+      89,
+      "BiCyclicInvol2U",
+      "CrossDistRL"
+    ],
+    [
+      130,
+      90,
+      "BiCyclicInvol2U",
+      "BiHomomorphic"
+    ],
+    [
+      130,
+      91,
+      "BiCyclicInvol2U",
+      "CrossAssoc"
+    ],
+    [
+      130,
+      92,
+      "BiCyclicInvol2U",
+      "CrossCommute"
+    ],
+    [
+      130,
+      93,
+      "BiCyclicInvol2U",
+      "FlipInvL"
+    ],
+    [
+      130,
+      94,
+      "BiCyclicInvol2U",
+      "FlipInvR"
+    ],
+    [
+      130,
+      95,
+      "BiCyclicInvol2U",
+      "FlippedInvol"
+    ],
+    [
+      130,
+      96,
+      "BiCyclicInvol2U",
+      "ConstL"
+    ],
+    [
+      130,
+      97,
+      "BiCyclicInvol2U",
+      "ConstR"
+    ],
+    [
+      130,
+      98,
+      "BiCyclicInvol2U",
+      "LeftProj_L"
+    ],
+    [
+      130,
+      99,
+      "BiCyclicInvol2U",
+      "RightProj_R"
+    ],
+    [
+      130,
+      100,
+      "BiCyclicInvol2U",
+      "LeftIdemAct"
+    ],
+    [
+      130,
+      101,
+      "BiCyclicInvol2U",
+      "RightIdemAct"
+    ],
+    [
+      130,
+      102,
+      "BiCyclicInvol2U",
+      "LeftDiagActId"
+    ],
+    [
+      130,
+      103,
+      "BiCyclicInvol2U",
+      "RightDiagActId"
+    ],
+    [
+      130,
+      104,
+      "BiCyclicInvol2U",
+      "LeftDiagFixed"
+    ],
+    [
+      130,
+      105,
+      "BiCyclicInvol2U",
+      "RightDiagFixed"
+    ],
+    [
+      130,
+      106,
+      "BiCyclicInvol2U",
+      "DiagCommuteL"
+    ],
+    [
+      130,
+      107,
+      "BiCyclicInvol2U",
+      "DiagCommuteR"
+    ],
+    [
+      130,
+      112,
+      "BiCyclicInvol2U",
+      "CubicLeft"
+    ],
+    [
+      130,
+      113,
+      "BiCyclicInvol2U",
+      "CubicRight"
+    ],
+    [
+      130,
+      115,
+      "BiCyclicInvol2U",
+      "InvolSqFreeND"
+    ],
+    [
+      130,
+      116,
+      "BiCyclicInvol2U",
+      "InvolSqFreeIrret"
+    ],
+    [
+      130,
+      120,
+      "BiCyclicInvol2U",
+      "LeftIdemLeftLatin"
+    ],
+    [
+      130,
+      121,
+      "BiCyclicInvol2U",
+      "RightIdemRightLatin"
+    ],
+    [
+      130,
+      122,
+      "BiCyclicInvol2U",
+      "SqFreeTwoUnitary"
+    ],
+    [
+      130,
+      123,
+      "BiCyclicInvol2U",
+      "DualSymInvol"
+    ],
+    [
+      130,
+      124,
+      "BiCyclicInvol2U",
+      "DualSymNonDegen"
+    ],
+    [
+      130,
+      125,
+      "BiCyclicInvol2U",
+      "DualSymTwoUnitary"
+    ],
+    [
+      130,
+      126,
+      "BiCyclicInvol2U",
+      "CommLNonDegen"
+    ],
+    [
+      130,
+      127,
+      "BiCyclicInvol2U",
+      "AssocLNonDegen"
+    ],
+    [
+      130,
+      128,
+      "BiCyclicInvol2U",
+      "MedialNonDegen"
+    ],
+    [
+      130,
+      131,
+      "BiCyclicInvol2U",
+      "RackPeriod2"
+    ],
+    [
+      130,
+      132,
+      "BiCyclicInvol2U",
+      "RackPeriod4"
+    ],
+    [
+      130,
+      133,
+      "BiCyclicInvol2U",
+      "LD_Idem"
+    ],
+    [
+      130,
+      134,
+      "BiCyclicInvol2U",
+      "LD_Cancel"
+    ],
+    [
+      130,
+      135,
+      "BiCyclicInvol2U",
+      "BiSelfDist"
+    ],
+    [
+      130,
+      136,
+      "BiCyclicInvol2U",
+      "AllFourSelfDist"
+    ],
+    [
+      130,
+      137,
+      "BiCyclicInvol2U",
+      "LeftTriIdem"
+    ],
+    [
+      130,
+      138,
+      "BiCyclicInvol2U",
+      "RightTriIdem"
+    ],
+    [
+      130,
+      139,
+      "BiCyclicInvol2U",
+      "SwapPairEq"
+    ],
+    [
+      130,
+      140,
+      "BiCyclicInvol2U",
+      "SemiSymL"
+    ],
+    [
+      130,
+      141,
+      "BiCyclicInvol2U",
+      "SemiSymR"
+    ],
+    [
+      130,
+      142,
+      "BiCyclicInvol2U",
+      "SteinerL"
+    ],
+    [
+      132,
+      32,
+      "RackPeriod4",
+      "DiagLInj"
+    ],
+    [
+      134,
+      32,
+      "LD_Cancel",
+      "DiagLInj"
+    ],
+    [
+      136,
+      75,
+      "AllFourSelfDist",
+      "MedialL"
+    ],
+    [
+      136,
+      76,
+      "AllFourSelfDist",
+      "MedialR"
+    ],
+    [
+      136,
+      77,
+      "AllFourSelfDist",
+      "BothMedial"
+    ],
+    [
+      136,
+      81,
+      "AllFourSelfDist",
+      "FlexibleL"
+    ],
+    [
+      136,
+      82,
+      "AllFourSelfDist",
+      "FlexibleR"
+    ],
+    [
+      139,
+      24,
+      "SwapPairEq",
+      "LeftIdem"
+    ],
+    [
+      139,
+      28,
+      "SwapPairEq",
+      "DiagLInvol"
+    ],
+    [
+      139,
+      30,
+      "SwapPairEq",
+      "DiagLIdem"
+    ],
+    [
+      139,
+      32,
+      "SwapPairEq",
+      "DiagLInj"
+    ],
+    [
+      139,
+      68,
+      "SwapPairEq",
+      "Irretractable"
+    ],
+    [
+      139,
+      106,
+      "SwapPairEq",
+      "DiagCommuteL"
+    ],
+    [
+      140,
+      12,
+      "SemiSymL",
+      "LeftCancelL"
+    ],
+    [
+      140,
+      17,
+      "SemiSymL",
+      "LeftLatin"
+    ],
+    [
+      140,
+      27,
+      "SemiSymL",
+      "DiagEqual"
+    ],
+    [
+      140,
+      39,
+      "SemiSymL",
+      "RightSelfDistR"
+    ],
+    [
+      140,
+      49,
+      "SemiSymL",
+      "RightLyubashenko"
+    ],
+    [
+      140,
+      53,
+      "SemiSymL",
+      "RightCommutingAct"
+    ],
+    [
+      140,
+      61,
+      "SemiSymL",
+      "GI_L1_Right"
+    ],
+    [
+      140,
+      64,
+      "SemiSymL",
+      "CyclicRight"
+    ],
+    [
+      140,
+      70,
+      "SemiSymL",
+      "RightOrbitInv"
+    ],
+    [
+      140,
+      75,
+      "SemiSymL",
+      "MedialL"
+    ],
+    [
+      140,
+      76,
+      "SemiSymL",
+      "MedialR"
+    ],
+    [
+      140,
+      77,
+      "SemiSymL",
+      "BothMedial"
+    ],
+    [
+      140,
+      78,
+      "SemiSymL",
+      "CrossMedial"
+    ],
+    [
+      140,
+      84,
+      "SemiSymL",
+      "LeftAbsorbLR"
+    ],
+    [
+      140,
+      89,
+      "SemiSymL",
+      "CrossDistRL"
+    ],
+    [
+      140,
+      107,
+      "SemiSymL",
+      "DiagCommuteR"
+    ],
+    [
+      140,
+      138,
+      "SemiSymL",
+      "RightTriIdem"
+    ],
+    [
+      141,
+      15,
+      "SemiSymR",
+      "RightCancelR"
+    ],
+    [
+      141,
+      18,
+      "SemiSymR",
+      "RightLatin"
+    ],
+    [
+      141,
+      27,
+      "SemiSymR",
+      "DiagEqual"
+    ],
+    [
+      141,
+      36,
+      "SemiSymR",
+      "LeftSelfDist"
+    ],
+    [
+      141,
+      48,
+      "SemiSymR",
+      "LeftLyubashenko"
+    ],
+    [
+      141,
+      52,
+      "SemiSymR",
+      "LeftCommutingAct"
+    ],
+    [
+      141,
+      60,
+      "SemiSymR",
+      "GI_L1_Left"
+    ],
+    [
+      141,
+      63,
+      "SemiSymR",
+      "CyclicLeft"
+    ],
+    [
+      141,
+      69,
+      "SemiSymR",
+      "LeftOrbitInv"
+    ],
+    [
+      141,
+      71,
+      "SemiSymR",
+      "CrossActInvL"
+    ],
+    [
+      141,
+      75,
+      "SemiSymR",
+      "MedialL"
+    ],
+    [
+      141,
+      76,
+      "SemiSymR",
+      "MedialR"
+    ],
+    [
+      141,
+      77,
+      "SemiSymR",
+      "BothMedial"
+    ],
+    [
+      141,
+      78,
+      "SemiSymR",
+      "CrossMedial"
+    ],
+    [
+      141,
+      85,
+      "SemiSymR",
+      "RightAbsorbRL"
+    ],
+    [
+      141,
+      88,
+      "SemiSymR",
+      "CrossDistLR"
+    ],
+    [
+      141,
+      106,
+      "SemiSymR",
+      "DiagCommuteL"
+    ],
+    [
+      141,
+      137,
+      "SemiSymR",
+      "LeftTriIdem"
+    ],
+    [
+      142,
+      37,
+      "SteinerL",
+      "RightSelfDistL"
+    ],
+    [
+      142,
+      75,
+      "SteinerL",
+      "MedialL"
+    ],
+    [
+      142,
+      77,
+      "SteinerL",
+      "BothMedial"
+    ],
+    [
+      142,
+      128,
+      "SteinerL",
+      "MedialNonDegen"
+    ],
+    [
+      142,
+      136,
+      "SteinerL",
+      "AllFourSelfDist"
+    ]
+  ]
+}

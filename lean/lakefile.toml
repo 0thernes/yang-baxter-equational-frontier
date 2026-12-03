@@ -1,0 +1,19 @@
+name = "yb-lattice"
+version = "1.0.0"
+defaultTargets = ["YBLattice", "Solution", "VerifyAxioms"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "YBLattice"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "VerifyAxioms"

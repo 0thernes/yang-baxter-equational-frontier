@@ -1,0 +1,59 @@
+# SPDX-License-Identifier: Apache-2.0
+# Lean 4 build caches & huge NDJSON exports
+lean/.lake/
+*.olean
+*.ilean
+*.trace
+*.ndjson
+
+# Native compiled binaries & object files
+native/build/
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.out
+
+# Rust & Zig build artifacts
+rust/yb-forge/target/
+zig_oracle/.zig-cache/
+zig_oracle/zig-out/
+zig_oracle/zig_oracle
+zig_oracle/zig_oracle.exe
+
+# Eshkol compiled binaries
+eshkol/*.exe
+eshkol/*.o
+eshkol/yb_cocycle_qgt_ad
+
+# LaTeX build intermediates (dist/ holds frozen PDF & arXiv tarball)
+paper/build/
+paper/figures/*.aux
+paper/figures/*.log
+paper/figures/*.tex
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.synctex.gz
+*.toc
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & OS junk
+.env
+.env.local
+!.env.example
+.DS_Store
+Thumbs.db
+*.tmp

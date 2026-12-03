@@ -1,0 +1,30 @@
+# SPDX-License-Identifier: CC-BY-4.0
+cff-version: 1.2.0
+title: "BRAID-LATTICE: Characteristic-2 Rigidity, Unimodular SL4(Z) Perfect-Tensor Yang-Baxter Gates, Birack 2-Cocycle Quantum Geometry, and a 20,258-Theorem Machine-Checked Equational Atlas"
+message: "If you use this software, Lean 4 formalization, or preprint, please cite it as below."
+type: software
+version: "1.0.0"
+date-released: "2026-12-03"
+license: Apache-2.0
+repository-code: "https://github.com/0thernes/yang-baxter-equational-frontier"
+url: "https://0thernes.art"
+authors:
+  - family-names: Donahue
+    given-names: Alexander Stephen
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    email: "0_0@0thernes.art"
+    city: Spokane
+    region: WA
+    country: US
+keywords:
+  - set-theoretic-yang-baxter-equation
+  - 2-unitary-gates
+  - absolutely-maximally-entangled-states
+  - dual-unitary-circuits
+  - birack-cohomology
+  - quantum-geometric-tensor
+  - laver-tables
+  - equational-theories
+  - lean4
+  - formal-verification
+abstract: "Machine-checked Lean 4.35.0 formalization (26,059 swept theorems across 6 independent kernels), polyglot differential verification stack, and AMS-LaTeX preprint on Set-Theoretic Yang-Baxter Algebras, Characteristic-2 Rigidity in GL_4(R), all-square SL_4(Z) 2-unitary AME(4, m^2) gates, rank-2 birack 2-cocycle quantum geometry, and a 144x144 equational implication atlas (98.38% closed)."

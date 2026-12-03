@@ -1,0 +1,47 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Alexander Stephen Donahue
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yblattice"
+version = "1.0.0"
+description = "BRAID-LATTICE: Set-Theoretic Yang-Baxter Algebra Equational Atlas, Characteristic-2 Rigidity, and Polyglot Verification Suite"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Alexander Stephen Donahue", email = "0_0@0thernes.art" },
+]
+keywords = ["yang-baxter", "2-unitary", "quantum-information", "lean4", "equational-theories"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Mathematics",
+  "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = []
+
+[project.optional-dependencies]
+sat = ["python-sat>=1.8.dev13"]
+dev = ["ruff>=0.6.0", "mypy>=1.10.0"]
+
+[project.urls]
+Homepage = "https://0thernes.art"
+Repository = "https://github.com/0thernes/yang-baxter-equational-frontier"
+
+[tool.setuptools.packages.find]
+where = ["python"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.mypy]
+python_version = "3.9"
+strict = false
+warn_unused_ignores = true

@@ -1,0 +1,42 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Alexander Stephen Donahue
+#
+# Machine-readable formalization metadata (Playbook v1.3 / Palomar compatibility).
+schema_version: "1.0.0"
+project: "BRAID-LATTICE: Set-Theoretic Quantum Yang-Baxter & 2-Unitary Equational Implication Atlas"
+toolchain: "leanprover/lean4:v4.35.0"
+mathlib_dependency: false
+palomar_module_headers: true
+permitted_axioms:
+  - "propext"
+  - "Classical.choice"
+  - "Quot.sound"
+forbidden_axioms:
+  - "sorryAx"
+  - "Lean.ofReduceBool"
+  - "Lean.trustCompiler"
+targets:
+  library: "YBLattice"
+  challenge: "Challenge"
+  solution: "Solution"
+  axiom_audit: "VerifyAxioms"
+counts:
+  canonical_laws: 144
+  total_ordered_pairs: 20592
+  atlas_proved_implications: 1845
+  atlas_proved_separations: 18413
+  atlas_resolved_pairs: 20258
+  atlas_open_frontier_pairs: 334
+  deep_frontier_theorems: 23
+  challenge_targets: 32
+  minimal_finite_witnesses: 77
+  parallel_shards: 36
+independent_kernels_verified:
+  - "lean (v4.35.0)"
+  - "leanchecker --fresh"
+  - "leanchecker-paranoid --fresh"
+  - "con-leche --verified"
+  - "con-ron --verified"
+  - "nanoda_bin (0.4.19)"
+ci_optional_kernels:
+  - "lean4lean (Linux CI; Windows v4.35.0 build hits upstream Std.olean header error)"

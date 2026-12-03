@@ -1,0 +1,1157 @@
+{
+  "count": 144,
+  "laws": [
+    {
+      "idx": 0,
+      "code": "L000",
+      "name": "TrivialSYBA",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; x = y",
+      "lean_body": "\u2200 x y : \u03b1, x = y"
+    },
+    {
+      "idx": 1,
+      "code": "L001",
+      "name": "IdMap",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; x \\triangleright y = x \\land x \\triangleleft y = y",
+      "lean_body": "\u2200 x y : \u03b1, A.actL x y = x \u2227 A.actR x y = y"
+    },
+    {
+      "idx": 2,
+      "code": "L002",
+      "name": "SwapMap",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; x \\triangleright y = y \\land x \\triangleleft y = x",
+      "lean_body": "\u2200 x y : \u03b1, A.actL x y = y \u2227 A.actR x y = x"
+    },
+    {
+      "idx": 3,
+      "code": "L003",
+      "name": "Involutive",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; r^2(x,y) = (x,y)",
+      "lean_body": "\u2200 x y : \u03b1, A.rPow 2 (x, y) = (x, y)"
+    },
+    {
+      "idx": 4,
+      "code": "L004",
+      "name": "CubicBraid",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; r^3(x,y) = (x,y)",
+      "lean_body": "\u2200 x y : \u03b1, A.rPow 3 (x, y) = (x, y)"
+    },
+    {
+      "idx": 5,
+      "code": "L005",
+      "name": "QuarticBraid",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; r^4(x,y) = (x,y)",
+      "lean_body": "\u2200 x y : \u03b1, A.rPow 4 (x, y) = (x, y)"
+    },
+    {
+      "idx": 6,
+      "code": "L006",
+      "name": "SexticBraid",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; r^6(x,y) = (x,y)",
+      "lean_body": "\u2200 x y : \u03b1, A.rPow 6 (x, y) = (x, y)"
+    },
+    {
+      "idx": 7,
+      "code": "L007",
+      "name": "IdempotentR",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; r^2(x,y) = r(x,y)",
+      "lean_body": "\u2200 x y : \u03b1, A.rPow 2 (x, y) = A.rMap (x, y)"
+    },
+    {
+      "idx": 8,
+      "code": "L008",
+      "name": "DualSymmetric",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; x \\triangleright y = y \\triangleleft x",
+      "lean_body": "\u2200 x y : \u03b1, A.actL x y = A.actR y x"
+    },
+    {
+      "idx": 9,
+      "code": "L009",
+      "name": "CommutativeL",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; x \\triangleright y = y \\triangleright x",
+      "lean_body": "\u2200 x y : \u03b1, A.actL x y = A.actL y x"
+    },
+    {
+      "idx": 10,
+      "code": "L010",
+      "name": "CommutativeR",
+      "family": "F0_BraidOrder",
+      "latex": "\\forall x,y,\\; x \\triangleleft y = y \\triangleleft x",
+      "lean_body": "\u2200 x y : \u03b1, A.actR x y = A.actR y x"
+    },
+    {
+      "idx": 11,
+      "code": "L011",
+      "name": "BothCommutative",
+      "family": "F0_BraidOrder",
+      "latex": "\\mathrm{CommutativeL} \\land \\mathrm{CommutativeR}",
+      "lean_body": "(\u2200 x y : \u03b1, A.actL x y = A.actL y x) \u2227 (\u2200 x y : \u03b1, A.actR x y = A.actR y x)"
+    },
+    {
+      "idx": 12,
+      "code": "L012",
+      "name": "LeftCancelL",
+      "family": "F1_Unitarity",
+      "latex": "\\forall x,y,z,\\; x\\triangleright y = x\\triangleright z \\Rightarrow y=z",
+      "lean_body": "\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z"
+    },
+    {
+      "idx": 13,
+      "code": "L013",
+      "name": "RightCancelL",
+      "family": "F1_Unitarity",
+      "latex": "\\forall x,y,z,\\; x\\triangleright z = y\\triangleright z \\Rightarrow x=y",
+      "lean_body": "\u2200 x y z : \u03b1, A.actL x z = A.actL y z \u2192 x = y"
+    },
+    {
+      "idx": 14,
+      "code": "L014",
+      "name": "LeftCancelR",
+      "family": "F1_Unitarity",
+      "latex": "\\forall x,y,z,\\; x\\triangleleft y = x\\triangleleft z \\Rightarrow y=z",
+      "lean_body": "\u2200 x y z : \u03b1, A.actR x y = A.actR x z \u2192 y = z"
+    },
+    {
+      "idx": 15,
+      "code": "L015",
+      "name": "RightCancelR",
+      "family": "F1_Unitarity",
+      "latex": "\\forall x,y,z,\\; x\\triangleleft z = y\\triangleleft z \\Rightarrow x=y",
+      "lean_body": "\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y"
+    },
+    {
+      "idx": 16,
+      "code": "L016",
+      "name": "NonDegenerate",
+      "family": "F1_Unitarity",
+      "latex": "\\mathrm{LeftCancelL} \\land \\mathrm{RightCancelR}",
+      "lean_body": "(\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y)"
+    },
+    {
+      "idx": 17,
+      "code": "L017",
+      "name": "LeftLatin",
+      "family": "F1_Unitarity",
+      "latex": "\\mathrm{LeftCancelL} \\land \\mathrm{RightCancelL}",
+      "lean_body": "(\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actL x z = A.actL y z \u2192 x = y)"
+    },
+    {
+      "idx": 18,
+      "code": "L018",
+      "name": "RightLatin",
+      "family": "F1_Unitarity",
+      "latex": "\\mathrm{LeftCancelR} \\land \\mathrm{RightCancelR}",
+      "lean_body": "(\u2200 x y z : \u03b1, A.actR x y = A.actR x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y)"
+    },
+    {
+      "idx": 19,
+      "code": "L019",
+      "name": "BiLatin",
+      "family": "F1_Unitarity",
+      "latex": "\\mathrm{LeftLatin} \\land \\mathrm{RightLatin}",
+      "lean_body": "(\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actL x z = A.actL y z \u2192 x = y) \u2227 (\u2200 x y z : \u03b1, A.actR x y = A.actR x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y)"
+    },
+    {
+      "idx": 20,
+      "code": "L020",
+      "name": "InjectiveR",
+      "family": "F1_Unitarity",
+      "latex": "\\forall x_1,y_1,x_2,y_2,\\; r(x_1,y_1)=r(x_2,y_2) \\Rightarrow x_1=x_2 \\land y_1=y_2",
+      "lean_body": "\u2200 x\u2081 y\u2081 x\u2082 y\u2082 : \u03b1, A.actL x\u2081 y\u2081 = A.actL x\u2082 y\u2082 \u2192 A.actR x\u2081 y\u2081 = A.actR x\u2082 y\u2082 \u2192 x\u2081 = x\u2082 \u2227 y\u2081 = y\u2082"
+    },
+    {
+      "idx": 21,
+      "code": "L021",
+      "name": "DualUnitary",
+      "family": "F1_Unitarity",
+      "latex": "\\mathrm{InjectiveR} \\land \\mathrm{NonDegenerate}",
+      "lean_body": "(\u2200 x\u2081 y\u2081 x\u2082 y\u2082 : \u03b1, A.actL x\u2081 y\u2081 = A.actL x\u2082 y\u2082 \u2192 A.actR x\u2081 y\u2081 = A.actR x\u2082 y\u2082 \u2192 x\u2081 = x\u2082 \u2227 y\u2081 = y\u2082) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y)"
+    },
+    {
+      "idx": 22,
+      "code": "L022",
+      "name": "TwoUnitary",
+      "family": "F1_Unitarity",
+      "latex": "\\mathrm{InjectiveR} \\land \\mathrm{BiLatin}",
+      "lean_body": "(\u2200 x\u2081 y\u2081 x\u2082 y\u2082 : \u03b1, A.actL x\u2081 y\u2081 = A.actL x\u2082 y\u2082 \u2192 A.actR x\u2081 y\u2081 = A.actR x\u2082 y\u2082 \u2192 x\u2081 = x\u2082 \u2227 y\u2081 = y\u2082) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actL x z = A.actL y z \u2192 x = y) \u2227 (\u2200 x y z : \u03b1, A.actR x y = A.actR x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y)"
+    },
+    {
+      "idx": 23,
+      "code": "L023",
+      "name": "InvolTwoUnitary",
+      "family": "F1_Unitarity",
+      "latex": "\\mathrm{Involutive} \\land \\mathrm{TwoUnitary}",
+      "lean_body": "(\u2200 x y : \u03b1, A.rPow 2 (x, y) = (x, y)) \u2227 (\u2200 x\u2081 y\u2081 x\u2082 y\u2082 : \u03b1, A.actL x\u2081 y\u2081 = A.actL x\u2082 y\u2082 \u2192 A.actR x\u2081 y\u2081 = A.actR x\u2082 y\u2082 \u2192 x\u2081 = x\u2082 \u2227 y\u2081 = y\u2082) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actL x z = A.actL y z \u2192 x = y) \u2227 (\u2200 x y z : \u03b1, A.actR x y = A.actR x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y)"
+    },
+    {
+      "idx": 24,
+      "code": "L024",
+      "name": "LeftIdem",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,\\; x\\triangleright x = x",
+      "lean_body": "\u2200 x : \u03b1, A.actL x x = x"
+    },
+    {
+      "idx": 25,
+      "code": "L025",
+      "name": "RightIdem",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,\\; x\\triangleleft x = x",
+      "lean_body": "\u2200 x : \u03b1, A.actR x x = x"
+    },
+    {
+      "idx": 26,
+      "code": "L026",
+      "name": "SquareFree",
+      "family": "F2_Diagonal",
+      "latex": "\\mathrm{LeftIdem} \\land \\mathrm{RightIdem}",
+      "lean_body": "(\u2200 x : \u03b1, A.actL x x = x) \u2227 (\u2200 x : \u03b1, A.actR x x = x)"
+    },
+    {
+      "idx": 27,
+      "code": "L027",
+      "name": "DiagEqual",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,\\; x\\triangleright x = x\\triangleleft x",
+      "lean_body": "\u2200 x : \u03b1, A.actL x x = A.actR x x"
+    },
+    {
+      "idx": 28,
+      "code": "L028",
+      "name": "DiagLInvol",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,\\; (x\\triangleright x)\\triangleright(x\\triangleright x) = x",
+      "lean_body": "\u2200 x : \u03b1, A.actL (A.actL x x) (A.actL x x) = x"
+    },
+    {
+      "idx": 29,
+      "code": "L029",
+      "name": "DiagRInvol",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,\\; (x\\triangleleft x)\\triangleleft(x\\triangleleft x) = x",
+      "lean_body": "\u2200 x : \u03b1, A.actR (A.actR x x) (A.actR x x) = x"
+    },
+    {
+      "idx": 30,
+      "code": "L030",
+      "name": "DiagLIdem",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,\\; (x\\triangleright x)\\triangleright(x\\triangleright x) = x\\triangleright x",
+      "lean_body": "\u2200 x : \u03b1, A.actL (A.actL x x) (A.actL x x) = A.actL x x"
+    },
+    {
+      "idx": 31,
+      "code": "L031",
+      "name": "DiagRIdem",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,\\; (x\\triangleleft x)\\triangleleft(x\\triangleleft x) = x\\triangleleft x",
+      "lean_body": "\u2200 x : \u03b1, A.actR (A.actR x x) (A.actR x x) = A.actR x x"
+    },
+    {
+      "idx": 32,
+      "code": "L032",
+      "name": "DiagLInj",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,y,\\; x\\triangleright x = y\\triangleright y \\Rightarrow x=y",
+      "lean_body": "\u2200 x y : \u03b1, A.actL x x = A.actL y y \u2192 x = y"
+    },
+    {
+      "idx": 33,
+      "code": "L033",
+      "name": "DiagRInj",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,y,\\; x\\triangleleft x = y\\triangleleft y \\Rightarrow x=y",
+      "lean_body": "\u2200 x y : \u03b1, A.actR x x = A.actR y y \u2192 x = y"
+    },
+    {
+      "idx": 34,
+      "code": "L034",
+      "name": "DiagLConst",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,y,\\; x\\triangleright x = y\\triangleright y",
+      "lean_body": "\u2200 x y : \u03b1, A.actL x x = A.actL y y"
+    },
+    {
+      "idx": 35,
+      "code": "L035",
+      "name": "DiagRConst",
+      "family": "F2_Diagonal",
+      "latex": "\\forall x,y,\\; x\\triangleleft x = y\\triangleleft y",
+      "lean_body": "\u2200 x y : \u03b1, A.actR x x = A.actR y y"
+    },
+    {
+      "idx": 36,
+      "code": "L036",
+      "name": "LeftSelfDist",
+      "family": "F3_SelfDist",
+      "latex": "\\forall x,y,z,\\; x\\triangleright(y\\triangleright z) = (x\\triangleright y)\\triangleright(x\\triangleright z)",
+      "lean_body": "\u2200 x y z : \u03b1, A.actL x (A.actL y z) = A.actL (A.actL x y) (A.actL x z)"
+    },
+    {
+      "idx": 37,
+      "code": "L037",
+      "name": "RightSelfDistL",
+      "family": "F3_SelfDist",
+      "latex": "\\forall x,y,z,\\; (x\\triangleright y)\\triangleright z = (x\\triangleright z)\\triangleright(y\\triangleright z)",
+      "lean_body": "\u2200 x y z : \u03b1, A.actL (A.actL x y) z = A.actL (A.actL x z) (A.actL y z)"
+    },
+    {
+      "idx": 38,
+      "code": "L038",
+      "name": "LeftSelfDistR",
+      "family": "F3_SelfDist",
+      "latex": "\\forall x,y,z,\\; x\\triangleleft(y\\triangleleft z) = (x\\triangleleft y)\\triangleleft(x\\triangleleft z)",
+      "lean_body": "\u2200 x y z : \u03b1, A.actR x (A.actR y z) = A.actR (A.actR x y) (A.actR x z)"
+    },
+    {
+      "idx": 39,
+      "code": "L039",
+      "name": "RightSelfDistR",
+      "family": "F3_SelfDist",
+      "latex": "\\forall x,y,z,\\; (x\\triangleleft y)\\triangleleft z = (x\\triangleleft z)\\triangleleft(y\\triangleleft z)",
+      "lean_body": "\u2200 x y z : \u03b1, A.actR (A.actR x y) z = A.actR (A.actR x z) (A.actR y z)"
+    },
+    {
+      "idx": 40,
+      "code": "L040",
+      "name": "RightProjR",
+      "family": "F3_SelfDist",
+      "latex": "\\forall x,y,\\; x\\triangleleft y = x",
+      "lean_body": "\u2200 x y : \u03b1, A.actR x y = x"
+    },
+    {
+      "idx": 41,
+      "code": "L041",
+      "name": "LeftProjL",
+      "family": "F3_SelfDist",
+      "latex": "\\forall x,y,\\; x\\triangleright y = y",
+      "lean_body": "\u2200 x y : \u03b1, A.actL x y = y"
+    },
+    {
+      "idx": 42,
+      "code": "L042",
+      "name": "RackLaw",
+      "family": "F3_SelfDist",
+      "latex": "\\mathrm{RightProjR} \\land \\mathrm{LeftCancelL}",
+      "lean_body": "(\u2200 x y : \u03b1, A.actR x y = x) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z)"
+    },
+    {
+      "idx": 43,
+      "code": "L043",
+      "name": "QuandleLaw",
+      "family": "F3_SelfDist",
+      "latex": "\\mathrm{RackLaw} \\land \\mathrm{LeftIdem}",
+      "lean_body": "(\u2200 x y : \u03b1, A.actR x y = x) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x : \u03b1, A.actL x x = x)"
+    },
+    {
+      "idx": 44,
+      "code": "L044",
+      "name": "KeiLaw",
+      "family": "F3_SelfDist",
+      "latex": "\\mathrm{RightProjR} \\land \\mathrm{LeftIdem} \\land \\mathrm{LeftActionInv}",
+      "lean_body": "(\u2200 x y : \u03b1, A.actR x y = x) \u2227 (\u2200 x : \u03b1, A.actL x x = x) \u2227 (\u2200 x y : \u03b1, A.actL x (A.actL x y) = y)"
+    },
+    {
+      "idx": 45,
+      "code": "L045",
+      "name": "LatinQuandle",
+      "family": "F3_SelfDist",
+      "latex": "\\mathrm{QuandleLaw} \\land \\mathrm{RightCancelL}",
+      "lean_body": "(\u2200 x y : \u03b1, A.actR x y = x) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x : \u03b1, A.actL x x = x) \u2227 (\u2200 x y z : \u03b1, A.actL x z = A.actL y z \u2192 x = y)"
+    },
+    {
+      "idx": 46,
+      "code": "L046",
+      "name": "RightRackLaw",
+      "family": "F3_SelfDist",
+      "latex": "\\mathrm{LeftProjL} \\land \\mathrm{RightCancelR}",
+      "lean_body": "(\u2200 x y : \u03b1, A.actL x y = y) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y)"
+    },
+    {
+      "idx": 47,
+      "code": "L047",
+      "name": "RightQuandleLaw",
+      "family": "F3_SelfDist",
+      "latex": "\\mathrm{RightRackLaw} \\land \\mathrm{RightIdem}",
+      "lean_body": "(\u2200 x y : \u03b1, A.actL x y = y) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y) \u2227 (\u2200 x : \u03b1, A.actR x x = x)"
+    },
+    {
+      "idx": 48,
+      "code": "L048",
+      "name": "LeftLyubashenko",
+      "family": "F4_Lyubashenko",
+      "latex": "\\forall x,y,z,\\; x\\triangleright z = y\\triangleright z",
+      "lean_body": "\u2200 x y z : \u03b1, A.actL x z = A.actL y z"
+    },
+    {
+      "idx": 49,
+      "code": "L049",
+      "name": "RightLyubashenko",
+      "family": "F4_Lyubashenko",
+      "latex": "\\forall x,y,z,\\; x\\triangleleft y = x\\triangleleft z",
+      "lean_body": "\u2200 x y z : \u03b1, A.actR x y = A.actR x z"
+    },
+    {
+      "idx": 50,
+      "code": "L050",
+      "name": "Lyubashenko",
+      "family": "F4_Lyubashenko",
+      "latex": "\\mathrm{LeftLyubashenko} \\land \\mathrm{RightLyubashenko}",
+      "lean_body": "(\u2200 x y z : \u03b1, A.actL x z = A.actL y z) \u2227 (\u2200 x y z : \u03b1, A.actR x y = A.actR x z)"
+    },
+    {
+      "idx": 51,
+      "code": "L051",
+      "name": "InvolLyubashenko",
+      "family": "F4_Lyubashenko",
+      "latex": "\\mathrm{Lyubashenko} \\land \\mathrm{Involutive}",
+      "lean_body": "(\u2200 x y z : \u03b1, A.actL x z = A.actL y z) \u2227 (\u2200 x y z : \u03b1, A.actR x y = A.actR x z) \u2227 (\u2200 x y : \u03b1, A.rPow 2 (x, y) = (x, y))"
+    },
+    {
+      "idx": 52,
+      "code": "L052",
+      "name": "LeftCommutingAct",
+      "family": "F4_Lyubashenko",
+      "latex": "\\forall x,y,z,\\; x\\triangleright(y\\triangleright z) = y\\triangleright(x\\triangleright z)",
+      "lean_body": "\u2200 x y z : \u03b1, A.actL x (A.actL y z) = A.actL y (A.actL x z)"
+    },
+    {
+      "idx": 53,
+      "code": "L053",
+      "name": "RightCommutingAct",
+      "family": "F4_Lyubashenko",
+      "latex": "\\forall x,y,z,\\; (z\\triangleleft y)\\triangleleft x = (z\\triangleleft x)\\triangleleft y",
+      "lean_body": "\u2200 x y z : \u03b1, A.actR (A.actR z y) x = A.actR (A.actR z x) y"
+    },
+    {
+      "idx": 54,
+      "code": "L054",
+      "name": "BiCommutingAct",
+      "family": "F4_Lyubashenko",
+      "latex": "\\mathrm{LeftCommutingAct} \\land \\mathrm{RightCommutingAct}",
+      "lean_body": "(\u2200 x y z : \u03b1, A.actL x (A.actL y z) = A.actL y (A.actL x z)) \u2227 (\u2200 x y z : \u03b1, A.actR (A.actR z y) x = A.actR (A.actR z x) y)"
+    },
+    {
+      "idx": 55,
+      "code": "L055",
+      "name": "LeftActionInv",
+      "family": "F4_Lyubashenko",
+      "latex": "\\forall x,y,\\; x\\triangleright(x\\triangleright y) = y",
+      "lean_body": "\u2200 x y : \u03b1, A.actL x (A.actL x y) = y"
+    },
+    {
+      "idx": 56,
+      "code": "L056",
+      "name": "RightActionInv",
+      "family": "F4_Lyubashenko",
+      "latex": "\\forall x,y,\\; (x\\triangleleft y)\\triangleleft y = x",
+      "lean_body": "\u2200 x y : \u03b1, A.actR (A.actR x y) y = x"
+    },
+    {
+      "idx": 57,
+      "code": "L057",
+      "name": "BiActionInv",
+      "family": "F4_Lyubashenko",
+      "latex": "\\mathrm{LeftActionInv} \\land \\mathrm{RightActionInv}",
+      "lean_body": "(\u2200 x y : \u03b1, A.actL x (A.actL x y) = y) \u2227 (\u2200 x y : \u03b1, A.actR (A.actR x y) y = x)"
+    },
+    {
+      "idx": 58,
+      "code": "L058",
+      "name": "LeftActionOrd3",
+      "family": "F4_Lyubashenko",
+      "latex": "\\forall x,y,\\; x\\triangleright(x\\triangleright(x\\triangleright y)) = y",
+      "lean_body": "\u2200 x y : \u03b1, A.actL x (A.actL x (A.actL x y)) = y"
+    },
+    {
+      "idx": 59,
+      "code": "L059",
+      "name": "RightActionOrd3",
+      "family": "F4_Lyubashenko",
+      "latex": "\\forall x,y,\\; ((x\\triangleleft y)\\triangleleft y)\\triangleleft y = x",
+      "lean_body": "\u2200 x y : \u03b1, A.actR (A.actR (A.actR x y) y) y = x"
+    },
+    {
+      "idx": 60,
+      "code": "L060",
+      "name": "GI_L1_Left",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,z,\\; (x\\triangleright y)\\triangleright z = y\\triangleright z",
+      "lean_body": "\u2200 x y z : \u03b1, A.actL (A.actL x y) z = A.actL y z"
+    },
+    {
+      "idx": 61,
+      "code": "L061",
+      "name": "GI_L1_Right",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,z,\\; z\\triangleleft(x\\triangleleft y) = z\\triangleleft x",
+      "lean_body": "\u2200 x y z : \u03b1, A.actR z (A.actR x y) = A.actR z x"
+    },
+    {
+      "idx": 62,
+      "code": "L062",
+      "name": "GI_StrongL1",
+      "family": "F5_Retract",
+      "latex": "\\mathrm{GI\\_L1\\_Left} \\land \\mathrm{GI\\_L1\\_Right}",
+      "lean_body": "(\u2200 x y z : \u03b1, A.actL (A.actL x y) z = A.actL y z) \u2227 (\u2200 x y z : \u03b1, A.actR z (A.actR x y) = A.actR z x)"
+    },
+    {
+      "idx": 63,
+      "code": "L063",
+      "name": "CyclicLeft",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,z,\\; (x\\triangleright y)\\triangleright(x\\triangleright z) = (y\\triangleright x)\\triangleright(y\\triangleright z)",
+      "lean_body": "\u2200 x y z : \u03b1, A.actL (A.actL x y) (A.actL x z) = A.actL (A.actL y x) (A.actL y z)"
+    },
+    {
+      "idx": 64,
+      "code": "L064",
+      "name": "CyclicRight",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,z,\\; (z\\triangleleft x)\\triangleleft(y\\triangleleft x) = (z\\triangleleft y)\\triangleleft(x\\triangleleft y)",
+      "lean_body": "\u2200 x y z : \u03b1, A.actR (A.actR z x) (A.actR y x) = A.actR (A.actR z y) (A.actR x y)"
+    },
+    {
+      "idx": 65,
+      "code": "L065",
+      "name": "BiCyclic",
+      "family": "F5_Retract",
+      "latex": "\\mathrm{CyclicLeft} \\land \\mathrm{CyclicRight}",
+      "lean_body": "(\u2200 x y z : \u03b1, A.actL (A.actL x y) (A.actL x z) = A.actL (A.actL y x) (A.actL y z)) \u2227 (\u2200 x y z : \u03b1, A.actR (A.actR z x) (A.actR y x) = A.actR (A.actR z y) (A.actR x y))"
+    },
+    {
+      "idx": 66,
+      "code": "L066",
+      "name": "LeftFaithful",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,\\; (\\forall z,\\; x\\triangleright z = y\\triangleright z) \\Rightarrow x=y",
+      "lean_body": "\u2200 x y : \u03b1, (\u2200 z : \u03b1, A.actL x z = A.actL y z) \u2192 x = y"
+    },
+    {
+      "idx": 67,
+      "code": "L067",
+      "name": "RightFaithful",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,\\; (\\forall z,\\; z\\triangleleft x = z\\triangleleft y) \\Rightarrow x=y",
+      "lean_body": "\u2200 x y : \u03b1, (\u2200 z : \u03b1, A.actR z x = A.actR z y) \u2192 x = y"
+    },
+    {
+      "idx": 68,
+      "code": "L068",
+      "name": "Irretractable",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,\\; (\\forall z, x\\triangleright z=y\\triangleright z) \\land (\\forall z, z\\triangleleft x=z\\triangleleft y) \\Rightarrow x=y",
+      "lean_body": "\u2200 x y : \u03b1, (\u2200 z : \u03b1, A.actL x z = A.actL y z) \u2192 (\u2200 z : \u03b1, A.actR z x = A.actR z y) \u2192 x = y"
+    },
+    {
+      "idx": 69,
+      "code": "L069",
+      "name": "LeftOrbitInv",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,z,\\; (x\\triangleright y)\\triangleright z = x\\triangleright z",
+      "lean_body": "\u2200 x y z : \u03b1, A.actL (A.actL x y) z = A.actL x z"
+    },
+    {
+      "idx": 70,
+      "code": "L070",
+      "name": "RightOrbitInv",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,z,\\; z\\triangleleft(x\\triangleleft y) = z\\triangleleft y",
+      "lean_body": "\u2200 x y z : \u03b1, A.actR z (A.actR x y) = A.actR z y"
+    },
+    {
+      "idx": 71,
+      "code": "L071",
+      "name": "CrossActInvL",
+      "family": "F5_Retract",
+      "latex": "\\forall x,y,z,\\; (x\\triangleleft y)\\triangleright z = x\\triangleright z",
+      "lean_body": "\u2200 x y z : \u03b1, A.actL (A.actR x y) z = A.actL x z"
+    },
+    {
+      "idx": 72,
+      "code": "L072",
+      "name": "AssocL",
+      "family": "F6_Medial",
+      "latex": "\\forall x,y,z,\\; (x\\triangleright y)\\triangleright z = x\\triangleright(y\\triangleright z)",
+      "lean_body": "\u2200 x y z : \u03b1, A.actL (A.actL x y) z = A.actL x (A.actL y z)"
+    },
+    {
+      "idx": 73,
+      "code": "L073",
+      "name": "AssocR",
+      "family": "F6_Medial",
+      "latex": "\\forall x,y,z,\\; (x\\triangleleft y)\\triangleleft z = x\\triangleleft(y\\triangleleft z)",
+      "lean_body": "\u2200 x y z : \u03b1, A.actR (A.actR x y) z = A.actR x (A.actR y z)"
+    },
+    {
+      "idx": 74,
+      "code": "L074",
+      "name": "BothAssoc",
+      "family": "F6_Medial",
+      "latex": "\\mathrm{AssocL} \\land \\mathrm{AssocR}",
+      "lean_body": "(\u2200 x y z : \u03b1, A.actL (A.actL x y) z = A.actL x (A.actL y z)) \u2227 (\u2200 x y z : \u03b1, A.actR (A.actR x y) z = A.actR x (A.actR y z))"
+    },
+    {
+      "idx": 75,
+      "code": "L075",
+      "name": "MedialL",
+      "family": "F6_Medial",
+      "latex": "\\forall w,x,y,z,\\; (w\\triangleright x)\\triangleright(y\\triangleright z) = (w\\triangleright y)\\triangleright(x\\triangleright z)",
+      "lean_body": "\u2200 w x y z : \u03b1, A.actL (A.actL w x) (A.actL y z) = A.actL (A.actL w y) (A.actL x z)"
+    },
+    {
+      "idx": 76,
+      "code": "L076",
+      "name": "MedialR",
+      "family": "F6_Medial",
+      "latex": "\\forall w,x,y,z,\\; (w\\triangleleft x)\\triangleleft(y\\triangleleft z) = (w\\triangleleft y)\\triangleleft(x\\triangleleft z)",
+      "lean_body": "\u2200 w x y z : \u03b1, A.actR (A.actR w x) (A.actR y z) = A.actR (A.actR w y) (A.actR x z)"
+    },
+    {
+      "idx": 77,
+      "code": "L077",
+      "name": "BothMedial",
+      "family": "F6_Medial",
+      "latex": "\\mathrm{MedialL} \\land \\mathrm{MedialR}",
+      "lean_body": "(\u2200 w x y z : \u03b1, A.actL (A.actL w x) (A.actL y z) = A.actL (A.actL w y) (A.actL x z)) \u2227 (\u2200 w x y z : \u03b1, A.actR (A.actR w x) (A.actR y z) = A.actR (A.actR w y) (A.actR x z))"
+    },
+    {
+      "idx": 78,
+      "code": "L078",
+      "name": "CrossMedial",
+      "family": "F6_Medial",
+      "latex": "\\forall w,x,y,z,\\; (w\\triangleright x)\\triangleleft(y\\triangleright z) = (w\\triangleleft y)\\triangleright(x\\triangleleft z)",
+      "lean_body": "\u2200 w x y z : \u03b1, A.actR (A.actL w x) (A.actL y z) = A.actL (A.actR w y) (A.actR x z)"
+    },
+    {
+      "idx": 79,
+      "code": "L079",
+      "name": "LeftAltL",
+      "family": "F6_Medial",
+      "latex": "\\forall x,y,\\; x\\triangleright(x\\triangleright y) = (x\\triangleright x)\\triangleright y",
+      "lean_body": "\u2200 x y : \u03b1, A.actL x (A.actL x y) = A.actL (A.actL x x) y"
+    },
+    {
+      "idx": 80,
+      "code": "L080",
+      "name": "RightAltL",
+      "family": "F6_Medial",
+      "latex": "\\forall x,y,\\; (x\\triangleright y)\\triangleright y = x\\triangleright(y\\triangleright y)",
+      "lean_body": "\u2200 x y : \u03b1, A.actL (A.actL x y) y = A.actL x (A.actL y y)"
+    },
+    {
+      "idx": 81,
+      "code": "L081",
+      "name": "FlexibleL",
+      "family": "F6_Medial",
+      "latex": "\\forall x,y,\\; x\\triangleright(y\\triangleright x) = (x\\triangleright y)\\triangleright x",
+      "lean_body": "\u2200 x y : \u03b1, A.actL x (A.actL y x) = A.actL (A.actL x y) x"
+    },
+    {
+      "idx": 82,
+      "code": "L082",
+      "name": "FlexibleR",
+      "family": "F6_Medial",
+      "latex": "\\forall x,y,\\; x\\triangleleft(y\\triangleleft x) = (x\\triangleleft y)\\triangleleft x",
+      "lean_body": "\u2200 x y : \u03b1, A.actR x (A.actR y x) = A.actR (A.actR x y) x"
+    },
+    {
+      "idx": 83,
+      "code": "L083",
+      "name": "SelfDualOps",
+      "family": "F6_Medial",
+      "latex": "\\forall x,y,\\; x\\triangleright y = x\\triangleleft y",
+      "lean_body": "\u2200 x y : \u03b1, A.actL x y = A.actR x y"
+    },
+    {
+      "idx": 84,
+      "code": "L084",
+      "name": "LeftAbsorbLR",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,\\; x\\triangleright(x\\triangleleft y) = x",
+      "lean_body": "\u2200 x y : \u03b1, A.actL x (A.actR x y) = x"
+    },
+    {
+      "idx": 85,
+      "code": "L085",
+      "name": "RightAbsorbRL",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,\\; (x\\triangleright y)\\triangleleft y = y",
+      "lean_body": "\u2200 x y : \u03b1, A.actR (A.actL x y) y = y"
+    },
+    {
+      "idx": 86,
+      "code": "L086",
+      "name": "SwapAbsorbLR",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,\\; (x\\triangleright y)\\triangleleft x = y",
+      "lean_body": "\u2200 x y : \u03b1, A.actR (A.actL x y) x = y"
+    },
+    {
+      "idx": 87,
+      "code": "L087",
+      "name": "SwapAbsorbRL",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,\\; y\\triangleright(x\\triangleleft y) = x",
+      "lean_body": "\u2200 x y : \u03b1, A.actL y (A.actR x y) = x"
+    },
+    {
+      "idx": 88,
+      "code": "L088",
+      "name": "CrossDistLR",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,z,\\; x\\triangleright(y\\triangleleft z) = (x\\triangleright y)\\triangleleft(x\\triangleright z)",
+      "lean_body": "\u2200 x y z : \u03b1, A.actL x (A.actR y z) = A.actR (A.actL x y) (A.actL x z)"
+    },
+    {
+      "idx": 89,
+      "code": "L089",
+      "name": "CrossDistRL",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,z,\\; (x\\triangleright y)\\triangleleft z = (x\\triangleleft z)\\triangleright(y\\triangleleft z)",
+      "lean_body": "\u2200 x y z : \u03b1, A.actR (A.actL x y) z = A.actL (A.actR x z) (A.actR y z)"
+    },
+    {
+      "idx": 90,
+      "code": "L090",
+      "name": "BiHomomorphic",
+      "family": "F7_Cross",
+      "latex": "\\mathrm{CrossDistLR} \\land \\mathrm{CrossDistRL}",
+      "lean_body": "(\u2200 x y z : \u03b1, A.actL x (A.actR y z) = A.actR (A.actL x y) (A.actL x z)) \u2227 (\u2200 x y z : \u03b1, A.actR (A.actL x y) z = A.actL (A.actR x z) (A.actR y z))"
+    },
+    {
+      "idx": 91,
+      "code": "L091",
+      "name": "CrossAssoc",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,z,\\; (x\\triangleright y)\\triangleleft z = x\\triangleright(y\\triangleleft z)",
+      "lean_body": "\u2200 x y z : \u03b1, A.actR (A.actL x y) z = A.actL x (A.actR y z)"
+    },
+    {
+      "idx": 92,
+      "code": "L092",
+      "name": "CrossCommute",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,z,\\; (x\\triangleright y)\\triangleleft z = (x\\triangleleft z)\\triangleright y",
+      "lean_body": "\u2200 x y z : \u03b1, A.actR (A.actL x y) z = A.actL (A.actR x z) y"
+    },
+    {
+      "idx": 93,
+      "code": "L093",
+      "name": "FlipInvL",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,\\; (x\\triangleleft y)\\triangleright(x\\triangleright y) = y",
+      "lean_body": "\u2200 x y : \u03b1, A.actL (A.actR x y) (A.actL x y) = y"
+    },
+    {
+      "idx": 94,
+      "code": "L094",
+      "name": "FlipInvR",
+      "family": "F7_Cross",
+      "latex": "\\forall x,y,\\; (x\\triangleleft y)\\triangleleft(x\\triangleright y) = x",
+      "lean_body": "\u2200 x y : \u03b1, A.actR (A.actR x y) (A.actL x y) = x"
+    },
+    {
+      "idx": 95,
+      "code": "L095",
+      "name": "FlippedInvol",
+      "family": "F7_Cross",
+      "latex": "\\mathrm{FlipInvL} \\land \\mathrm{FlipInvR}",
+      "lean_body": "(\u2200 x y : \u03b1, A.actL (A.actR x y) (A.actL x y) = y) \u2227 (\u2200 x y : \u03b1, A.actR (A.actR x y) (A.actL x y) = x)"
+    },
+    {
+      "idx": 96,
+      "code": "L096",
+      "name": "ConstL",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,z,w,\\; x\\triangleright y = z\\triangleright w",
+      "lean_body": "\u2200 x y z w : \u03b1, A.actL x y = A.actL z w"
+    },
+    {
+      "idx": 97,
+      "code": "L097",
+      "name": "ConstR",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,z,w,\\; x\\triangleleft y = z\\triangleleft w",
+      "lean_body": "\u2200 x y z w : \u03b1, A.actR x y = A.actR z w"
+    },
+    {
+      "idx": 98,
+      "code": "L098",
+      "name": "LeftProj_L",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; x\\triangleright y = x",
+      "lean_body": "\u2200 x y : \u03b1, A.actL x y = x"
+    },
+    {
+      "idx": 99,
+      "code": "L099",
+      "name": "RightProj_R",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; x\\triangleleft y = y",
+      "lean_body": "\u2200 x y : \u03b1, A.actR x y = y"
+    },
+    {
+      "idx": 100,
+      "code": "L100",
+      "name": "LeftIdemAct",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; x\\triangleright(x\\triangleright y) = x\\triangleright y",
+      "lean_body": "\u2200 x y : \u03b1, A.actL x (A.actL x y) = A.actL x y"
+    },
+    {
+      "idx": 101,
+      "code": "L101",
+      "name": "RightIdemAct",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; (x\\triangleleft y)\\triangleleft y = x\\triangleleft y",
+      "lean_body": "\u2200 x y : \u03b1, A.actR (A.actR x y) y = A.actR x y"
+    },
+    {
+      "idx": 102,
+      "code": "L102",
+      "name": "LeftDiagActId",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; (x\\triangleright x)\\triangleright y = y",
+      "lean_body": "\u2200 x y : \u03b1, A.actL (A.actL x x) y = y"
+    },
+    {
+      "idx": 103,
+      "code": "L103",
+      "name": "RightDiagActId",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; x\\triangleleft(y\\triangleleft y) = x",
+      "lean_body": "\u2200 x y : \u03b1, A.actR x (A.actR y y) = x"
+    },
+    {
+      "idx": 104,
+      "code": "L104",
+      "name": "LeftDiagFixed",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; x\\triangleright(y\\triangleright y) = y\\triangleright y",
+      "lean_body": "\u2200 x y : \u03b1, A.actL x (A.actL y y) = A.actL y y"
+    },
+    {
+      "idx": 105,
+      "code": "L105",
+      "name": "RightDiagFixed",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; (x\\triangleleft x)\\triangleleft y = x\\triangleleft x",
+      "lean_body": "\u2200 x y : \u03b1, A.actR (A.actR x x) y = A.actR x x"
+    },
+    {
+      "idx": 106,
+      "code": "L106",
+      "name": "DiagCommuteL",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; (x\\triangleright y)\\triangleright(x\\triangleright y) = x\\triangleright(y\\triangleright y)",
+      "lean_body": "\u2200 x y : \u03b1, A.actL (A.actL x y) (A.actL x y) = A.actL x (A.actL y y)"
+    },
+    {
+      "idx": 107,
+      "code": "L107",
+      "name": "DiagCommuteR",
+      "family": "F8_ProjDiag",
+      "latex": "\\forall x,y,\\; (x\\triangleleft y)\\triangleleft(x\\triangleleft y) = (x\\triangleleft x)\\triangleleft y",
+      "lean_body": "\u2200 x y : \u03b1, A.actR (A.actR x y) (A.actR x y) = A.actR (A.actR x x) y"
+    },
+    {
+      "idx": 108,
+      "code": "L108",
+      "name": "MaxEntangleRect",
+      "family": "F9_Entangle",
+      "latex": "\\forall a_1,a_2,b_1,b_2,\\; \\mathrm{Rect}(a_1,a_2,b_1,b_2) \\Rightarrow a_1=a_2 \\land b_1=b_2",
+      "lean_body": "\u2200 a\u2081 a\u2082 b\u2081 b\u2082 : \u03b1, A.actL a\u2081 b\u2081 = A.actL a\u2082 b\u2081 \u2192 A.actL a\u2081 b\u2082 = A.actL a\u2082 b\u2082 \u2192 A.actR a\u2081 b\u2081 = A.actR a\u2081 b\u2082 \u2192 A.actR a\u2082 b\u2081 = A.actR a\u2082 b\u2082 \u2192 a\u2081 = a\u2082 \u2227 b\u2081 = b\u2082"
+    },
+    {
+      "idx": 109,
+      "code": "L109",
+      "name": "WeakRectRigid",
+      "family": "F9_Entangle",
+      "latex": "\\forall a_1,a_2,b_1,b_2,\\; \\mathrm{Rect}(a_1,a_2,b_1,b_2) \\Rightarrow a_1=a_2 \\lor b_1=b_2",
+      "lean_body": "\u2200 a\u2081 a\u2082 b\u2081 b\u2082 : \u03b1, A.actL a\u2081 b\u2081 = A.actL a\u2082 b\u2081 \u2192 A.actL a\u2081 b\u2082 = A.actL a\u2082 b\u2082 \u2192 A.actR a\u2081 b\u2081 = A.actR a\u2081 b\u2082 \u2192 A.actR a\u2082 b\u2081 = A.actR a\u2082 b\u2082 \u2192 a\u2081 = a\u2082 \u2228 b\u2081 = b\u2082"
+    },
+    {
+      "idx": 110,
+      "code": "L110",
+      "name": "BraidSqLeft",
+      "family": "F9_Entangle",
+      "latex": "\\forall x,y,\\; (x\\triangleright y)\\triangleright(x\\triangleleft y) = x",
+      "lean_body": "\u2200 x y : \u03b1, (A.rPow 2 (x, y)).1 = x"
+    },
+    {
+      "idx": 111,
+      "code": "L111",
+      "name": "BraidSqRight",
+      "family": "F9_Entangle",
+      "latex": "\\forall x,y,\\; (x\\triangleright y)\\triangleleft(x\\triangleleft y) = y",
+      "lean_body": "\u2200 x y : \u03b1, (A.rPow 2 (x, y)).2 = y"
+    },
+    {
+      "idx": 112,
+      "code": "L112",
+      "name": "CubicLeft",
+      "family": "F9_Entangle",
+      "latex": "\\forall x,y,\\; \\mathrm{fst}(r^3(x,y)) = x",
+      "lean_body": "\u2200 x y : \u03b1, (A.rPow 3 (x, y)).1 = x"
+    },
+    {
+      "idx": 113,
+      "code": "L113",
+      "name": "CubicRight",
+      "family": "F9_Entangle",
+      "latex": "\\forall x,y,\\; \\mathrm{snd}(r^3(x,y)) = y",
+      "lean_body": "\u2200 x y : \u03b1, (A.rPow 3 (x, y)).2 = y"
+    },
+    {
+      "idx": 114,
+      "code": "L114",
+      "name": "InvolNonDegen",
+      "family": "F9_Entangle",
+      "latex": "\\mathrm{Involutive} \\land \\mathrm{NonDegenerate}",
+      "lean_body": "(\u2200 x y : \u03b1, A.rPow 2 (x, y) = (x, y)) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y)"
+    },
+    {
+      "idx": 115,
+      "code": "L115",
+      "name": "InvolSqFreeND",
+      "family": "F9_Entangle",
+      "latex": "\\mathrm{Involutive} \\land \\mathrm{SquareFree} \\land \\mathrm{NonDegenerate}",
+      "lean_body": "(\u2200 x y : \u03b1, A.rPow 2 (x, y) = (x, y)) \u2227 (\u2200 x : \u03b1, A.actL x x = x) \u2227 (\u2200 x : \u03b1, A.actR x x = x) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y)"
+    },
+    {
+      "idx": 116,
+      "code": "L116",
+      "name": "InvolSqFreeIrret",
+      "family": "F9_Entangle",
+      "latex": "\\mathrm{InvolSqFreeND} \\land \\mathrm{Irretractable}",
+      "lean_body": "(\u2200 x y : \u03b1, A.rPow 2 (x, y) = (x, y)) \u2227 (\u2200 x : \u03b1, A.actL x x = x) \u2227 (\u2200 x : \u03b1, A.actR x x = x) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y) \u2227 (\u2200 x y : \u03b1, (\u2200 z : \u03b1, A.actL x z = A.actL y z) \u2192 (\u2200 z : \u03b1, A.actR z x = A.actR z y) \u2192 x = y)"
+    },
+    {
+      "idx": 117,
+      "code": "L117",
+      "name": "QuarticDualUnitary",
+      "family": "F9_Entangle",
+      "latex": "\\mathrm{DualUnitary} \\land \\mathrm{QuarticBraid}",
+      "lean_body": "(\u2200 x\u2081 y\u2081 x\u2082 y\u2082 : \u03b1, A.actL x\u2081 y\u2081 = A.actL x\u2082 y\u2082 \u2192 A.actR x\u2081 y\u2081 = A.actR x\u2082 y\u2082 \u2192 x\u2081 = x\u2082 \u2227 y\u2081 = y\u2082) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y) \u2227 (\u2200 x y : \u03b1, A.rPow 4 (x, y) = (x, y))"
+    },
+    {
+      "idx": 118,
+      "code": "L118",
+      "name": "SexticTwoUnitary",
+      "family": "F9_Entangle",
+      "latex": "\\mathrm{TwoUnitary} \\land \\mathrm{SexticBraid}",
+      "lean_body": "(\u2200 x\u2081 y\u2081 x\u2082 y\u2082 : \u03b1, A.actL x\u2081 y\u2081 = A.actL x\u2082 y\u2082 \u2192 A.actR x\u2081 y\u2081 = A.actR x\u2082 y\u2082 \u2192 x\u2081 = x\u2082 \u2227 y\u2081 = y\u2082) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actL x z = A.actL y z \u2192 x = y) \u2227 (\u2200 x y z : \u03b1, A.actR x y = A.actR x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y) \u2227 (\u2200 x y : \u03b1, A.rPow 6 (x, y) = (x, y))"
+    },
+    {
+      "idx": 119,
+      "code": "L119",
+      "name": "QuarticTwoUnitary",
+      "family": "F9_Entangle",
+      "latex": "\\mathrm{TwoUnitary} \\land \\mathrm{QuarticBraid}",
+      "lean_body": "(\u2200 x\u2081 y\u2081 x\u2082 y\u2082 : \u03b1, A.actL x\u2081 y\u2081 = A.actL x\u2082 y\u2082 \u2192 A.actR x\u2081 y\u2081 = A.actR x\u2082 y\u2082 \u2192 x\u2081 = x\u2082 \u2227 y\u2081 = y\u2082) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actL x z = A.actL y z \u2192 x = y) \u2227 (\u2200 x y z : \u03b1, A.actR x y = A.actR x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y) \u2227 (\u2200 x y : \u03b1, A.rPow 4 (x, y) = (x, y))"
+    },
+    {
+      "idx": 120,
+      "code": "L120",
+      "name": "LeftIdemLeftLatin",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{LeftIdem} \\land \\mathrm{LeftLatin}",
+      "lean_body": "(\u2200 x : \u03b1, A.actL x x = x) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actL x z = A.actL y z \u2192 x = y)"
+    },
+    {
+      "idx": 121,
+      "code": "L121",
+      "name": "RightIdemRightLatin",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{RightIdem} \\land \\mathrm{RightLatin}",
+      "lean_body": "(\u2200 x : \u03b1, A.actR x x = x) \u2227 (\u2200 x y z : \u03b1, A.actR x y = A.actR x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y)"
+    },
+    {
+      "idx": 122,
+      "code": "L122",
+      "name": "SqFreeTwoUnitary",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{SquareFree} \\land \\mathrm{TwoUnitary}",
+      "lean_body": "(\u2200 x : \u03b1, A.actL x x = x) \u2227 (\u2200 x : \u03b1, A.actR x x = x) \u2227 (\u2200 x\u2081 y\u2081 x\u2082 y\u2082 : \u03b1, A.actL x\u2081 y\u2081 = A.actL x\u2082 y\u2082 \u2192 A.actR x\u2081 y\u2081 = A.actR x\u2082 y\u2082 \u2192 x\u2081 = x\u2082 \u2227 y\u2081 = y\u2082) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actL x z = A.actL y z \u2192 x = y) \u2227 (\u2200 x y z : \u03b1, A.actR x y = A.actR x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y)"
+    },
+    {
+      "idx": 123,
+      "code": "L123",
+      "name": "DualSymInvol",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{DualSymmetric} \\land \\mathrm{Involutive}",
+      "lean_body": "(\u2200 x y : \u03b1, A.actL x y = A.actR y x) \u2227 (\u2200 x y : \u03b1, A.rPow 2 (x, y) = (x, y))"
+    },
+    {
+      "idx": 124,
+      "code": "L124",
+      "name": "DualSymNonDegen",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{DualSymmetric} \\land \\mathrm{NonDegenerate}",
+      "lean_body": "(\u2200 x y : \u03b1, A.actL x y = A.actR y x) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y)"
+    },
+    {
+      "idx": 125,
+      "code": "L125",
+      "name": "DualSymTwoUnitary",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{DualSymmetric} \\land \\mathrm{TwoUnitary}",
+      "lean_body": "(\u2200 x y : \u03b1, A.actL x y = A.actR y x) \u2227 (\u2200 x\u2081 y\u2081 x\u2082 y\u2082 : \u03b1, A.actL x\u2081 y\u2081 = A.actL x\u2082 y\u2082 \u2192 A.actR x\u2081 y\u2081 = A.actR x\u2082 y\u2082 \u2192 x\u2081 = x\u2082 \u2227 y\u2081 = y\u2082) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actL x z = A.actL y z \u2192 x = y) \u2227 (\u2200 x y z : \u03b1, A.actR x y = A.actR x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y)"
+    },
+    {
+      "idx": 126,
+      "code": "L126",
+      "name": "CommLNonDegen",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{CommutativeL} \\land \\mathrm{NonDegenerate}",
+      "lean_body": "(\u2200 x y : \u03b1, A.actL x y = A.actL y x) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y)"
+    },
+    {
+      "idx": 127,
+      "code": "L127",
+      "name": "AssocLNonDegen",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{AssocL} \\land \\mathrm{NonDegenerate}",
+      "lean_body": "(\u2200 x y z : \u03b1, A.actL (A.actL x y) z = A.actL x (A.actL y z)) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y)"
+    },
+    {
+      "idx": 128,
+      "code": "L128",
+      "name": "MedialNonDegen",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{BothMedial} \\land \\mathrm{NonDegenerate}",
+      "lean_body": "(\u2200 w x y z : \u03b1, A.actL (A.actL w x) (A.actL y z) = A.actL (A.actL w y) (A.actL x z)) \u2227 (\u2200 w x y z : \u03b1, A.actR (A.actR w x) (A.actR y z) = A.actR (A.actR w y) (A.actR x z)) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y)"
+    },
+    {
+      "idx": 129,
+      "code": "L129",
+      "name": "CyclicInvolND",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{CyclicLeft} \\land \\mathrm{InvolNonDegen}",
+      "lean_body": "(\u2200 x y z : \u03b1, A.actL (A.actL x y) (A.actL x z) = A.actL (A.actL y x) (A.actL y z)) \u2227 (\u2200 x y : \u03b1, A.rPow 2 (x, y) = (x, y)) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y)"
+    },
+    {
+      "idx": 130,
+      "code": "L130",
+      "name": "BiCyclicInvol2U",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{BiCyclic} \\land \\mathrm{InvolTwoUnitary}",
+      "lean_body": "(\u2200 x y z : \u03b1, A.actL (A.actL x y) (A.actL x z) = A.actL (A.actL y x) (A.actL y z)) \u2227 (\u2200 x y z : \u03b1, A.actR (A.actR z x) (A.actR y x) = A.actR (A.actR z y) (A.actR x y)) \u2227 (\u2200 x y : \u03b1, A.rPow 2 (x, y) = (x, y)) \u2227 (\u2200 x\u2081 y\u2081 x\u2082 y\u2082 : \u03b1, A.actL x\u2081 y\u2081 = A.actL x\u2082 y\u2082 \u2192 A.actR x\u2081 y\u2081 = A.actR x\u2082 y\u2082 \u2192 x\u2081 = x\u2082 \u2227 y\u2081 = y\u2082) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actL x z = A.actL y z \u2192 x = y) \u2227 (\u2200 x y z : \u03b1, A.actR x y = A.actR x z \u2192 y = z) \u2227 (\u2200 x y z : \u03b1, A.actR x z = A.actR y z \u2192 x = y)"
+    },
+    {
+      "idx": 131,
+      "code": "L131",
+      "name": "RackPeriod2",
+      "family": "F10_Collapse",
+      "latex": "\\mathrm{RightProjR} \\land \\mathrm{LeftActionInv}",
+      "lean_body": "(\u2200 x y : \u03b1, A.actR x y = x) \u2227 (\u2200 x y : \u03b1, A.actL x (A.actL x y) = y)"
+    },
+    {
+      "idx": 132,
+      "code": "L132",
+      "name": "RackPeriod4",
+      "family": "F11_LaverSteiner",
+      "latex": "\\mathrm{RightProjR} \\land (\\forall x,y,\\; \\lambda_x^4(y)=y)",
+      "lean_body": "(\u2200 x y : \u03b1, A.actR x y = x) \u2227 (\u2200 x y : \u03b1, A.actL x (A.actL x (A.actL x (A.actL x y))) = y)"
+    },
+    {
+      "idx": 133,
+      "code": "L133",
+      "name": "LD_Idem",
+      "family": "F11_LaverSteiner",
+      "latex": "\\mathrm{LeftSelfDist} \\land \\mathrm{LeftIdem}",
+      "lean_body": "(\u2200 x y z : \u03b1, A.actL x (A.actL y z) = A.actL (A.actL x y) (A.actL x z)) \u2227 (\u2200 x : \u03b1, A.actL x x = x)"
+    },
+    {
+      "idx": 134,
+      "code": "L134",
+      "name": "LD_Cancel",
+      "family": "F11_LaverSteiner",
+      "latex": "\\mathrm{LeftSelfDist} \\land \\mathrm{LeftCancelL}",
+      "lean_body": "(\u2200 x y z : \u03b1, A.actL x (A.actL y z) = A.actL (A.actL x y) (A.actL x z)) \u2227 (\u2200 x y z : \u03b1, A.actL x y = A.actL x z \u2192 y = z)"
+    },
+    {
+      "idx": 135,
+      "code": "L135",
+      "name": "BiSelfDist",
+      "family": "F11_LaverSteiner",
+      "latex": "\\mathrm{LeftSelfDist} \\land \\mathrm{RightSelfDistR}",
+      "lean_body": "(\u2200 x y z : \u03b1, A.actL x (A.actL y z) = A.actL (A.actL x y) (A.actL x z)) \u2227 (\u2200 x y z : \u03b1, A.actR (A.actR x y) z = A.actR (A.actR x z) (A.actR y z))"
+    },
+    {
+      "idx": 136,
+      "code": "L136",
+      "name": "AllFourSelfDist",
+      "family": "F11_LaverSteiner",
+      "latex": "\\mathrm{LSD}_L \\land \\mathrm{RSD}_L \\land \\mathrm{LSD}_R \\land \\mathrm{RSD}_R",
+      "lean_body": "(\u2200 x y z : \u03b1, A.actL x (A.actL y z) = A.actL (A.actL x y) (A.actL x z)) \u2227 (\u2200 x y z : \u03b1, A.actL (A.actL x y) z = A.actL (A.actL x z) (A.actL y z)) \u2227 (\u2200 x y z : \u03b1, A.actR x (A.actR y z) = A.actR (A.actR x y) (A.actR x z)) \u2227 (\u2200 x y z : \u03b1, A.actR (A.actR x y) z = A.actR (A.actR x z) (A.actR y z))"
+    },
+    {
+      "idx": 137,
+      "code": "L137",
+      "name": "LeftTriIdem",
+      "family": "F11_LaverSteiner",
+      "latex": "\\forall x,y,\\; (x\\triangleright y)\\triangleright y = x\\triangleright y",
+      "lean_body": "\u2200 x y : \u03b1, A.actL (A.actL x y) y = A.actL x y"
+    },
+    {
+      "idx": 138,
+      "code": "L138",
+      "name": "RightTriIdem",
+      "family": "F11_LaverSteiner",
+      "latex": "\\forall x,y,\\; x\\triangleleft(x\\triangleleft y) = x\\triangleleft y",
+      "lean_body": "\u2200 x y : \u03b1, A.actR x (A.actR x y) = A.actR x y"
+    },
+    {
+      "idx": 139,
+      "code": "L139",
+      "name": "SwapPairEq",
+      "family": "F11_LaverSteiner",
+      "latex": "\\forall x,y,\\; (x\\triangleright y)\\triangleright(y\\triangleleft x) = x",
+      "lean_body": "\u2200 x y : \u03b1, A.actL (A.actL x y) (A.actR y x) = x"
+    },
+    {
+      "idx": 140,
+      "code": "L140",
+      "name": "SemiSymL",
+      "family": "F11_LaverSteiner",
+      "latex": "\\forall x,y,\\; x\\triangleright(y\\triangleright x) = y",
+      "lean_body": "\u2200 x y : \u03b1, A.actL x (A.actL y x) = y"
+    },
+    {
+      "idx": 141,
+      "code": "L141",
+      "name": "SemiSymR",
+      "family": "F11_LaverSteiner",
+      "latex": "\\forall x,y,\\; (x\\triangleleft y)\\triangleleft x = y",
+      "lean_body": "\u2200 x y : \u03b1, A.actR (A.actR x y) x = y"
+    },
+    {
+      "idx": 142,
+      "code": "L142",
+      "name": "SteinerL",
+      "family": "F11_LaverSteiner",
+      "latex": "\\mathrm{CommutativeL} \\land \\mathrm{LeftIdem} \\land \\mathrm{LeftActionInv}",
+      "lean_body": "(\u2200 x y : \u03b1, A.actL x y = A.actL y x) \u2227 (\u2200 x : \u03b1, A.actL x x = x) \u2227 (\u2200 x y : \u03b1, A.actL x (A.actL x y) = y)"
+    },
+    {
+      "idx": 143,
+      "code": "L143",
+      "name": "AnySYBA",
+      "family": "F11_LaverSteiner",
+      "latex": "\\top",
+      "lean_body": "True"
+    }
+  ]
+}

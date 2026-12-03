@@ -1,0 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Core verification, reference oracle, figure generation, citation audit, and test suites
+# require ONLY the Python >= 3.9 standard library (zero mandatory PyPI packages).
+# Optional SAT witness regeneration dependency (pinned version used for CaDiCaL 2.1.2):
+# python-sat==1.8.dev29

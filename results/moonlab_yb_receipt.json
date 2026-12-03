@@ -1,0 +1,17 @@
+{
+  "engine": "tsotchke/moonlab v1.2.1 (MIT, unmodified WASM)",
+  "sha256": {
+    "moonlab.js": "40d9ba95c0de395c43dbeaf4ee88e44f48abd4020d0cbe0bbd42aff9074e528a",
+    "moonlab.wasm": "96eadbd927e77dbb6d2d6155c43f6440a8030a226b91c5b17d90ff890cfd0950"
+  },
+  "gate": "M_ord6 mod 2 (d=4 involutive 2-unitary Yang-Baxter perfect tensor, 14 CNOTs)",
+  "basis_transitions_verified": 16,
+  "involutivity_verified": 16,
+  "six_qubit_qybe_max_amp_error": 0,
+  "maximal_entanglement_product_states_verified": 8,
+  "reduced_density_max_error_from_quarter_I4": 1.1102230246251565e-16,
+  "linear_entropy_verified": 0.75,
+  "von_neumann_entropy_bits": 2,
+  "negative_control_swap_linear_entropy": -8.881784197001252e-16,
+  "status": "PASS"
+}

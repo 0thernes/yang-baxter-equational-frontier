@@ -1,0 +1,125 @@
+% SPDX-License-Identifier: CC-BY-4.0
+% Copyright (c) 2026 Alexander Stephen Donahue
+% Lean Blueprint dependency graph for BRAID-LATTICE (yang-baxter-equational-frontier)
+
+\chapter{BRAID-LATTICE Formalization Blueprint}
+
+\section{Core Definitions and Algebra Foundations}
+
+\begin{definition}[SYBA]
+  \label{def:syba}
+  \lean{YBLattice.SYBA}
+  \leanok
+  A Set-Theoretic Yang--Baxter Algebra $(X, \triangleright, \triangleleft)$ satisfying the three coupled QYBE identities.
+\end{definition}
+
+\begin{definition}[CRing]
+  \label{def:cring}
+  \lean{YBLattice.CRing}
+  \leanok
+  Zero-Mathlib commutative unital ring abstraction with concrete instances for $\mathbb{Z}$ and $\mathbb{Z}/m\mathbb{Z}$.
+\end{definition}
+
+\begin{definition}[Canonical 144 Laws]
+  \label{def:laws}
+  \uses{def:syba}
+  \lean{YBLattice.LawImplies}
+  \leanok
+  Canonical catalog $L_{000}\dots L_{143}$ partitioned into 12 structural families of 12 laws each.
+\end{definition}
+
+\section{Quantum-Algebraic Equivalences and Collapse (T01--T10)}
+
+\begin{theorem}[Dual-Unitary Equivalence (T01)]
+  \label{thm:t01}
+  \uses{def:syba, def:laws}
+  \lean{YBLattice.dualUnitary_iff_realign_bijective}
+  \leanok
+  A finite SYBA permutation gate $P_r$ is dual-unitary iff it is unitary and non-degenerate.
+\end{theorem}
+
+\begin{theorem}[2-Unitary Equivalence (T02)]
+  \label{thm:t02}
+  \uses{thm:t01}
+  \lean{YBLattice.twoUnitary_iff_partialTranspose_bijective}
+  \leanok
+  A finite SYBA permutation gate $P_r$ is 2-unitary (perfect $\mathrm{AME}(4,d)$ tensor) iff it is unitary and bi-Latin.
+\end{theorem}
+
+\begin{theorem}[Quartic Partial-Transpose Trace Extremality (T03a--b)]
+  \label{thm:t03}
+  \uses{thm:t02}
+  \lean{YBLattice.entanglingRectCount_eq_sq_iff, YBLattice.lyubashenko_entanglingRectCount}
+  \leanok
+  $\mathrm{Tr}((P_r^{\Gamma\dagger} P_r^\Gamma)^2) = d^2 \iff \mathrm{MaxEntangleRect}$, and equals $d^4$ for Lyubashenko solutions.
+\end{theorem}
+
+\begin{theorem}[Universal Square-Free Collapse (T04--T05)]
+  \label{thm:t04-05}
+  \uses{def:laws}
+  \lean{YBLattice.squareFree_leftLatin_quandle_collapse, YBLattice.squareFree_twoUnitary_trivial_collapse}
+  \leanok
+  Left-idempotent left-Latin SYBAs collapse to Latin quandles; square-free 2-unitary SYBAs collapse to $|X|\le 1$ over any type.
+\end{theorem}
+
+\section{Characteristic-2 Rigidity and All-Square $\mathrm{SL}_4(\mathbb{Z})$ Family (T11--T18)}
+
+\begin{theorem}[Scalar Obstruction (T11)]
+  \label{thm:t11}
+  \uses{def:cring, def:syba}
+  \lean{YBLattice.scalar_linear_twoUnitary_obstruction}
+  \leanok
+  No scalar $2\times 2$ linear 2-unitary SYBA exists over any nontrivial commutative ring $R$.
+\end{theorem}
+
+\begin{theorem}[Characteristic-2 Rigidity in $\mathrm{GL}_4(R)$ (T12)]
+  \label{thm:t12}
+  \uses{def:cring, def:syba}
+  \lean{YBLattice.involutive_linear_twoUnitary_char2}
+  \leanok
+  Every involutive block-linear 2-unitary SYBA in $\mathrm{GL}_4(R)$ forces $1 + 1 = 0$ in $R$.
+\end{theorem}
+
+\begin{theorem}[Unimodular $M_{\mathrm{ord6}}, M_{\mathrm{fib}}$ and Nilpotent Square Law (T13--T14, T17)]
+  \label{thm:t13-17}
+  \uses{def:cring, thm:t12}
+  \lean{YBLattice.mOrd6_twoUnitary, YBLattice.mOrd6_pow_even, YBLattice.mFib_twoUnitary}
+  \leanok
+  Both $M_{\mathrm{ord6}}$ and $M_{\mathrm{fib}}$ are 2-unitary over every commutative ring $R$, with $M_{\mathrm{ord6}}^{2k} = I_4 + 2k J$.
+\end{theorem}
+
+\begin{theorem}[All-Square Perfect-Tensor Closure and Exact Order $\mathrm{lcm}(2,m)$ (T15--T16, T18)]
+  \label{thm:t15-18}
+  \uses{thm:t13-17}
+  \lean{YBLattice.mOrd6Mod_order_iff, YBLattice.mOrd6_int_infinite_order, YBLattice.prodSYBA_twoUnitary}
+  \leanok
+  For every $m \ge 2$, $M_{\mathrm{ord6}} \bmod m$ has local dimension $d = m^2$, exact braid order $\mathrm{lcm}(2,m)$, involutive iff $m=2$, and infinite order over $\mathbb{Z}$.
+\end{theorem}
+
+\section{Birack 2-Cocycle Torus and Flat QGT (T19--T20)}
+
+\begin{theorem}[Rank-2 Cocycle Torus and Flat QGT Metric (T19--T20)]
+  \label{thm:t19-20}
+  \uses{thm:t15-18}
+  \lean{YBLattice.cocycle_torus_nontrivial_iff, YBLattice.qgt_flat_metric_exact}
+  \leanok
+  $\Phi(\theta_1,\theta_2) = \theta_1\phi_5 + \theta_2\phi_2$ is a non-trivial birack 2-cocycle torus over every $R$ with flat QGT $\det(g) = 1/32$.
+\end{theorem}
+
+\section{Vendramin, Laver, and 20,258-Theorem Atlas (T21--T23 \& Shards 00--35)}
+
+\begin{theorem}[Vendramin Order-8, Laver $A_0$--$A_4$, and Order-9 Spectra (T21--T23)]
+  \label{thm:t21-23}
+  \uses{thm:t03, thm:t15-18}
+  \lean{YBLattice.vendramin8_entanglingRectCount, YBLattice.laver4_syba, YBLattice.mOrd6Mod3_sextic_twoUnitary}
+  \leanok
+  Explicit order-8 Vendramin witness ($\IEP=400$), Laver tables $A_0\dots A_4$, and order-9 sextic/quartic 2-unitary spectra.
+\end{theorem}
+
+\begin{theorem}[20,258-Theorem Equational Implication Atlas]
+  \label{thm:atlas}
+  \uses{def:laws, thm:t04-05, thm:t21-23}
+  \lean{YBLattice.AtlasSummary.atlas_counts_verified}
+  \leanok
+  36 Palomar shards (\texttt{Shard00}--\texttt{Shard35}) discharging 1,845 universal implications and 18,413 finite witness separations (98.38\% closed, 0 overlap, 334 open pairs).
+\end{theorem}

@@ -1,0 +1,238 @@
+{
+  "total": 21,
+  "passed": 21,
+  "failures": 0,
+  "entries": [
+    {
+      "key": "drinfeld1992",
+      "title": "On some unsolved problems in quantum group theory",
+      "doi": "10.1007/BFb0101175",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "On some unsolved problems in quantum group theory",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "etingof1999",
+      "title": "Set-theoretical solutions to the quantum {Y}ang--{B}axter equation",
+      "doi": "10.1215/S0012-7094-99-10007-X",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "Set-theoretical solutions to the quantum Yang-Baxter equation",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "gateva1998",
+      "title": "Semigroups of {$I$}-Type",
+      "doi": "10.1006/jabr.1997.7399",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "Semigroups ofI-Type",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "rump2005",
+      "title": "A decomposition theorem for square-free unitary solutions of the quantum {Y}ang--{B}axter equation",
+      "doi": "10.1016/j.aim.2004.03.019",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "A decomposition theorem for square-free unitary solutions of the quantum Yang-Baxter equation",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "rump2007",
+      "title": "Braces, radical rings, and the quantum {Y}ang--{B}axter equation",
+      "doi": "10.1016/j.jalgebra.2006.03.040",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "Braces, radical rings, and the quantum Yang\u2013Baxter equation",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "guarnieri2017",
+      "title": "Skew braces and the {Y}ang--{B}axter equation",
+      "doi": "10.1090/mcom/3161",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "Skew braces and the Yang\u2013Baxter equation",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "vendramin2016",
+      "title": "Extensions of set-theoretic solutions of the {Y}ang--{B}axter equation and a conjecture of {G}ateva-{I}vanova",
+      "doi": "10.1016/j.jpaa.2015.10.018",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "Extensions of set-theoretic solutions of the Yang\u2013Baxter equation and a conjecture of Gateva-Ivanova",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "bonatto2021",
+      "title": "Involutive latin solutions of the {Y}ang--{B}axter equation",
+      "doi": "10.1016/j.jalgebra.2020.09.001",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "Involutive latin solutions of the Yang-Baxter equation",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "goyeneche2015",
+      "title": "Absolutely maximally entangled states, combinatorial designs, and multiunitary matrices",
+      "doi": "10.1103/PhysRevA.92.032316",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "Absolutely maximally entangled states, combinatorial designs, and multiunitary matrices",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "bertini2019",
+      "title": "Exact Correlation Functions for Dual-Unitary Lattice Models in {$1+1$} Dimensions",
+      "doi": "10.1103/PhysRevLett.123.210601",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "Exact Correlation Functions for Dual-Unitary Lattice Models in\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:mrow>\n                        <mml:mn>1</mml:mn>\n                        <mml:mo>+</mml:mo>\n                        <mml:mn>1</mml:mn>\n                      </mml:mrow>\n                    </mml:math>\n                    Dimensions",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "aravinda2021",
+      "title": "From dual-unitary to quantum {B}ernoulli circuits: Role of the entangling power in constructing a quantum ergodic hierarchy",
+      "doi": "10.1103/PhysRevResearch.3.043034",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "From dual-unitary to quantum Bernoulli circuits: Role of the entangling power in constructing a quantum ergodic hierarchy",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "rather2022",
+      "title": "Thirty-six Entangled Officers of {E}uler: Quantum Solution to a Classically Impossible Problem",
+      "doi": "10.1103/PhysRevLett.128.080507",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "Thirty-six Entangled Officers of Euler: Quantum Solution to a Classically Impossible Problem",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "gombor2022",
+      "title": "Superintegrable cellular automata and dual unitary gates from {Y}ang--{B}axter maps",
+      "doi": "10.21468/SciPostPhys.12.3.102",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "Superintegrable cellular automata and dual unitary gates from  Yang-Baxter maps",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "laver1992",
+      "title": "The left distributive law and the freeness of an algebra of elementary embeddings",
+      "doi": "10.1016/0001-8708(92)90016-E",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "The left distributive law and the freeness of an algebra of elementary embeddings",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "dehornoy1994",
+      "title": "Braid groups and left distributive operations",
+      "doi": "10.1090/S0002-9947-1994-1214782-4",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "Braid groups and left distributive operations",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "carter2003",
+      "title": "Quandle cohomology and state-sum invariants of knotted curves and surfaces",
+      "doi": "10.1090/S0002-9947-03-03046-0",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "Quandle cohomology and state-sum invariants of knotted curves and surfaces",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "provost1980",
+      "title": "Riemannian structure on manifolds of quantum states",
+      "doi": "10.1007/BF02193559",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "Riemannian structure on manifolds of quantum states",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "zanardi2000",
+      "title": "Entangling power of quantum evolutions",
+      "doi": "10.1103/PhysRevA.62.030301",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "Entangling power of quantum evolutions",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "demoura2021",
+      "title": "The {L}ean 4 Theorem Prover and Programming Language",
+      "doi": "10.1007/978-3-030-79876-5_37",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "The Lean 4 Theorem Prover and Programming Language",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "biere2024",
+      "title": "{CaDiCaL} 2.0",
+      "doi": "10.1007/978-3-031-65627-9_7",
+      "eprint": null,
+      "status": "PASS",
+      "source": "crossref",
+      "api_title": "CaDiCaL 2.0",
+      "title_overlap": 1.0,
+      "retracted": false
+    },
+    {
+      "key": "etp2025",
+      "title": "The {E}quational {T}heories {P}roject: Advancing Collaborative Mathematical Research at Scale",
+      "doi": null,
+      "eprint": "2512.07087",
+      "status": "PASS",
+      "source": "arxiv",
+      "api_title": "The Equational Theories Project: Advancing Collaborative Mathematical Research at Scale",
+      "title_overlap": 1.0,
+      "retracted": false
+    }
+  ]
+}

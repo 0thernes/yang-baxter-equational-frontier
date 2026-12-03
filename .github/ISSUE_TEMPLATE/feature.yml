@@ -1,0 +1,19 @@
+# SPDX-License-Identifier: CC-BY-4.0
+name: Atlas Extension / Feature Proposal
+description: Propose closing an open frontier pair (334 open pairs) or adding a new oracle/feature
+labels: ["gap"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe the target open pair (Liii -> Ljjj), new theorem, or feature.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification Plan
+      description: How will the change be kernel-checked or differentially tested?
+    validations:
+      required: true

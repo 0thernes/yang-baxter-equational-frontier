@@ -1,0 +1,6 @@
+---
+description: Canonical project rules for BRAID-LATTICE (yang-baxter-equational-frontier)
+alwaysApply: true
+---
+
+Follow `AGENTS.md` at the repository root as the canonical specification for Lean 4.35.0 verification, Build Standard v1.2.0 compliance, author identity (`Alexander Stephen Donahue`, Independent Researcher, Spokane, WA, USA), and epistemic honesty.

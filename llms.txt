@@ -1,0 +1,24 @@
+# BRAID-LATTICE (`yang-baxter-equational-frontier`)
+
+> Machine-checked Lean 4.35.0 formalization (26,059 swept theorems across 6 independent kernels), 8-toolchain polyglot differential oracle stack, and AMS-LaTeX preprint on Set-Theoretic Yang-Baxter Algebras (SYBA), Characteristic-2 Rigidity in GL_4(R), all-square SL_4(Z) 2-unitary AME(4, m^2) gates, birack 2-cocycle quantum geometry, and a 144x144 equational implication atlas (98.38% closed).
+
+## Core Entry Points
+- [README.md](README.md): Overview, verbatim `#print axioms` verification block, quickstart, and examples.
+- [AGENTS.md](AGENTS.md): Canonical instructions and invariants for automated agents.
+- [CLAIMS.md](CLAIMS.md): Numbered claims ledger (C1-C13) with falsification criteria.
+- [LIMITATIONS.md](LIMITATIONS.md): Epistemic boundaries, 334 open atlas pairs, and toolchain notes.
+- [REPLICATION.md](REPLICATION.md): Step-by-step clean-room reproduction protocol.
+- [dist/Donahue_2026_yang_baxter_equational_frontier.pdf](dist/Donahue_2026_yang_baxter_equational_frontier.pdf): Frozen 14-page AMS-LaTeX preprint.
+
+## Lean 4.35.0 Formalization
+- [lean/Challenge.lean](lean/Challenge.lean): Palomar target specification (32 theorem signatures, 154 lines).
+- [lean/Solution.lean](lean/Solution.lean): Zero-sorry solution importing all 26,059 project theorems.
+- [lean/VerifyAxioms.lean](lean/VerifyAxioms.lean): Programmatic axiom sweep over all namespaces.
+- [lean/STATEMENT_FIDELITY.md](lean/STATEMENT_FIDELITY.md): Paper-to-Lean statement fidelity mapping.
+
+## Verification Receipts & Data
+- [data/atlas_manifest.json](data/atlas_manifest.json): Canonical 144x144 atlas manifest & 77 minimal witnesses.
+- [results/six_kernels_receipt.json](results/six_kernels_receipt.json): 6-kernel independent verification + live tamper receipt.
+- [results/benchmark_stats.json](results/benchmark_stats.json): Pre-registered 30-seed paired benchmark statistics.
+- [results/moonlab_yb_receipt.json](results/moonlab_yb_receipt.json): Moonlab v1.2.1 6-qubit WASM simulation receipt.
+- [results/citation_audit.json](results/citation_audit.json): Live Crossref/arXiv bibliography audit (21/21 PASS).

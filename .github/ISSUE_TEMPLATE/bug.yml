@@ -1,0 +1,36 @@
+# SPDX-License-Identifier: CC-BY-4.0
+name: Bug / Mathematical Error Report
+description: Report a bug, mathematical error, oracle mismatch, soundness hole, or blindspot
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: finding_class
+    attributes:
+      label: Finding Class (10-Class Taxonomy)
+      options:
+        - bug
+        - error
+        - issue
+        - problem
+        - concern
+        - dilemma
+        - conflict
+        - gap
+        - hole
+        - blindspot
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary & Exact Location
+      description: File path, Lean theorem name, or oracle binary where the issue occurs.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal Reproduction Steps
+      description: Exact command(s) and observed vs. expected output.
+    validations:
+      required: true

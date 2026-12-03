@@ -1,0 +1,30 @@
+# SPDX-License-Identifier: Apache-2.0
+# Independent Multi-Kernel Lean 4.35.0 Verification Workflow (Informational)
+name: Lean 4.35.0 Six-Kernel Verification
+
+on:
+  push:
+    branches: ["main"]
+    paths: ["lean/**", "scripts/verify_lean_six_kernels.*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  multi-kernel:
+    name: Six-Kernel & Palomar Comparator Audit
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install elan
+        shell: bash
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Run multi-kernel script
+        shell: bash
+        run: bash scripts/verify_lean_six_kernels.sh

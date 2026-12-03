@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: CC-BY-4.0
+blank_issues_enabled: false
+contact_links:
+  - name: Replication Protocol
+    url: https://github.com/0thernes/yang-baxter-equational-frontier/blob/main/REPLICATION.md
+    about: Step-by-step clean-room replication instructions
+  - name: Claims & Falsification Ledger
+    url: https://github.com/0thernes/yang-baxter-equational-frontier/blob/main/CLAIMS.md
+    about: Exact verification boundaries and falsification criteria

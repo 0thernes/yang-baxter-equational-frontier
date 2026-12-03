@@ -1,0 +1,52 @@
+{
+  "n_paired_seeds": 30,
+  "budget_per_arm_per_seed": 4000,
+  "control": {
+    "total_hits": 0,
+    "mean": 0,
+    "sd": 0.0,
+    "median": 0.0,
+    "min": 0,
+    "max": 0,
+    "nonzero_seeds": 0
+  },
+  "treatment": {
+    "total_hits": 139,
+    "mean": 4.633333,
+    "sd": 1.79046,
+    "median": 5.0,
+    "iqr": [
+      3.0,
+      6.0
+    ],
+    "min": 1,
+    "max": 8,
+    "nonzero_seeds": 30
+  },
+  "paired_difference": {
+    "mean": 4.633333,
+    "sd": 1.79046,
+    "median": 5.0,
+    "iqr": [
+      3.0,
+      6.0
+    ],
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20260417,
+    "bootstrap_ci95": [
+      4.033333,
+      5.266667
+    ],
+    "cliffs_delta": 1.0,
+    "cohens_dz": 2.587789
+  },
+  "hypothesis_tests": {
+    "H1_paired_permutation_exact_p": 1.862645149230957e-09,
+    "H1_paired_permutation_mc10k_p_upper": 0.0001,
+    "H2_fisher_exact_p": 1.6911233892144735e-17,
+    "holm_bonferroni_adjusted": {
+      "H2_nonzero_seed_proportion": 3.382246778428947e-17,
+      "H1_paired_hit_gain": 1.862645149230957e-09
+    }
+  }
+}
