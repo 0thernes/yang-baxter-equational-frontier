@@ -1,0 +1,72 @@
+{
+  "repo": "yang-baxter-equational-frontier",
+  "version": "v1.0.0",
+  "generated_utc": "2026-12-04T23:30:04Z",
+  "manifest_entries": 197,
+  "artifacts": {
+    "MANIFEST.sha256": {
+      "path": "MANIFEST.sha256",
+      "sha256": "7b8adeab249ebbb33594e6e039de03caecee4af698d3c36fed90e751470d86d4",
+      "size_bytes": 18277,
+      "rfc3161": {
+        "file": "dist/provenance/MANIFEST.sha256.tsr",
+        "tsa": "http://timestamp.digicert.com",
+        "verified": true,
+        "tamper_rejected": true
+      },
+      "opentimestamps": {
+        "file": "dist/provenance/MANIFEST.sha256.ots",
+        "calendars": [
+          "https://a.pool.opentimestamps.org/digest",
+          "https://b.pool.opentimestamps.org/digest",
+          "https://alice.btc.calendar.opentimestamps.org/digest"
+        ],
+        "verified": true,
+        "tamper_rejected": true
+      }
+    },
+    "Donahue_2026_yang_baxter_equational_frontier.pdf": {
+      "path": "dist/Donahue_2026_yang_baxter_equational_frontier.pdf",
+      "sha256": "dd4437a40b85e1741a86d03996a350f4802223ccc631745b723fa73226bb01fe",
+      "size_bytes": 374360,
+      "rfc3161": {
+        "file": "dist/provenance/Donahue_2026_yang_baxter_equational_frontier.pdf.tsr",
+        "tsa": "http://timestamp.digicert.com",
+        "verified": true,
+        "tamper_rejected": true
+      },
+      "opentimestamps": {
+        "file": "dist/provenance/Donahue_2026_yang_baxter_equational_frontier.pdf.ots",
+        "calendars": [
+          "https://a.pool.opentimestamps.org/digest",
+          "https://b.pool.opentimestamps.org/digest",
+          "https://alice.btc.calendar.opentimestamps.org/digest"
+        ],
+        "verified": true,
+        "tamper_rejected": true
+      }
+    },
+    "arxiv_submission.tar.gz": {
+      "path": "dist/arxiv_submission.tar.gz",
+      "sha256": "5abf1d402bc967615c6e716ff879e28c8f7590a828c6b4aae99d05057034c504",
+      "size_bytes": 167345,
+      "rfc3161": {
+        "file": "dist/provenance/arxiv_submission.tar.gz.tsr",
+        "tsa": "http://timestamp.digicert.com",
+        "verified": true,
+        "tamper_rejected": true
+      },
+      "opentimestamps": {
+        "file": "dist/provenance/arxiv_submission.tar.gz.ots",
+        "calendars": [
+          "https://a.pool.opentimestamps.org/digest",
+          "https://b.pool.opentimestamps.org/digest",
+          "https://alice.btc.calendar.opentimestamps.org/digest"
+        ],
+        "verified": true,
+        "tamper_rejected": true
+      }
+    }
+  },
+  "all_passed": true
+}

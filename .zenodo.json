@@ -1,0 +1,34 @@
+{
+  "title": "BRAID-LATTICE: Characteristic-2 Rigidity, Unimodular SL_4(Z) Perfect-Tensor Yang-Baxter Gates, Birack 2-Cocycle Quantum Geometry, and a 144x144 Equational Implication Atlas",
+  "description": "Zero-Mathlib Lean 4.35.0 six-kernel formalization (25,847 theorems) proving exact combinatorial characterizations of dual-unitary and 2-unitary set-theoretic Yang-Baxter gates, Characteristic-2 Rigidity for involutive block-linear 2-unitary gates in GL_4(R) over any commutative ring R, unimodular SL_4(Z) infinite AME(4,m^2) perfect-tensor families, exact rank-2 birack 2-cocycle torus with flat quantum geometric tensor (det g = 1/32, Omega_12 = 0), and 20,258 individually named theorems across the 144x144 SYBA equational atlas, corroborated by C++20, Safe Rust, Zig, C11, x86-64 ASM, Eshkol LLVM, and Moonlab WASM. Status: Preprint \u2014 Not peer reviewed.",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-04",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, WA, USA"
+    }
+  ],
+  "keywords": [
+    "Yang-Baxter equation",
+    "SL_4(Z)",
+    "characteristic-2 rigidity",
+    "birack cohomology",
+    "AME(4,d)",
+    "quantum geometric tensor",
+    "equational atlas",
+    "Lean 4",
+    "six-kernel verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/0thernes/yang-baxter-equational-frontier",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

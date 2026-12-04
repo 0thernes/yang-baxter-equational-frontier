@@ -1,42 +1,105 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
 # SPDX-License-Identifier: Apache-2.0
 # Copyright (c) 2026 Alexander Stephen Donahue
-#
-# Machine-readable formalization metadata (Playbook v1.3 / Palomar compatibility).
-schema_version: "1.0.0"
-project: "BRAID-LATTICE: Set-Theoretic Quantum Yang-Baxter & 2-Unitary Equational Implication Atlas"
-toolchain: "leanprover/lean4:v4.35.0"
-mathlib_dependency: false
-palomar_module_headers: true
-permitted_axioms:
-  - "propext"
-  - "Classical.choice"
-  - "Quot.sound"
-forbidden_axioms:
-  - "sorryAx"
-  - "Lean.ofReduceBool"
-  - "Lean.trustCompiler"
-targets:
-  library: "YBLattice"
-  challenge: "Challenge"
-  solution: "Solution"
-  axiom_audit: "VerifyAxioms"
-counts:
-  canonical_laws: 144
-  total_ordered_pairs: 20592
-  atlas_proved_implications: 1845
-  atlas_proved_separations: 18413
-  atlas_resolved_pairs: 20258
-  atlas_open_frontier_pairs: 334
-  deep_frontier_theorems: 23
-  challenge_targets: 32
-  minimal_finite_witnesses: 77
-  parallel_shards: 36
-independent_kernels_verified:
-  - "lean (v4.35.0)"
-  - "leanchecker --fresh"
-  - "leanchecker-paranoid --fresh"
-  - "con-leche --verified"
-  - "con-ron --verified"
-  - "nanoda_bin (0.4.19)"
-ci_optional_kernels:
-  - "lean4lean (Linux CI; Windows v4.35.0 build hits upstream Std.olean header error)"
+version: v0.4
+release_version: 1.0.0
+project:
+  name: 'BRAID-LATTICE: Characteristic-2 Rigidity, Unimodular SL_4(Z) Perfect-Tensor Yang-Baxter Gates,
+    Birack 2-Cocycle Quantum Geometry, and a 144x144 Equational Implication Atlas'
+  description: Zero-Mathlib Lean 4.35.0 six-kernel formalization (25,847 theorems) proving exact combinatorial
+    characterizations of dual-unitary and 2-unitary set-theoretic Yang-Baxter gates, Characteristic-2
+    Rigidity for involutive block-linear 2-unitary gates in GL_4(R) over any commutative ring R, unimodular
+    SL_4(Z) infinite AME(4,m^2) perfect-tensor families, exact rank-2 birack 2-cocycle torus with flat
+    quantum geometric tensor (det g = 1/32, Omega_12 = 0), and 20,258 individually named theorems across
+    the 144x144 SYBA equational atlas, corroborated by C++20, Safe Rust, Zig, C11, x86-64 ASM, Eshkol
+    LLVM, and Moonlab WASM.
+  authors:
+  - Alexander Stephen Donahue (ORCID 0009-0006-8168-9648, github:0thernes)
+  responsible_maintainers:
+  - Alexander Stephen Donahue (0_0@0thernes.art, github:0thernes)
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.QA
+  - quant-ph
+  - math.CO
+  - cs.LO
+  msc2020:
+  - 16T25
+  - 81P40
+  - 20N02
+  - 03B35
+sources:
+- title: 'BRAID-LATTICE: Characteristic-2 Rigidity, Unimodular SL_4(Z) Perfect-Tensor Yang-Baxter Gates,
+    Birack 2-Cocycle Quantum Geometry, and a 144x144 Equational Implication Atlas'
+  authors:
+  - Alexander Stephen Donahue
+  id: https://github.com/0thernes/yang-baxter-equational-frontier
+  type: original-proof
+  relationship: formalizes
+  note: Original zero-Mathlib Lean 4.35.0 formalization and AMS-LaTeX preprint (not peer reviewed).
+status:
+  scope: 25,847 zero-Mathlib Lean 4.35.0 theorems verified across 6 independent kernels; 334 atlas pairs
+    and general prime-power GL_4(F_q) census formula remain explicitly open.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: manual
+    notes: Alexander Stephen Donahue directed problem formulation, frontier exploration, verification
+      standards (Build Standard v1.2.0), falsification audits, and manuscript review.
+  - method: agent
+    models:
+    - Gemini (Antigravity)
+    - Claude / Codex (local agentic workflows)
+    framework: Antigravity
+    notes: Assisted with zero-Mathlib Lean 4.35.0 proof engineering, six-kernel verification, polyglot
+      differential oracles, and AMS-LaTeX drafting under human direction.
+review:
+  status: self-assessed
+  notes: Independent research preprint (not externally peer reviewed). Verified locally across 6 independent
+    Lean 4.35.0 kernels (lean, leanchecker, leanchecker-paranoid, con-leche, con-ron, nanoda_bin) with
+    live negative tamper gates and independent compiled polyglot oracles.
+legacy_metadata:
+  schema_version: 1.0.0
+  project: 'BRAID-LATTICE: Set-Theoretic Quantum Yang-Baxter & 2-Unitary Equational Implication Atlas'
+  toolchain: leanprover/lean4:v4.35.0
+  mathlib_dependency: false
+  palomar_module_headers: true
+  permitted_axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  forbidden_axioms:
+  - sorryAx
+  - Lean.ofReduceBool
+  - Lean.trustCompiler
+  targets:
+    library: YBLattice
+    challenge: Challenge
+    solution: Solution
+    axiom_audit: VerifyAxioms
+  counts:
+    canonical_laws: 144
+    total_ordered_pairs: 20592
+    atlas_proved_implications: 1845
+    atlas_proved_separations: 18413
+    atlas_resolved_pairs: 20258
+    atlas_open_frontier_pairs: 334
+    deep_frontier_theorems: 23
+    challenge_targets: 32
+    minimal_finite_witnesses: 77
+    parallel_shards: 36
+  independent_kernels_verified:
+  - lean (v4.35.0)
+  - leanchecker --fresh
+  - leanchecker-paranoid --fresh
+  - con-leche --verified
+  - con-ron --verified
+  - nanoda_bin (0.4.19)
+  ci_optional_kernels:
+  - lean4lean (Linux CI; Windows v4.35.0 build hits upstream Std.olean header error)
