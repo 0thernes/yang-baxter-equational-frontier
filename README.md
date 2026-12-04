@@ -146,7 +146,8 @@ Interactive web explorers (static WCAG 2.2 AA HTML, open directly in any browser
 
 ## Key Documents
 
-- [`CLAIMS.md`](CLAIMS.md) — Numbered claims ledger (C1–C13) with explicit falsification conditions ("What would prove us wrong")
+- [`CLAIMS.md`](CLAIMS.md) & [`FALSIFIABILITY.md`](FALSIFIABILITY.md) — Numbered claims ledger (C1–C13) and explicit falsification protocol
+- [`docs/reviews/TEN_PASS_REVIEW.md`](docs/reviews/TEN_PASS_REVIEW.md) — Playbook v1.3 Ten-Pass Adversarial Self-Review
 - [`LIMITATIONS.md`](LIMITATIONS.md) — Honest verification boundaries, open frontier (334 pairs), and toolchain caveats
 - [`REPLICATION.md`](REPLICATION.md) — Step-by-step clean-room replication protocol
 - [`PREREGISTRATION.md`](PREREGISTRATION.md) & [`DEVIATIONS.md`](DEVIATIONS.md) — Pre-registered 30-seed search benchmark protocol & deviations log

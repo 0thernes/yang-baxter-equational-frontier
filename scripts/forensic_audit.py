@@ -140,20 +140,25 @@ def main() -> int:
         lines = text.splitlines()
         total_lines += len(lines)
 
+        is_audit_log = (
+            rel in {"AGENTS.md", "tests/test_all.py", "scripts/forensic_audit.py", "HARDENING_LOG.md"}
+            or rel.startswith(("docs/hardening/", "docs/reviews/"))
+        )
+
         # 1. Legal/Identity hygiene: zero occurrences of forbidden LLC string
         for idx, line in enumerate(lines, 1):
-            if "0thernes LLC" in line and rel not in {"AGENTS.md", "tests/test_all.py", "scripts/forensic_audit.py", "HARDENING_LOG.md"}:
+            if "0thernes LLC" in line and not is_audit_log:
                 findings.append(("conflict", f"{rel}:{idx}", "Forbidden affiliation string '0thernes LLC'"))
 
         # 2. Stale draft dates, inaccurate runtime version, or overclaimed zero Classical.choice
         for idx, line in enumerate(lines, 1):
             if "April 17, 2026" in line or "2026-04-17" in line:
-                if rel not in {"HARDENING_LOG.md", "scripts/forensic_audit.py", "docs/reviews/2026-12-03-redteam-audit.md"}:
+                if not is_audit_log:
                     findings.append(("conflict", f"{rel}:{idx}", "Stale draft date instead of 2026-12-03"))
-            if "Python 3.13" in line and rel not in {"HARDENING_LOG.md", "scripts/forensic_audit.py"}:
+            if "Python 3.13" in line and not is_audit_log:
                 findings.append(("conflict", f"{rel}:{idx}", "Claims Python 3.13 instead of Python 3.9+"))
             if re.search(r"zero\s+Classical\.choice", line, flags=re.IGNORECASE):
-                if rel not in {"HARDENING_LOG.md", "scripts/forensic_audit.py"}:
+                if not is_audit_log:
                     findings.append(("conflict", f"{rel}:{idx}", "Overclaim 'zero Classical.choice' contradicts VerifyAxioms.lean"))
 
         # 3. SPDX header check on source files

@@ -3,11 +3,11 @@
 
 # Repository Index & Table of Contents (INDEX.md)
 
-Complete canonical index of all **190** tracked source, formal proof, data, figure, site, documentation, and verification files in yang-baxter-equational-frontier (BRAID-LATTICE v1.0.0), used as the systematic traversal TOC for Hardening Cycles 1–3 (HARDENING_LOG.md).
+Complete canonical index of all **198** tracked source, formal proof, data, figure, site, documentation, and verification files in yang-baxter-equational-frontier (BRAID-LATTICE v1.0.0), used as the systematic traversal TOC for Hardening Cycles 1–3 (HARDENING_LOG.md).
 
 ## Directory Table of Contents
 
-- [(root)](#root) (39 files)
+- [(root)](#root) (40 files)
 - [lean](#lean) (62 files)
 - [native](#native) (4 files)
 - [rust](#rust) (3 files)
@@ -18,15 +18,15 @@ Complete canonical index of all **190** tracked source, formal proof, data, figu
 - [python](#python) (2 files)
 - [formal](#formal) (3 files)
 - [data](#data) (6 files)
-- [results](#results) (6 files)
+- [results](#results) (8 files)
 - [paper](#paper) (6 files)
 - [dist](#dist) (2 files)
 - [blueprint](#blueprint) (1 files)
 - [site](#site) (2 files)
-- [scripts](#scripts) (22 files)
+- [scripts](#scripts) (23 files)
 - [tests](#tests) (1 files)
 - [examples](#examples) (2 files)
-- [docs](#docs) (12 files)
+- [docs](#docs) (16 files)
 - [.github](#github) (9 files)
 - [.cursor](#cursor) (1 files)
 
@@ -37,7 +37,7 @@ Complete canonical index of all **190** tracked source, formal proof, data, figu
 | .editorconfig | 329 |
 | .env.example | 616 |
 | .gitattributes | 475 |
-| .gitignore | 828 |
+| .gitignore | 842 |
 | AGENTS.md | 3,080 |
 | CHANGELOG.md | 3,100 |
 | CITATION.cff | 1,395 |
@@ -47,17 +47,18 @@ Complete canonical index of all **190** tracked source, formal proof, data, figu
 | CONTRIBUTING.md | 1,416 |
 | DEVIATIONS.md | 1,511 |
 | ERRATA.md | 817 |
+| FALSIFIABILITY.md | 3,646 |
 | GEMINI.md | 13 |
-| HARDENING_LOG.md | 11,440 |
-| INDEX.md | 9,399 |
+| HARDENING_LOG.md | 11,618 |
+| INDEX.md | 9,450 |
 | LICENSE | 8,487 |
 | LICENSE-DOCS | 1,078 |
 | LIMITATIONS.md | 4,637 |
 | MANIFEST.sha256 | 1,924 |
-| MANIFEST.sha256.ots | 705 |
+| MANIFEST.sha256.ots | 775 |
 | MANIFEST.sha256.tsr | 6,006 |
 | PREREGISTRATION.md | 2,243 |
-| README.md | 11,567 |
+| README.md | 11,752 |
 | REPLICATION.md | 3,430 |
 | REUSE.toml | 1,322 |
 | ROADMAP.md | 1,770 |
@@ -99,7 +100,7 @@ Complete canonical index of all **190** tracked source, formal proof, data, figu
 | lean/YBLattice/NonVacuity.lean | 5,889 |
 | lean/YBLattice/TrivialAndDecomp.lean | 35,507 |
 | lean/YBLattice/UnimodularSL4.lean | 52,896 |
-| lean/YBLattice/UnitarityEntangling.lean | 40,299 |
+| lean/YBLattice/UnitarityEntangling.lean | 40,275 |
 | lean/YBLattice/VendraminLaver.lean | 39,380 |
 | lean/YBLattice/WitnessDefs.lean | 89,859 |
 | lean/YBLattice/WitnessNeg.lean | 248,644 |
@@ -220,6 +221,8 @@ Complete canonical index of all **190** tracked source, formal proof, data, figu
 | results/benchmark_stats.json | 1,048 |
 | results/citation_audit.json | 8,530 |
 | results/moonlab_yb_receipt.json | 729 |
+| results/repo_audit.json | 21,375 |
+| results/repo_audit.md | 7,214 |
 | results/six_kernels_receipt.json | 5,214 |
 
 ## paper
@@ -266,6 +269,7 @@ Complete canonical index of all **190** tracked source, formal proof, data, figu
 | scripts/check_readme_axioms.py | 1,443 |
 | scripts/close_lattice_gaps.py | 14,838 |
 | scripts/discover_witnesses.py | 13,522 |
+| scripts/export_i_drive_bundles.py | 25,236 |
 | scripts/forensic_audit.py | 9,090 |
 | scripts/generate_figures.py | 21,723 |
 | scripts/generate_lean_atlas.py | 45,086 |
@@ -307,8 +311,12 @@ Complete canonical index of all **190** tracked source, formal proof, data, figu
 | docs/adr/0001-zero-mathlib-lean435.md | 1,360 |
 | docs/adr/0002-polyglot-differential-oracles.md | 1,559 |
 | docs/adr/0003-shard-architecture-20k-theorems.md | 1,432 |
+| docs/hardening/HARDENING_CYCLE_1.md | 3,884 |
+| docs/hardening/HARDENING_CYCLE_2.md | 3,541 |
+| docs/hardening/HARDENING_CYCLE_3.md | 3,046 |
 | docs/media/social-preview.png | 15,074 |
 | docs/reviews/2026-12-03-redteam-audit.md | 2,771 |
+| docs/reviews/TEN_PASS_REVIEW.md | 5,551 |
 
 ## .github
 

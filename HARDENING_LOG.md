@@ -3,7 +3,7 @@
 
 # Forensic Hardening Log (`HARDENING_LOG.md`)
 
-Complete 3-cycle forensic hardening audit following the full directory and file Table of Contents in [`INDEX.md`](INDEX.md), classifying every discovered and resolved defect strictly under the Build Standard v1.2.0 10-class finding taxonomy:
+Complete 3-cycle forensic hardening audit following the full directory and file Table of Contents in [`INDEX.md`](INDEX.md) (expanded per-cycle dossiers: [Cycle 1](docs/hardening/HARDENING_CYCLE_1.md) · [Cycle 2](docs/hardening/HARDENING_CYCLE_2.md) · [Cycle 3](docs/hardening/HARDENING_CYCLE_3.md)), classifying every discovered and resolved defect strictly under the Build Standard v1.2.0 10-class finding taxonomy:
 
 `bug` · `error` · `issue` · `problem` · `concern` · `dilemma` · `conflict` · `gap` · `hole` · `blindspot`
 
