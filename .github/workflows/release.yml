@@ -38,12 +38,18 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create "${GITHUB_REF_NAME}" \
-            dist/Donahue_2026_yang_baxter_equational_frontier.pdf \
-            dist/arxiv_submission.tar.gz \
-            dist/SHA256SUMS \
-            MANIFEST.sha256 \
-            MANIFEST.sha256.tsr \
-            MANIFEST.sha256.ots \
-            --title "BRAID-LATTICE ${GITHUB_REF_NAME}" \
-            --notes-file CHANGELOG.md
+          ASSETS=(
+            dist/Donahue_2026_yang_baxter_equational_frontier.pdf
+            dist/arxiv_submission.tar.gz
+            dist/SHA256SUMS
+            MANIFEST.sha256
+            MANIFEST.sha256.tsr
+            MANIFEST.sha256.ots
+          )
+          if gh release view "${GITHUB_REF_NAME}" >/dev/null 2>&1; then
+            gh release upload "${GITHUB_REF_NAME}" "${ASSETS[@]}" --clobber
+          else
+            gh release create "${GITHUB_REF_NAME}" "${ASSETS[@]}" \
+              --title "BRAID-LATTICE ${GITHUB_REF_NAME}" \
+              --notes-file CHANGELOG.md
+          fi
