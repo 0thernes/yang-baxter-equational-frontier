@@ -36,7 +36,7 @@ sources:
   - Alexander Stephen Donahue
   id: https://github.com/0thernes/yang-baxter-equational-frontier
   type: original-proof
-  relationship: formalizes
+  relationship: other
   note: Original zero-Mathlib Lean 4.35.0 formalization and AMS-LaTeX preprint (not peer reviewed).
 status:
   scope: 25,847 zero-Mathlib Lean 4.35.0 theorems verified across 6 independent kernels; 334 atlas pairs

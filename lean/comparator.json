@@ -40,6 +40,5 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "enable_nanoda": true,
-  "enable_lean4lean": true
+  "enable_nanoda": true
 }
